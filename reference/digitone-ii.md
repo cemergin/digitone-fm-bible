@@ -6,7 +6,7 @@
 
 1. Use an empty pattern and an unused audio track. Choose the track with **[TRK] + [TRIG 1–16]**. Use **[FUNC] + [SYN]**, select the synth category with **[LEFT]/[RIGHT]**, select **FM TONE** or **FM DRUM** with **[UP]/[DOWN]**, and press **[YES]**.
 2. Press **[SYN]** repeatedly to cycle its pages, or use **[UP]/[DOWN]** inside the group. Press and hold the page key to see current values. In the recipes, **SYN 2** means page 2 of this group. Repeated labels such as **LEV** are identified by page and operator or branch.
-3. For dry comparisons, use a low-pass filter with the cutoff open, filter envelope depth and resonance at zero, and the track's base-width filter open. Set overdrive, bit reduction, sample-rate reduction and the chorus, delay and reverb sends to zero. Keep modulation depths at zero. Choose an AMP envelope that leaves time to hear the patch develop. Hold monitoring level, note length and velocity steady. [Elektron manual, §§9–12, 16 and A.1](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+3. For dry comparisons, use a low-pass filter with the cutoff open, filter envelope depth and resonance at zero, and the track's base-width filter open. Set overdrive, sample-rate reduction and the chorus, delay and reverb sends to zero. Set bit depth to its highest value (16 bits). Keep modulation depths at zero. Choose an AMP envelope that leaves time to hear the patch develop. Hold monitoring level, note length and velocity steady. [Elektron manual, §§9–12, 16 and A.1](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
 ## FM Tone
 

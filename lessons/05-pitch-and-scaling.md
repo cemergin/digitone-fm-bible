@@ -1,0 +1,85 @@
+# Chapter 5 — Pitch, ratios and key tracking
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Reset to the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) before each exercise. Use A440 and state MIDI note numbers when exchanging results because octave labels can vary. Use a held note at fixed velocity unless instructed otherwise. [Elektron OS 1.12 manual, pp. 89–93 and 107–109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=93)
+
+## 033 — Transpose the note or change the ratio
+
+**Listen.** In the [spectrum lab](../demos/fm-listening-lab.html), compare different modulator ratios above a fixed carrier. Listen for the difference between changing the brightness pattern and transposing a whole patch.
+
+**Reconstruct.** Set RATIO C 1.00, A 2.00 and A LEV 32. Record MIDI 57 and 69. Return to MIDI 57, change only A to 4.00 and record again. Transposing the input doubles both oscillator frequencies, while changing only A doubles its frequency and changes its relationship to C.
+
+**Experiment.** On MIDI 57, set C to 2.00 and A to 4.00. Compare this with the MIDI 69 take taken at C=1.00 and A=2.00. They have the same nominal oscillator frequencies. Keep key tracking, velocity modulation and offsets at zero. Describe any measured or audible difference without attributing a cause until you can isolate it.
+
+**Apply.** Write a three-note answer that moves up an octave once by changing note and once by changing A. Use each gesture where its effect on pitch or timbre serves the phrase.
+
+## 034 — Find a shared harmonic grid
+
+**Listen.** Compare the lab at modulator/carrier values 1.000, 1.500 and 1.414. Ask which tones give the impression of a stable pitch and which create a less settled color.
+
+**Reconstruct.** Set C 1.00, A LEV 34, and play MIDI 57. Take dry recordings at A RATIO 1.00 and 1.50, then reach a setting near 1.41 with SYN 4 ratio offset if necessary. Write the actual ratio shown on the screen. At 1.50 the carrier and modulator are near 220 and 330 Hz, which lie on a 110 Hz grid. The nearest suggested pitch is a perceptual result of the components that are actually strong.
+
+**Experiment.** Repeat at A LEV 18 and 54. Check when the tone feels easier to tune by ear. Leave the same AMP sustain and midpoint recording window in each take. [Chowning’s treatment of complex spectra](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
+
+**Apply.** Use a grid-based ratio for a unison bass answer and the more brittle setting for punctuation. Keep the same gate and pitch and compare where each one fits around a chord.
+
+## 035 — Move off an integer by degrees
+
+**Listen.** Keep a sustained tone at C:A 1:2, then introduce a small offset. Listen for wavering or roughness before the tone sounds like a different pitch class.
+
+**Reconstruct.** Set C 1.00, A 2.00 and A LEV 40. Play MIDI 57. Make takes with SYN 4 A ratio offset 0, one positive display increment and then five positive increments. Record the actual displayed offsets. Keep DTUN zero. At zero offset, reflected and unreflected terms can coincide exactly. Offsetting one oscillator can separate them.
+
+**Experiment.** Repeat the three takes at MIDI 69. Because the same ratio difference corresponds to a larger absolute frequency difference at the higher note, compare whether the same offsets still sound like slow beating. Then perform the comparison at lower A LEV.
+
+**Apply.** Use the lowest clearly audible offset on the final held note of a simple chord sequence. Record the unchanged version and confirm that the movement comes from the ratio edit.
+
+## 036 — Keep two carriers in tune while detuning their modulation
+
+**Listen.** In [ChrisLody’s parallel-stack demonstration](https://www.youtube.com/watch?v=gwkkqzth59Y&t=395s), distinguish moving an entire pair in pitch from moving a modulator within a pair.
+
+**Reconstruct.** Use ALGO 2 with C and B1 at 1.00, A and B2 at 2.00, A LEV 32, B LEV 68, and MIX 0. Play MIDI 57. Record DTUN 0 and 32. On the Digitone II this control offsets A and B2, so both branch modulators can move while their audible carriers retain the same base ratio.
+
+**Experiment.** Return DTUN to 0. Apply a small offset separately to both A and C on the X branch. To preserve a carrier-to-modulator ratio of 1:2 at the new tuning, the change to A must be twice the change to C in ratio units. Record the nearest available pair. Compare that result with the modulator-only change and return all offsets to zero.
+
+**Apply.** Use a small DTUN value for a held sound and a tighter version for its short rhythmic reply. Pick a setting that keeps the line recognizable when both tracks play.
+
+## 037 — Adapt brightness to note range
+
+**Listen.** Use the [scaling demonstration](https://www.youtube.com/watch?v=dA1bphMfIDs&t=172s) as a comparison for what happens when upper notes receive less modulation.
+
+**Reconstruct.** Use ALGO 2 at X with C 1.00, A 2.00, A LEV 45, and ATRG OFF. Set all SYN 4 key tracking controls to zero. Record MIDI 36, 48, 60, 72 and 84 with equal gates and velocity. Set SYN 4 KEY TRACK A to a modest positive setting and repeat the same five notes. Increase the value if the upper-register change is difficult to hear.
+
+**Experiment.** Choose the lowest and highest notes that will actually appear in your music. Compare them at equal apparent level before choosing the final A tracking value. Check one additional octave to see where the patch stops behaving as you intend.
+
+**Apply.** Write a phrase that jumps between bass and treble. Use one preset for all of it. Save the numeric tracking setting and a dry before-and-after take.
+
+## 038 — Compare two different uses of key tracking
+
+**Listen.** At the same note, a source with fewer upper partials can sound different from a bright source heard through a moving low-pass cutoff. Use your recordings from 037 as a reference.
+
+**Reconstruct.** On a copy of 037, set SYN 4 KEY TRACK A to 0. Select a low-pass mode and lower cutoff enough to soften the highest notes cleanly, with resonance and filter envelope depth zero. In the preset's KEY TRACKING menu assign filter frequency as one destination, with DEP initially +8. Compare MIDI 48, 60 and 72. Around the hardware’s middle C reference, a positive assignment moves cutoff in opposite directions below and above the center. [Elektron settings, pp. 38–39](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=38)
+
+**Experiment.** Repeat with negative depth. Compare either filter-controlled version with positive SYN 4 KEY TRACK A and open cutoff. Write down which operation changed the source modulation and which changed the filter. Keep velocity assignments off.
+
+**Apply.** Develop a bass and treble version of one ensemble patch. Use operator scaling for one version and a preset tracking assignment for the other. Document the reason for each choice in terms of the part it has to play.
+
+## 039 — Separate note range from playing strength
+
+**Listen.** In [ChrisLody’s velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s), listen for a brightness change at the same pitch. Then replay your low and high takes from 037 at the same recorded velocity.
+
+**Reconstruct.** Use the X patch from 037 with A LEV 34 and choose one moderate SYN 4 A tracking setting. In the preset VELOCITY MOD menu assign SYN 2 A LEV with modest positive depth. In the sequencer, test MIDI 48 and 72 at velocities 55 and 110, for four comparisons. Leave note length and AMP settings identical. [Elektron settings, p. 39](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=39)
+
+**Experiment.** Remove the velocity assignment and repeat. Then restore it and remove SYN 4 tracking. Compare the four conditions as a two-by-two grid. Pick a depth that makes force audible without erasing the differences you wanted between registers.
+
+**Apply.** Program a hard low note and a soft high reply, then invert the velocities. Choose the version that serves the phrase best, and name which part of its contour came from key tracking.
+
+## 040 — Write a playable register map
+
+**Listen.** Play a two-bar bass phrase an octave higher on the same preset. Identify the exact notes where its role becomes unclear because the color or pitch focus changes.
+
+**Reconstruct.** Begin with C 1.00, A 2.00 and A LEV 38 from 037. Record one phrase at MIDI 36–48 and a separate treble answer at MIDI 60–72. Adjust SYN 4 KEY TRACK A to keep the treble within the desired tone range. Keep AMP and filter fixed for this first pass.
+
+**Experiment.** On a copy change the A ratio to 1.00 while keeping the chosen tracking value. Compare all four registrations at matched levels and then in a full pattern. If the treble answer still needs a different role, use a documented parameter lock at the first phrase boundary rather than changing all its notes.
+
+**Apply.** Combine the bass and treble phrase in eight bars. Leave two unaccompanied beats where the listener can hear the exact transition between registers.
+
+**Chapter assignment.** Save the patch, the two dry phrases and the arranged version. Include a table with the note ranges, carrier and modulator ratios, any fine offsets and both kinds of key tracking used. Describe one A/B observation about the measured or heard pitch focus.

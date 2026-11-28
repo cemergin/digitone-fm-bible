@@ -30,9 +30,9 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 | 1. [The two-operator instrument](lessons/01-fm-fundamentals.md) | 001–008 | Compose a bassline and a phrase that share notes and contrast timbre. Include a change in ratio or output balance. |
 | 2. [Feedback and waveform](lessons/02-feedback.md) | 009–016 | Build an eight-bar hook from three versions of one oscillator patch. |
 | 3. [Parallel and serial routing](lessons/03-routing.md) | 017–024 | Arrange two timbres that swap foreground and background using MIX. |
-| 4. Envelopes and retriggering | 025–032 | Write a rhythm whose accents come from envelope behavior. |
-| 5. Pitch, ratios and key tracking | 033–040 | Adapt one patch to a bass register and a treble register. |
-| 6. Filters, gain and effects | 041–048 | Record dry, filtered and spatial readings of the same phrase. |
+| 4. [Envelopes and retriggering](lessons/04-envelopes.md) | 025–032 | Write a rhythm whose accents come from envelope behavior. |
+| 5. [Pitch, ratios and key tracking](lessons/05-pitch-and-scaling.md) | 033–040 | Adapt one patch to a bass register and a treble register. |
+| 6. [Filters, gain and effects](lessons/06-filters-gain-effects.md) | 041–048 | Record dry, filtered and spatial readings of the same phrase. |
 | 7. Parameter locks and performance | 049–056 | Perform a pattern with both fixed and live timbral changes. |
 | 8. Designing from a reference | 057–064 | Rebuild a timbral gesture and document the controls that create it. |
 
