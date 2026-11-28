@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Two-operator listening lab · The FM Bible</title>
+<title>FM exploration lab · The FM Bible</title>
 <style>
   :root { color-scheme: light; font: 17px/1.6 system-ui, sans-serif; }
   body { margin: 0; background: #f5f2eb; color: #261d1b; }
@@ -22,6 +22,9 @@
   button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #235869; outline-offset: 2px; }
   button:disabled { background: #725e56; border-color: #725e56; cursor: default; }
   canvas { display: block; width: 100%; height: 14rem; }
+  #waveform { height: 10rem; }
+  .reference-wave { color: #235869; }
+  .output-wave { color: #8b3322; }
   figcaption { margin-top: .75rem; }
   .playback { display: flex; gap: .6rem; margin-top: 1rem; align-items: center; flex-wrap: wrap; }
 </style>
@@ -29,8 +32,8 @@
 <body>
 <main>
   <a href="../README.md">The FM Bible</a>
-  <h1>Two-operator listening lab</h1>
-  <p>One sine modulates the phase of another. Compare ratios, modulation depth and a bright attack at a fixed carrier frequency of 220 Hz.</p>
+  <h1>FM exploration lab</h1>
+  <p>Explore how a sine modulator changes the sound of different carrier models at 220 Hz. Press Play, then move the controls while you listen.</p>
 
   <fieldset>
     <legend>Sound</legend>
@@ -44,6 +47,15 @@
           <option value="metal">Metallic</option>
           <option value="attack">Bright attack</option>
           <option value="custom">Custom</option>
+        </select>
+      </div>
+      <div>
+        <label for="carrier">Carrier model</label>
+        <select id="carrier">
+          <option value="sine">Sine</option>
+          <option value="triangle">Triangle</option>
+          <option value="square">Square</option>
+          <option value="saw">Sawtooth</option>
         </select>
       </div>
       <div>
@@ -67,18 +79,34 @@
   </fieldset>
 
   <figure>
-    <h2>Partial amplitudes</h2>
+    <h2>Waveform</h2>
+    <canvas id="waveform" aria-hidden="true"></canvas>
+    <figcaption id="waveform-caption">
+      <span class="reference-wave">Blue</span> shows the unmodulated carrier.
+      <span class="output-wave">Red</span> shows the output preview and becomes a live oscilloscope during playback. The display covers about 9 milliseconds.
+    </figcaption>
+  </figure>
+
+  <figure>
+    <h2>Predicted partial amplitudes</h2>
     <canvas id="spectrum" aria-hidden="true"></canvas>
     <figcaption id="peak-text"></figcaption>
   </figure>
 
-  <p>Each line shows the magnitude of a sine component within 0–5 kHz. The plot uses the selected index at note onset. The fast-decay example approaches index zero as the sound plays. Reflected components combine with their signs before the plot takes their magnitudes. The model uses the sine pair studied by Chowning. [<a href="https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf">Paper</a>]</p>
+  <p>Each line shows the magnitude of a sine component within 0–5 kHz. The plot uses the selected index at note onset. Fast decay repeats the bright attack over a continuous tone. Triangle, square and sawtooth carriers are modeled with their first few harmonics. Reflected components combine with their signs before the plot takes their magnitudes. The model uses the sine pair studied by Chowning. [<a href="https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf">Paper</a>]</p>
 </main>
 <script>
 'use strict';
 
 const carrierHz = 220;
 const maxFrequency = 5000;
+const carriers = {
+  sine: [1],
+  triangle: [8 / Math.PI ** 2, 0, -8 / (9 * Math.PI ** 2), 0, 8 / (25 * Math.PI ** 2)],
+  square: [4 / Math.PI, 0, 4 / (3 * Math.PI), 0, 4 / (5 * Math.PI)],
+  saw: [2 / Math.PI, -1 / Math.PI, 2 / (3 * Math.PI), -1 / (2 * Math.PI), 2 / (5 * Math.PI)],
+};
+const outputLevel = .10;
 const options = {
   sine: [1, 0, 'steady'],
   equal: [1, 1.2, 'steady'],
@@ -88,6 +116,7 @@ const options = {
 };
 const byId = (id) => document.getElementById(id);
 const example = byId('example');
+const carrier = byId('carrier');
 const ratio = byId('ratio');
 const index = byId('index');
 const envelope = byId('envelope');
@@ -95,10 +124,32 @@ const play = byId('play');
 const stop = byId('stop');
 const status = byId('status');
 const canvas = byId('spectrum');
+const scope = byId('waveform');
+const scopePlot = scope.getContext('2d');
 let audioContext;
+let processorLoaded = false;
 let activeNote;
+let scopeFrame;
+let plotFrame;
+
+function carrierWave(phase, harmonics) {
+  let value = 0;
+  for (let i = 0; i < harmonics.length; i += 1) {
+    value += harmonics[i] * Math.sin((i + 1) * phase);
+  }
+  return value;
+}
 
 function bessel(order, depth) {
+  if (depth > 10) {
+    // Numerical integration avoids cancellation in the series at large harmonic indices.
+    let sum = 0;
+    for (let i = 0; i < 128; i += 1) {
+      const phase = 2 * Math.PI * (i + .5) / 128;
+      sum += Math.cos(order * phase - depth * Math.sin(phase));
+    }
+    return sum / 128;
+  }
   const halfDepth = depth / 2;
   let term = 1;
   for (let value = 1; value <= order; value += 1) term *= halfDepth / value;
@@ -111,16 +162,22 @@ function bessel(order, depth) {
   return sum;
 }
 
-function partials(modulatorRatio, depth) {
+function partials(modulatorRatio, depth, harmonics) {
   const byFrequency = new Map();
-  for (let order = -24; order <= 24; order += 1) {
-    const frequency = carrierHz * (1 + order * modulatorRatio);
-    const roundedFrequency = Math.round(Math.abs(frequency) * 1000) / 1000;
-    if (!roundedFrequency || roundedFrequency > maxFrequency) continue;
-    const orderSign = order < 0 && order % 2 !== 0 ? -1 : 1;
-    const coefficient = bessel(Math.abs(order), depth) * orderSign * Math.sign(frequency);
-    byFrequency.set(roundedFrequency, (byFrequency.get(roundedFrequency) || 0) + coefficient);
-  }
+  harmonics.forEach((weight, i) => {
+    if (weight === 0) return;
+    const harmonic = i + 1;
+    const phaseDepth = harmonic * depth;
+    const limit = Math.max(24, Math.ceil(phaseDepth) + 12);
+    for (let order = -limit; order <= limit; order += 1) {
+      const frequency = carrierHz * (harmonic + order * modulatorRatio);
+      const roundedFrequency = Math.round(Math.abs(frequency) * 1000) / 1000;
+      if (!roundedFrequency || roundedFrequency > maxFrequency) continue;
+      const orderSign = order < 0 && order % 2 !== 0 ? -1 : 1;
+      const coefficient = weight * bessel(Math.abs(order), phaseDepth) * orderSign * Math.sign(frequency);
+      byFrequency.set(roundedFrequency, (byFrequency.get(roundedFrequency) || 0) + coefficient);
+    }
+  });
   return [...byFrequency]
     .map(([frequency, coefficient]) => [frequency, Math.abs(coefficient)])
     .filter(([, magnitude]) => magnitude >= .005);
@@ -139,7 +196,8 @@ function drawSpectrum(points) {
   const y0 = 18;
   const y1 = height - 32;
   const x = (frequency) => x0 + (x1 - x0) * frequency / maxFrequency;
-  const y = (magnitude) => y1 - (y1 - y0) * magnitude / 1.2;
+  const maximum = Math.max(1.2, ...points.map(([, magnitude]) => magnitude * 1.05));
+  const y = (magnitude) => y1 - (y1 - y0) * magnitude / maximum;
   plot.font = '12px system-ui';
   plot.fillStyle = '#614b45';
   plot.strokeStyle = '#cebcaf';
@@ -166,40 +224,149 @@ function drawSpectrum(points) {
   }
 }
 
-function update() {
-  byId('ratio-value').value = Number(ratio.value).toFixed(3);
-  byId('index-value').value = Number(index.value).toFixed(2);
-  const points = partials(Number(ratio.value), Number(index.value));
+function drawWaveform() {
+  const density = window.devicePixelRatio || 1;
+  const width = Math.round(scope.clientWidth * density);
+  const height = Math.round(scope.clientHeight * density);
+  if (scope.width !== width || scope.height !== height) {
+    scope.width = width;
+    scope.height = height;
+  }
+  scopePlot.clearRect(0, 0, width, height);
+  const middle = height / 2;
+  scopePlot.fillStyle = '#cebcaf';
+  scopePlot.fillRect(0, middle, width, density);
+
+  const harmonics = carriers[carrier.value];
+  const depth = Number(index.value);
+  const rate = Number(ratio.value);
+  const samples = activeNote?.samples;
+  let origin = 0;
+  let span = 0;
+  if (samples) {
+    activeNote.analyser.getFloatTimeDomainData(samples);
+    span = Math.round(2 * audioContext.sampleRate / carrierHz);
+    const start = samples.length - span - Math.round(audioContext.sampleRate / carrierHz);
+    origin = start;
+    while (origin + span + 1 < samples.length && !(samples[origin] <= 0 && samples[origin + 1] > 0)) origin += 1;
+  }
+
+  for (const [color, valueAt] of [
+    ['#235869', (position) => carrierWave(position * 4 * Math.PI, harmonics)],
+    ['#8b3322', (position) => {
+      if (samples) return samples[origin + Math.round(position * span)] / outputLevel;
+      const phase = position * 4 * Math.PI;
+      return carrierWave(phase + depth * Math.sin(phase * rate), harmonics);
+    }],
+  ]) {
+    scopePlot.beginPath();
+    scopePlot.strokeStyle = color;
+    scopePlot.lineWidth = 1.5 * density;
+    for (let i = 0; i <= 380; i += 1) {
+      const position = i / 380;
+      const y = middle - valueAt(position) * height * .35;
+      if (i === 0) scopePlot.moveTo(0, y);
+      else scopePlot.lineTo(position * width, y);
+    }
+    scopePlot.stroke();
+  }
+}
+
+function renderPlots() {
+  const points = partials(Number(ratio.value), Number(index.value), carriers[carrier.value]);
   drawSpectrum(points);
   const strongest = [...points].sort((left, right) => right[1] - left[1]).slice(0, 5);
   const peaks = strongest.map(([frequency, amplitude]) =>
     frequency.toFixed(1) + ' Hz (' + amplitude.toFixed(2) + ')');
   byId('peak-text').textContent = 'Strongest partials in view. ' + peaks.join(', ') + '.';
+  if (!activeNote) drawWaveform();
+}
+
+function update() {
+  byId('ratio-value').value = Number(ratio.value).toFixed(3);
+  byId('index-value').value = Number(index.value).toFixed(2);
+  if (activeNote) {
+    const now = audioContext.currentTime;
+    activeNote.source.parameters.get('ratio').setTargetAtTime(Number(ratio.value), now, .012);
+    activeNote.source.parameters.get('depth').setTargetAtTime(Number(index.value), now, .012);
+    activeNote.source.port.postMessage({ shape: carrier.value, falling: envelope.value === 'decay' });
+  }
+  cancelAnimationFrame(plotFrame);
+  plotFrame = requestAnimationFrame(renderPlots);
+}
+
+function followWaveform() {
+  drawWaveform();
+  scopeFrame = requestAnimationFrame(followWaveform);
+}
+
+async function loadProcessor(context) {
+  const module = `
+    const carriers = ${JSON.stringify(carriers)};
+    ${carrierWave.toString()}
+    const step = 2 * Math.PI * ${carrierHz} / sampleRate;
+
+    class FMTone extends AudioWorkletProcessor {
+      static get parameterDescriptors() {
+        return [{ name: 'ratio', defaultValue: 1 }, { name: 'depth', defaultValue: 0 }];
+      }
+
+      constructor({ processorOptions }) {
+        super();
+        this.carrierPhase = 0;
+        this.modulatorPhase = 0;
+        this.age = 0;
+        this.envelope = 1;
+        this.falling = processorOptions.falling;
+        this.target = carriers[processorOptions.shape];
+        this.weights = Array.from({ length: 5 }, (_, i) => this.target[i] ?? 0);
+        this.port.onmessage = ({ data }) => {
+          if (data.falling && !this.falling) this.age = 0;
+          this.falling = data.falling;
+          this.target = carriers[data.shape];
+        };
+      }
+
+      process(_inputs, [output], { ratio, depth }) {
+        const samples = output[0];
+        const smoothing = 1 - Math.exp(-1 / (sampleRate * .005));
+        for (let i = 0; i < samples.length; i += 1) {
+          const targetEnvelope = this.falling ? Math.exp(-this.age / .22) : 1;
+          this.envelope += (targetEnvelope - this.envelope) * smoothing;
+          for (let j = 0; j < this.weights.length; j += 1) {
+            this.weights[j] += ((this.target[j] ?? 0) - this.weights[j]) * smoothing;
+          }
+          const index = depth.length === 1 ? depth[0] : depth[i];
+          samples[i] = ${outputLevel} * carrierWave(
+            this.carrierPhase + index * this.envelope * Math.sin(this.modulatorPhase), this.weights
+          );
+          this.carrierPhase = (this.carrierPhase + step) % (2 * Math.PI);
+          this.modulatorPhase = (this.modulatorPhase + step * (ratio.length === 1 ? ratio[0] : ratio[i])) % (2 * Math.PI);
+          this.age = (this.age + 1 / sampleRate) % 1.75;
+        }
+        return true;
+      }
+    }
+
+    registerProcessor('fm-bible-tone', FMTone);
+  `;
+  await context.audioWorklet.addModule('data:text/javascript,' + encodeURIComponent(module));
 }
 
 function endNote() {
   if (!activeNote) return;
-  const note = activeNote;
+  const { source, analyser, gain } = activeNote;
   activeNote = undefined;
-  const now = audioContext.currentTime;
-  note.gain.gain.cancelScheduledValues(now);
-  note.gain.gain.setTargetAtTime(0, now, .008);
-  note.source.stop(now + .04);
+  cancelAnimationFrame(scopeFrame);
+  gain.gain.setTargetAtTime(0, audioContext.currentTime, .005);
+  setTimeout(() => {
+    source.disconnect();
+    analyser.disconnect();
+    gain.disconnect();
+  }, 40);
+  play.disabled = false;
   stop.disabled = true;
-}
-
-function renderTone(context, modulatorRatio, depth, falling) {
-  const frameCount = Math.round(context.sampleRate * 1.75);
-  const buffer = context.createBuffer(1, frameCount, context.sampleRate);
-  const samples = buffer.getChannelData(0);
-  for (let frame = 0; frame < frameCount; frame += 1) {
-    const time = frame / context.sampleRate;
-    const edge = Math.min(1, time / .012, (frameCount - frame - 1) / (.035 * context.sampleRate));
-    const modulation = falling ? depth * Math.exp(-time / .22) : depth;
-    const carrierPhase = 2 * Math.PI * carrierHz * time;
-    samples[frame] = .12 * edge * Math.sin(carrierPhase + modulation * Math.sin(carrierPhase * modulatorRatio));
-  }
-  return buffer;
+  drawWaveform();
 }
 
 play.addEventListener('click', async () => {
@@ -207,28 +374,29 @@ play.addEventListener('click', async () => {
   try {
     audioContext ??= new AudioContext();
     await audioContext.resume();
-    endNote();
-    const source = audioContext.createBufferSource();
+    if (!processorLoaded) {
+      await loadProcessor(audioContext);
+      processorLoaded = true;
+    }
+    const source = new AudioWorkletNode(audioContext, 'fm-bible-tone', {
+      numberOfInputs: 0,
+      outputChannelCount: [1],
+      parameterData: { ratio: Number(ratio.value), depth: Number(index.value) },
+      processorOptions: { shape: carrier.value, falling: envelope.value === 'decay' },
+    });
+    const analyser = audioContext.createAnalyser();
+    analyser.fftSize = 4096;
     const gain = audioContext.createGain();
-    source.buffer = renderTone(audioContext, Number(ratio.value), Number(index.value), envelope.value === 'decay');
-    source.connect(gain).connect(audioContext.destination);
-    activeNote = { source, gain };
-    source.onended = () => {
-      source.disconnect();
-      gain.disconnect();
-      if (activeNote?.source !== source) return;
-      activeNote = undefined;
-      stop.disabled = true;
-      status.textContent = 'Finished.';
-    };
-    source.start();
+    gain.gain.value = 0;
+    source.connect(analyser).connect(gain).connect(audioContext.destination);
+    gain.gain.setTargetAtTime(1, audioContext.currentTime, .005);
+    activeNote = { source, analyser, gain, samples: new Float32Array(analyser.fftSize) };
     stop.disabled = false;
-    status.textContent = 'Playing.';
+    status.textContent = 'Playing. Changes take effect as you listen.';
+    followWaveform();
   } catch {
-    stop.disabled = true;
-    status.textContent = 'Audio could not start in this browser.';
-  } finally {
     play.disabled = false;
+    status.textContent = 'Audio could not start in this browser.';
   }
 });
 
@@ -240,15 +408,16 @@ stop.addEventListener('click', () => {
 example.addEventListener('change', () => {
   const settings = options[example.value];
   if (settings) [ratio.value, index.value, envelope.value] = settings;
+  if (example.value === 'sine') carrier.value = 'sine';
   update();
 });
-for (const control of [ratio, index, envelope]) {
+for (const control of [carrier, ratio, index, envelope]) {
   control.addEventListener('input', () => {
     example.value = 'custom';
     update();
   });
 }
-window.addEventListener('resize', update);
+window.addEventListener('resize', renderPlots);
 update();
 </script>
 </body>

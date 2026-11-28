@@ -142,8 +142,8 @@ def labs():
     return shell("Labs", """<div class="wrap prose">
 <p class="eyebrow">Interactive exercises</p><h1>Listening labs</h1>
 <p>Explore a signal or a rhythm in the browser before programming the hardware patch.</p>
-<section class="lab-card"><h2>Spectrum and sidebands</h2><p>Change ratio and index, then compare the pitch and spectrum.</p>
-<a class="button primary" href="demos/fm-listening-lab.html">Open the FM listening lab</a></section>
+<section class="lab-card"><h2>FM exploration lab</h2><p>Compare carrier shapes, ratio and index while listening and watching the live waveform.</p>
+<a class="button primary" href="demos/fm-listening-lab.html">Open the FM exploration lab</a></section>
 <section class="lab-card"><h2>Parallel and serial routing</h2><p>Listen to two independent operator pairs or one cascade. Change the output mix and test where the upstream modulator is audible.</p>
 <a class="button primary" href="routing.html">Open the routing lab</a></section>
 <section class="lab-card"><h2>Accents in 9/8</h2><p>Compare evenly spaced eighth notes with two accent groupings. Toggle steps to hear your own dum and tek pattern.</p>
