@@ -144,6 +144,8 @@ def labs():
 <p>Explore a signal or a rhythm in the browser before programming the hardware patch.</p>
 <section class="lab-card"><h2>Spectrum and sidebands</h2><p>Change ratio and index, then compare the pitch and spectrum.</p>
 <a class="button primary" href="demos/fm-listening-lab.html">Open the FM listening lab</a></section>
+<section class="lab-card"><h2>Parallel and serial routing</h2><p>Listen to two independent operator pairs or one cascade. Change the output mix and test where the upstream modulator is audible.</p>
+<a class="button primary" href="routing.html">Open the routing lab</a></section>
 <section class="lab-card"><h2>Accents in 9/8</h2><p>Compare evenly spaced eighth notes with two accent groupings. Toggle steps to hear your own dum and tek pattern.</p>
 <a class="button primary" href="rhythm.html">Open the rhythm lab</a></section>
 </div>""")
@@ -167,6 +169,8 @@ def practice_controls(number, base):
     activity = ""
     if number in SPECTRUM_LESSONS:
         activity = f'<a href="{base}demos/fm-listening-lab.html">Try it in the spectrum lab</a>'
+    elif number in {"017", "019", "020"}:
+        activity = f'<a href="{base}routing.html">Compare the operator paths</a>'
     elif number == "217":
         activity = f'<a href="{base}rhythm.html">Play the 9/8 pattern</a>'
     return (f'<p class="practice-controls"><button class="practice" type="button" data-lesson="{number}" '
@@ -209,9 +213,10 @@ def build():
         output = DIST / source.relative_to(ROOT).with_suffix(".html")
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(render_markdown(source, len(exercises)))
-    for filename in ("style.css", "app.js", "rhythm.js"):
+    for filename in ("style.css", "app.js", "rhythm.js", "routing.js"):
         shutil.copyfile(ROOT / "site" / filename, DIST / filename)
     rhythm_content = (ROOT / "site" / "rhythm.html").read_text()
+    routing_content = (ROOT / "site" / "routing.html").read_text()
     (DIST / "demos").mkdir(exist_ok=True)
     demo = (ROOT / "demos/fm-listening-lab.html").read_text()
     (DIST / "demos/fm-listening-lab.html").write_text(demo.replace("../README.md", "../labs.html"))
@@ -220,6 +225,7 @@ def build():
         ("labs.html", labs()),
         ("library.html", library(references)),
         ("rhythm.html", shell("Accents in 9/8", rhythm_content, extra_script="rhythm.js")),
+        ("routing.html", shell("Hear the operator paths", routing_content, extra_script="routing.js")),
     ):
         (DIST / filename).write_text(html)
     verify_links()

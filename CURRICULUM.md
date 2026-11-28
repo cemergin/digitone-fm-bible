@@ -17,6 +17,7 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 | --- | --- |
 | II, Chapters 9–16 | [Classic FM song studies](reference/classic-songs.md) |
 | I and II | [Reading path for Massey, Chowning and Bristow](reference/core-books.md) |
+| III and IV | [Academic, spatial, percussion and cinematic resources](reference/academic-and-cinematic.md) |
 | I and II | [FM history, classic patches and recording studies](reference/fm-history-and-patches.md) |
 | I–IV | [Video studies and timestamped follow-alongs](reference/video-studies.md) |
 | I–IV | [Interactive exercises and listening references](reference/interactive-lessons.md) |
@@ -28,7 +29,7 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 | --- | --- | --- |
 | 1. [The two-operator instrument](lessons/01-fm-fundamentals.md) | 001–008 | Compose a bassline and a phrase that share notes and contrast timbre. Include a change in ratio or output balance. |
 | 2. [Feedback and waveform](lessons/02-feedback.md) | 009–016 | Build an eight-bar hook from three versions of one oscillator patch. |
-| 3. Parallel and serial routing | 017–024 | Arrange two timbres that swap foreground and background using MIX. |
+| 3. [Parallel and serial routing](lessons/03-routing.md) | 017–024 | Arrange two timbres that swap foreground and background using MIX. |
 | 4. Envelopes and retriggering | 025–032 | Write a rhythm whose accents come from envelope behavior. |
 | 5. Pitch, ratios and key tracking | 033–040 | Adapt one patch to a bass register and a treble register. |
 | 6. Filters, gain and effects | 041–048 | Record dry, filtered and spatial readings of the same phrase. |
@@ -57,7 +58,7 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 | 19. Machines and mechanical gestures | 145–152 | Score a short machine cycle using three related timbres. |
 | 20. Moving atmospheres | 153–160 | Arrange a foreground cue and a slow-moving background. |
 | 21. Psychoacoustic studies | 161–168 | Make a matched-level A/B study around one perceptual effect. |
-| 22. Space and cinematic sound | 169–176 | Score an entrance, transition and exit with related patches. |
+| 22. [Space and cinematic sound](lessons/22-cinematic-sound.md) | 169–176 | Score an entrance, transition and exit with related patches. |
 | 23. Generative synthesis | 177–184 | Record a pattern whose layers repeat on different cycles. |
 | 24. Experimental composition | 185–192 | Produce a short scene with a generative motif and an audible ending. |
 

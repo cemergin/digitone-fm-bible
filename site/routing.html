@@ -1,0 +1,25 @@
+<article class="wrap prose">
+<p class="eyebrow">FM foundations</p>
+<h1>Hear the operator paths</h1>
+<p>Keep the four oscillator frequencies fixed. Compare an independent pair at each output with one long chain tapped at two points.</p>
+<div class="lab-card">
+<div class="rhythm-controls">
+<div><label for="routing-mode">Routing</label><select id="routing-mode">
+<option value="parallel">Parallel pairs</option>
+<option value="serial">Serial chain</option>
+</select></div>
+<button type="button" id="routing-play" class="button primary">Play tone</button>
+<button type="button" id="routing-stop" class="button" disabled>Stop</button>
+</div>
+<pre id="routing-path">X: A → C
+Y: B2 → B1</pre>
+<label for="routing-depth">B2 modulation depth <output id="routing-depth-value" for="routing-depth">1.50</output></label>
+<input id="routing-depth" type="range" min="0" max="3" value="1.5" step=".05">
+<label for="routing-mix">Output mix <output id="routing-mix-value" for="routing-mix">X only</output></label>
+<input id="routing-mix" type="range" min="0" max="100" value="0" step="5" aria-label="Output mix from X to Y">
+<p id="routing-status" role="status">Ready.</p>
+</div>
+<h2>Predict before playing</h2>
+<p>At X, change B2 depth in Parallel pairs. Decide whether B2 can reach the audible carrier. Switch to Serial chain and repeat. Finally move to Y and compare both routings there. The Y signal is taken from the same B1 oscillator in both examples.</p>
+<p>This sine-only phase-modulation model leaves out feedback and the hardware’s shared B macro. The blend uses a linear crossfade. Use <a href="lessons/03-routing.html#019--add-modulation-to-a-modulator">exercise 019</a> for the separate hardware comparison.</p>
+</article>

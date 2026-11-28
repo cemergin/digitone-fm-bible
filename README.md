@@ -20,6 +20,7 @@ Start with a spare pattern. Record the exercise ID, machine, OS, input note and 
 
 - [Study Guide resource index](reference/study-guide-resources.md)
 - [Video studies and timestamped follow-alongs](reference/video-studies.md)
+- [Academic and cinematic sound-design sources](reference/academic-and-cinematic.md)
 - [Two core FM books](reference/core-books.md)
 - [Interactive lesson notes](reference/interactive-lessons.md)
 - [Classic FM song studies](reference/classic-songs.md)

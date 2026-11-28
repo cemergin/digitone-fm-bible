@@ -21,6 +21,23 @@ FM Tone gives you four operators, C, A, B1 and B2, and eight algorithms. Follow 
 
 Treat LEV as an instrument setting. Use the listening lab's modulation index to reason about the spectrum of a simple pair, then find a comparable sound by ear on hardware. Leave B muted in single-pair exercises and raise A gradually. [Elektron manual, Appendix A.2.1 and B.4–B.6](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
+## FM Tone algorithms
+
+Read these as signal paths. A dotted output tap sends the oscillator to MIX directly, while a solid tap applies its operator envelope. X and Y still share the track AMP envelope. The feedback column identifies the operator with the feedback loop on the diagram. [Elektron OS 1.12 manual, pp. 107 and 109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
+
+| ALGO | Main modulation routes | X tap | Y tap | Feedback |
+| --- | --- | --- | --- | --- |
+| 1 | A and B1 feed C. B2 feeds B1. | C direct | B1 direct | A |
+| 2 | A feeds C. B2 feeds B1 independently. | C direct | B1 direct | B2 |
+| 3 | A fans out to C, B2 and B1. | C and B2 direct | B1 direct | A |
+| 4 | B2 → B1 → A → C. | C direct | B1 direct | B2 |
+| 5 | The linked B operators feed A, which feeds C. | C direct | A direct | B1 |
+| 6 | A and B2 both feed C and B1. | C direct | B1 direct | A |
+| 7 | A feeds C. B2 feeds B1 independently. | C direct plus A enveloped | B1 and B2 enveloped | A |
+| 8 | A feeds C. B2 and B1 have their own audible paths. | C direct plus B2 enveloped | B1 enveloped | B1 |
+
+On the SYN 2 B LEV control, B1 climbs to a peak around 43, falls toward 85, then climbs again. B2 climbs from around 43 to 85 and then stays high. Which movements are heard depends on which operators feed the selected tap, and whether those feeds use the envelope. Use the displayed ratios for B1/B2 and report the single B macro value. [Elektron OS 1.12 manual, p. 109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=109)
+
 ## FM Drum
 
 FM Drum provides a three-operator body with a pitch sweep, plus a second branch for noise and selected transients. The body has its own hold and decay. Wavefolding affects the body branch. Noise and transient levels feed a shared base-width filter and noise envelope. Elektron's block diagram shows a separate operator B path in algorithms 5–7. [Elektron manual, Appendix A.2.2](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf) · [Elektron FM Drum walkthrough](https://www.youtube.com/watch?v=Tpt5ucR32-w)

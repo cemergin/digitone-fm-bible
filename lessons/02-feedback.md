@@ -36,9 +36,9 @@
 
 **Listen.** Return to the more audible MIX endpoint from 009. On four separate notes compare feedback at zero and at a moderate setting with the same modulation amount. Follow the upper edge of each note through the attack.
 
-**Reconstruct.** Choose an algorithm and endpoint whose screen diagram shows the feedback operator affecting the audible path through a modulation envelope. Check the path by toggling FDBK on a held note. Route the relevant A or B group with ATK 0, DEC 22, END 0 and its TRG switch ON. Set its LEV near 45. Leave AMP on a longer decay or sustained gate. Compare FDBK 0 and 35 on identical trigs. [Elektron OS 1.12 manual, Appendices A.2.1 and B.3](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+**Reconstruct.** Use ALGO 1 at X, with C and A ratios 1.00. Here operator A receives feedback and sends its enveloped signal to C. Set A ATK 0, DEC 22, END 0 and ATRG ON. Set A LEV near 45 and B LEV to zero. Leave AMP on a longer decay or sustained gate. Compare FDBK 0 and 35 on identical trigs. [Elektron OS 1.12 manual, Appendices A.2.1 and B.3](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
-**Experiment.** Keep feedback fixed and increase the active group’s END to 12. Check how much of the brighter edge remains on the held portion. If the tail becomes noisy, lower FDBK or END and compare the two adjustments one at a time.
+**Experiment.** Keep feedback fixed and increase the A END to 12. Check how much of the brighter edge remains on the held portion. If the tail becomes noisy, lower FDBK or END and compare the two adjustments one at a time.
 
 **Apply.** Build a two-note low-register figure with a short bite and a soft tail. Lock a raised END on its final note so that the tail becomes the accent.
 
