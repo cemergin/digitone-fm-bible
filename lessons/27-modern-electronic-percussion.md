@@ -1,0 +1,85 @@
+# Chapter 27 — Modern electronic percussion
+
+**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and [effects comparisons](06-filters-gain-effects.md). Start dry and match playback loudness when comparing altered hits. Adjust track headroom before trying more drive.
+
+## 209 — Add a rough edge to an industrial kick
+
+**Listen.** Compare a low kick with a version that has an audible midrange edge after the click.
+
+**Reconstruct.** Use [202](26-iconic-drum-machines.md#202--give-a-short-kick-a-hard-leading-edge) with TLEV 0. Increase SYN 1 FOLD from zero until the body brightens. Save the exact value. Add MULTI-MODE low-pass, RESO 0 and ENV 0, and lower FREQ until the sharpest edge recedes.
+
+**Experiment.** Restore FOLD 0 and use moderate FX OVER in PRE at the same cutoff. Match the two output recordings and compare the sound immediately after onset.
+
+**Apply.** Put the rough kick on the last downbeat of an otherwise dry four-bar pattern.
+
+## 210 — Turn a long sub kick into a tuned bass
+
+**Listen.** In a long decay, identify the point where a tuner can settle on the note. [Roland’s discussion of the 808 in hip-hop](https://articles.roland.com/retracing-the-roland-sound-in-hip-hop/)
+
+**Reconstruct.** Begin with [201](iv-fm-drum-pilot.md#201--deep-sub-kick) at MIDI 36. Use SDEP 14, STIM 10, DEC 70 and no noise. Check the steady tail against the source MIDI note, then program MIDI 36, 43, 39 and 36 over four bars.
+
+**Experiment.** Shorten DEC on a note that overlaps the next entrance. Compare the original and edited bass against a quiet short kick. Keep the long tail’s pitch fixed as you change its duration.
+
+**Apply.** Use a long anchor at the phrase start and a short pitched answer under a syncopated drum.
+
+## 211 — Make a fast kick keep space for the next beat
+
+**Listen.** At a fast tempo, follow the gap between a kick’s body and the next attack rather than judging the kick in isolation.
+
+**Reconstruct.** Use 202 with SDEP 33 at 150 BPM. Program quarter notes and add an eighth-note pickup before beat 4. Set body DEC 30, add FX OVER in POST until the midrange is audible, and copy the pattern with body DEC 18 on the pickup.
+
+**Experiment.** Compare the shortened pickup with lower drive on that trig and the original decay. Match playback levels of the two loops.
+
+**Apply.** Save a long and short kick variant. Use the short one in the fastest part of a break.
+
+## 212 — Turn a pitch sweep into an electro zap
+
+**Listen.** Hear the difference between the brief sweep in 202 and a pitch descent that reads as its own gesture.
+
+**Reconstruct.** Set MIDI 60, STIM 38, SDEP 57, body DEC 41 and LEV 74. Use A ratio 2.00 with MOD 28, DEC 17 and END 0. Keep NLEV and TLEV zero.
+
+**Experiment.** Halve STIM, and separately halve SDEP. Check which adjustment better retains the sharp attack while shortening the audible fall.
+
+**Apply.** Use the long sweep as a staggered response to a bass note, then use its short variant as a pickup.
+
+## 213 — Leave a rimshot echo in a sparse groove
+
+**Listen.** Revisit [158’s delay study](20-moving-atmospheres.md#158--let-a-delay-repeat-a-change-in-tone). Hear how repeats extend a small source without giving each repeat its own accent.
+
+**Reconstruct.** Set MIDI 67, body DEC 14, LEV 48, A ratio 2.00, MOD 37, DEC 8 and END 0. Select a short hard transient at TLEV 20. At 110 BPM program one offbeat and set a synced delay near three sixteenths, with low feedback and moderate DEL send.
+
+**Experiment.** Record the dry hit and the repeats. Change the delay filtering so successive hits become less prominent. Keep the time and source pitch fixed.
+
+**Apply.** Use the echoes across an empty beat. Leave one later rim hit dry to reset the sense of distance.
+
+## 214 — Make the briefest useful click
+
+**Listen.** In a sparse pattern, find the quietest short sound that still marks the subdivision.
+
+**Reconstruct.** Set body LEV and NLEV to 0. On SYN 4 audition three short TRAN options at TLEV 28 with BASE 0 and WDTH open. Keep the least pitched one. Set BASE near 50 and compare.
+
+**Experiment.** Add a low body on a copy at MIDI 48 with LEV 18 and DEC 8. Match the level and compare whether the click survives under a separate bass.
+
+**Apply.** Place four quiet clicks at offbeat positions and increase TLEV on one without adding a new layer.
+
+## 215 — Turn a snare into a metallic offbeat
+
+**Listen.** Compare [204](26-iconic-drum-machines.md#204--balance-the-noise-against-the-snare-body) with [196’s metal study](25-percussion-foundations.md#196--make-metallic-resonance-with-an-operator-pair). Hear where a ringing component starts to dominate.
+
+**Reconstruct.** Start with 204 on MIDI 59, change A ratio to the nearest value to 1.41, set MOD 48 and END 12, and use body DEC 29. Set NLEV 46 and NDEC 18. Start with NRST ON.
+
+**Experiment.** Raise GRAN gradually and record where you first hear distinct grains. Compare that setting to smooth noise at the same NLEV and play the hits against a dry kick.
+
+**Apply.** Place the metallic snare on the first offbeat of one bar. Repeat the normal snare on the next, keeping their midpoint levels close.
+
+## 216 — Fracture a cymbal with rate reduction
+
+**Listen.** Identify which part of a cymbal sound continues after the first strike. [Gordon Reid’s cymbal synthesis](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
+
+**Reconstruct.** Begin with [205](iv-fm-drum-pilot.md#205--metallic-hi-hat), set NDEC 48 and body DEC 24, and record the longer version. On a copy set FX SRR to a moderate amount and use SR.RT POST. Keep FX OVER zero.
+
+**Experiment.** Compare SR.RT PRE and POST with a narrow low-pass setting and the same FX value. Note which creates the more conspicuous pitched artifacts and where they appear in the tail.
+
+**Apply.** Use the broken cymbal as the final beat of a groove with mostly clean hits.
+
+**Chapter assignment.** Record an eight-bar groove around one treated hit and a matched version with that treatment bypassed. Provide the dry patch settings, control values and routing that distinguish them.

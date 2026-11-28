@@ -36,7 +36,7 @@
 
 **Listen.** Audition the stone knock from [139](18-material-sounds.md#139--put-weight-into-a-stone-knock) dry and then in reverb. Hear the room after the source stops.
 
-**Reconstruct.** Sequence one knock on step 1. Leave at least a bar of silence. Capture a dry pass and a version using moderate AMP REV with a longer pattern reverb decay. Start both from the same kit and note. Record all of the effect tail.
+**Reconstruct.** Sequence one knock on step 1. Leave at least a bar of silence. Capture a dry pass and a version using moderate FX REV with a longer pattern reverb decay. Start both from the same kit and note. Record all of the effect tail.
 
 **Experiment.** Preserve the send and use a shorter AMP DEC on the source. Compare the end of the knock with the end of the recorded tail. Lower the send for a third take until the strike still dominates.
 

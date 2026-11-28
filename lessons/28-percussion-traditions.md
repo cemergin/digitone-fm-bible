@@ -1,0 +1,75 @@
+# Chapter 28 — Percussion around the world
+
+**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch), and use [217, the darbuka pilot](iv-fm-drum-pilot.md#217--darbuka-inspired-dum-and-tek) for contrasting center and rim articulation. The recordings and instruments come from specific performance traditions. The single patches and step patterns are synthetic listening studies.
+
+## 218 — Contrast a davul-like low strike and light answer
+
+**Listen.** On the Folkways Turkey collection, find a recording credited with davul and hear how low and bright strikes complement the melody. [Recordings and liner notes](https://folkways.si.edu/folk-and-traditional-music-of-turkey/islamica-world/album/smithsonian) · [Türkiye Ministry of Culture and Tourism](https://www.ktb.gov.tr/EN-98686/davul.html)
+
+**Reconstruct.** On MIDI 38 set STIM 18, SDEP 12, body LEV 92 and DEC 47. Use A ratio 1.50, MOD 18, DEC 20 and END 0, with NLEV 18, NDEC 14. On a duplicate use MIDI 55, body LEV 46, DEC 18, BASE 48, NLEV 42 and SDEP 0.
+
+**Experiment.** Compare the two patches at the same note briefly. Restore both MIDI notes and find how little noise the lighter stroke needs to retain its function.
+
+**Apply.** Put a low stroke on the first eighth and a short answer after the next two eighths in your own phrase. Keep the timbral contrast independent of volume.
+
+## 219 — Let a frame-drum-like buzz follow the body
+
+**Listen.** Listen for the membrane and the secondary buzz in a recorded bendir or frame drum with snares. The audible cue to model is a shallow rattle that persists after the initial tone.
+
+**Reconstruct.** Set MIDI 47, SDEP 6, body DEC 34, LEV 76, A ratio near 1.41, MOD 18, DEC 13 and END 0. Use NLEV 34, NDEC 40, NHLD 0 and BASE 50. Move GRAN a short distance from the smooth end and write its value.
+
+**Experiment.** Compare noise-only and body-only recordings, then combine the layers. Shorten NDEC to 18 and hear where the impression of a trailing buzz disappears.
+
+**Apply.** Use a longer buzz only on a quiet response after the main low stroke.
+
+## 220 — Separate a conga-like open tone and slap
+
+**Listen.** Select a track with congas from the Latin jazz collection. Listen for a pitched decay and a brighter short articulation. [Smithsonian Folkways recordings](https://folkways.si.edu/latin-jazz-la-combinacion-perfecta/ragtime-latin-world/music/album/smithsonian)
+
+**Reconstruct.** At MIDI 52 set STIM 10, SDEP 7, body DEC 38 and LEV 82. Use A ratio near 1.41, MOD 25, DEC 19 and END 4. Copy for the slap with body DEC 14, NLEV 36, NDEC 10, BASE 52 and a short TRAN at TLEV 15.
+
+**Experiment.** Hold the note and compare the decay after temporarily muting noise and transient. Bring each back independently on the slap and record what makes the brightest distinction.
+
+**Apply.** Alternate two muted slaps and one open stroke in an original two-bar answer.
+
+## 221 — Give a timbale-like strike a contained ring
+
+**Listen.** Choose a timbales performance from the same collection. Note how much of the metallic ring survives after a strong strike.
+
+**Reconstruct.** Use MIDI 65, body LEV 78, DEC 28, A ratio near 1.62, MOD 43, DEC 17, END 8. Turn SDEP off and add a short transient at TLEV 20. Leave NLEV zero.
+
+**Experiment.** Compare MIDI 61 and 67 with the same settings. Lower A END on the brighter hit until it separates from a simultaneous high percussion line.
+
+**Apply.** Play a two-register fill into a low drum, leaving one empty subdivision between them.
+
+## 222 — Make a güiro-like scrape from pulses
+
+**Listen.** Listen for the tiny repeating pulses in a güiro stroke and how a short stroke differs from a longer one. [Smithsonian Folkways overview and recordings](https://folkways.si.edu/news-and-press/unesco-collection-week-60-an-overview-of-contemporary-folk-music-in-cuba-and-croatia)
+
+**Reconstruct.** Use body LEV 0, NLEV 72, NDEC 30, BASE 50 and WDTH 50. Start with GRAN at the smooth end and NRST OFF. Raise GRAN until individual pulses emerge. Leave TLEV 0.
+
+**Experiment.** Compare a continuous burst and a short retrig sequence using the smoother noise version. Match output levels and identify how the event spacing changes the direction or speed impression.
+
+**Apply.** Alternate one long scrape and two short ones. Leave their accents quiet enough for the low drum to carry the phrase.
+
+## 223 — Give a maraca-like layer a soft rebound
+
+**Listen.** In Los Gaiteros de San Jacinto, follow the shaker layer separate from the low drums. [*Un Fuego de Sangre Pura* recordings and credits](https://folkways.si.edu/los-gaiteros-de-san-jacinto/un-fuego-de-sangre-pura-from-colombia/latin-world/music/album/smithsonian)
+
+**Reconstruct.** Set body LEV and TLEV to 0. Use NLEV 51, NDEC 17, BASE 49, WDTH 57, GRAN just off the smooth end, and NRST OFF. Program eighth notes and alternate NLEV 51 and 33.
+
+**Experiment.** Lengthen NDEC on alternate accents, then compare with equal lengths and light microtiming on the weaker notes. Keep the stronger pulses steady.
+
+**Apply.** Add the layer under a pitched phrase. Lower it until it supplies a subdivision without hiding the main accents.
+
+## 224 — Give a cumbia-inspired pattern a low and high drum articulation
+
+**Listen.** Use the Los Gaiteros album and liner notes to identify the tambora among the listed drums. Focus on its place within a specific ensemble recording. [Folkways album and credits](https://folkways.si.edu/los-gaiteros-de-san-jacinto/un-fuego-de-sangre-pura-from-colombia/latin-world/music/album/smithsonian)
+
+**Reconstruct.** Use MIDI 40, body DEC 40, LEV 88, SDEP 8, STIM 16 and NLEV 13, NDEC 12. Make a hard-attack copy at MIDI 56, body DEC 15, LEV 45, BASE 45 and one short transient at TLEV 32. At 96 BPM try low hits on steps 1 and 9 and the short answer on steps 7 and 15. Add the shaker from 223 on a separate track.
+
+**Experiment.** Swap the spacing of the two high answers while keeping the low strokes fixed. Compare with and without the shaker to hear where the phrase still moves.
+
+**Apply.** Develop an original cumbia-inspired eight-bar study. Credit the track you used and describe one rhythmic relationship you heard before inventing your own response.
+
+**Chapter assignment.** Record two distinct sketches, one over the 2+2+2+3 grouping of 217 using the strokes from 218, and one using 224. Include a recording credit for each and a cue sheet showing your programmed steps and articulations.

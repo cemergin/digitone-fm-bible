@@ -46,7 +46,7 @@
 
 **Listen.** Play a dry motor gesture from 146. Identify the part of its sound that should stop when the mechanism stops.
 
-**Reconstruct.** Program two long motor notes and leave a bar empty afterward. Record dry, then set moderate AMP REV send and repeat with the same gates. Use a reverb decay short enough that the gap still ends in near silence. Capture the whole tail.
+**Reconstruct.** Program two long motor notes and leave a bar empty afterward. Record dry, then set moderate FX REV send and repeat with the same gates. Use a reverb decay short enough that the gap still ends in near silence. Capture the whole tail.
 
 **Experiment.** Put a shorter gate on the last note but preserve the send. Compare the audible motor cutoff with the end of the room response.
 

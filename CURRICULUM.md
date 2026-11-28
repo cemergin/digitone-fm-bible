@@ -1,6 +1,6 @@
 # FM Bible curriculum
 
-The complete course is planned for 256 exercises and 32 composition assignments. Each chapter has eight exercise slots and one assignment. The four-volume structure, the pilot release size and Volume IV's named topics come from the Digitone FM Study Guide discussion. The ordering below gives the recovered plan a working chapter map.
+The course contains 256 exercises and 32 chapter assignments. Each chapter has eight exercise slots and one assignment. The four-volume structure, the pilot release size and Volume IV's named topics come from the Digitone FM Study Guide discussion. The ordering below gives the recovered plan a working chapter map.
 
 ## Pilot v0.1
 
@@ -67,10 +67,10 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 | Chapter | Exercise slots | Eight topics in ID order | Chapter assignment |
 | --- | --- | --- | --- |
 | 25. [Percussion fundamentals](lessons/25-percussion-foundations.md) | 193–200 | Sine kick, click and body, noise burst, metallic strike, hollow membrane, repeatable drum, humanized drum, wavefolded percussion | Build a kit that contrasts body, noise and transient. |
-| 26. Iconic drum machines | 201–208 | Deep sub kick, punchy techno kick, electronic snare, noise and body snare, metallic hi-hat, electronic cowbell, synthetic tom, digital clap | Construct an eight-voice electronic kit. |
-| 27. Modern electronic percussion | 209–216 | Industrial techno kick, tuned 808 bass, hard techno kick, electro zap, dub techno rimshot, minimal click, metallic IDM snare, broken digital cymbal | Compose a groove around one highly processed hit. |
-| 28. Percussion around the world | 217–224 | Darbuka, davul, bendir or def, conga, timbales, güiro, maracas, cumbia tambora | Build synthetic cumbia and Anatolian 9/8 studies with credited listening references. |
-| 29. Acoustic materials and tuned percussion | 225–232 | Wooden claves, temple block, slit drum, steel pan, gamelan gong, kalimba, ceramic percussion, glass chimes | Build a trio of pitched percussion sounds with distinct material cues. |
-| 30. Experimental percussion | 233–240 | Crushed circuits, falling machinery, alien hand drum, exploding crystal, mechanical insect, hydraulic impact, particle snare, impossible cymbal | Arrange an eight-bar study around changes in grain and resonance. |
-| 31. Percussion as melody | 241–248 | Percussive electric piano, metallic bass, synthetic marimba, drum-machine acid, hollow pluck, singing percussion, harmonic drum chords, percussive drone | Write a melodic section with FM Drum voices. |
-| 32. Rhythmic systems | 249–256 | One-track drum machine, morphing drum kit, West African-inspired polyrhythm, Anatolian aksak, cumbia groove, autonomous percussion, rhythm into texture, living drum orchestra | Compose a piece with FM Drum providing drums, bass, melody and atmosphere. |
+| 26. [Iconic drum machines](lessons/26-iconic-drum-machines.md) | 201–208 | Deep sub kick, punchy techno kick, electronic snare, noise and body snare, metallic hi-hat, electronic cowbell, synthetic tom, digital clap | Construct an eight-voice electronic kit. |
+| 27. [Modern electronic percussion](lessons/27-modern-electronic-percussion.md) | 209–216 | Industrial techno kick, tuned 808 bass, hard techno kick, electro zap, dub techno rimshot, minimal click, metallic IDM snare, broken digital cymbal | Compose a groove around one highly processed hit. |
+| 28. [Percussion around the world](lessons/28-percussion-traditions.md) | 217–224 | Darbuka, davul, bendir or def, conga, timbales, güiro, maracas, cumbia tambora | Build synthetic cumbia and Anatolian 9/8 studies with credited listening references. |
+| 29. [Acoustic materials and tuned percussion](lessons/29-acoustic-materials.md) | 225–232 | Wooden claves, temple block, slit drum, steel pan, gamelan gong, kalimba, ceramic percussion, glass chimes | Build a trio of pitched percussion sounds with distinct material cues. |
+| 30. [Experimental percussion](lessons/30-experimental-percussion.md) | 233–240 | Crushed circuits, falling machinery, alien hand drum, exploding crystal, mechanical insect, hydraulic impact, particle snare, impossible cymbal | Arrange an eight-bar study around changes in grain and resonance. |
+| 31. [Percussion as melody](lessons/31-percussion-as-melody.md) | 241–248 | Percussive electric piano, metallic bass, synthetic marimba, drum-machine acid, hollow pluck, singing percussion, harmonic drum chords, percussive drone | Write a melodic section with FM Drum voices. |
+| 32. [Rhythmic systems](lessons/32-rhythmic-systems.md) | 249–256 | One-track drum machine, morphing drum kit, West African-inspired polyrhythm, Anatolian aksak, cumbia groove, autonomous percussion, rhythm into texture, living drum orchestra | Compose a piece with FM Drum providing drums, bass, melody and atmosphere. |
