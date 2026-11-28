@@ -1,0 +1,75 @@
+# FM Bible curriculum
+
+The complete course is planned for 256 exercises and 32 composition assignments. Each chapter has eight exercise slots and one assignment. The four-volume structure, the pilot release size and Volume IV's named topics come from the Digitone FM Study Guide discussion. The ordering below gives the recovered plan a working chapter map.
+
+## Pilot v0.1
+
+| Volume | Pilot IDs and subjects | Current material |
+| --- | --- | --- |
+| I — FM foundations | 001–004 carrier, depth, ratio and timbre envelope. 009 feedback. | [001–004](lessons/01-fm-fundamentals.md), [009](lessons/02-feedback.md) |
+| II — Instruments and musical vocabulary | 065 electric piano, 073 mallet, 081 FM bass, 089 brass, 113 FM Tone kick. | [Volume II pilot](lessons/ii-instruments-pilot.md) |
+| III — Experimental sound design | 129 drone, 137 glass texture, 145 mechanical gesture, 153 moving atmosphere, 185 generative motif, 192 scene study. | [Volume III pilot](lessons/iii-experimental-pilot.md) |
+| IV — The Rhythm Laboratory | 201 sub kick, 205 metallic hi-hat, 217 dum and tek, 239 particle snare. | [201, 205, 217, 239](lessons/iv-fm-drum-pilot.md) |
+
+## Guided research
+
+| Curriculum | Reading and listening |
+| --- | --- |
+| II, Chapters 9–16 | [Classic FM song studies](reference/classic-songs.md) |
+| I and II | [Reading path for Massey, Chowning and Bristow](reference/core-books.md) |
+| I and II | [FM history, classic patches and recording studies](reference/fm-history-and-patches.md) |
+| I–IV | [Video studies and timestamped follow-alongs](reference/video-studies.md) |
+| I–IV | [Interactive exercises and listening references](reference/interactive-lessons.md) |
+| IV | [Recovered rhythm laboratory references](reference/study-guide-resources.md) |
+
+## Volume I — FM foundations
+
+| Chapter | Exercise slots | Chapter assignment |
+| --- | --- | --- |
+| 1. The two-operator instrument | 001–008 | Compose a bassline and a phrase that share notes and contrast timbre. |
+| 2. Feedback and waveform | 009–016 | Build an eight-bar hook from three versions of one oscillator patch. |
+| 3. Parallel and serial routing | 017–024 | Arrange two timbres that swap foreground and background using MIX. |
+| 4. Envelopes and retriggering | 025–032 | Write a rhythm whose accents come from envelope behavior. |
+| 5. Pitch, ratios and key tracking | 033–040 | Adapt one patch to a bass register and a treble register. |
+| 6. Filters, gain and effects | 041–048 | Record dry, filtered and spatial readings of the same phrase. |
+| 7. Parameter locks and performance | 049–056 | Perform a pattern with both fixed and live timbral changes. |
+| 8. Designing from a reference | 057–064 | Rebuild a timbral gesture and document the controls that create it. |
+
+## Volume II — Instruments and musical vocabulary
+
+| Chapter | Exercise slots | Chapter assignment |
+| --- | --- | --- |
+| 9. Electric keys | 065–072 | Write a chord-and-answer sketch with two velocity responses. |
+| 10. Bells, mallets and metal | 073–080 | Orchestrate three kinds of decay in a short round. |
+| 11. Bass | 081–088 | Record three basslines with different modulation attacks. |
+| 12. Brass and reeds | 089–096 | Arrange two phrases that vary brightness across a held note. |
+| 13. Plucked and bowed sounds | 097–104 | Contrast a pluck and a swell on the same four notes. |
+| 14. Yamaha and classic FM architecture | 105–112 | Translate the audible structure of a sourced six-operator example to FM Tone. |
+| 15. Percussion with FM Tone | 113–120 | Build a three-voice FM Tone kit for later comparison with FM Drum. |
+| 16. Genre and arrangement studies | 121–128 | Make an eight-bar sketch guided by a credited listening reference. |
+
+## Volume III — Experimental sound design
+
+| Chapter | Exercise slots | Chapter assignment |
+| --- | --- | --- |
+| 17. Drones | 129–136 | Record a drone whose internal motion changes across a minute. |
+| 18. Glass, stone and imagined materials | 137–144 | Build three gestures that suggest different materials. |
+| 19. Machines and mechanical gestures | 145–152 | Score a short machine cycle using three related timbres. |
+| 20. Moving atmospheres | 153–160 | Arrange a foreground cue and a slow-moving background. |
+| 21. Psychoacoustic studies | 161–168 | Make a matched-level A/B study around one perceptual effect. |
+| 22. Space and cinematic sound | 169–176 | Score an entrance, transition and exit with related patches. |
+| 23. Generative synthesis | 177–184 | Record a pattern whose layers repeat on different cycles. |
+| 24. Experimental composition | 185–192 | Produce a short scene with a generative motif and an audible ending. |
+
+## Volume IV — The Rhythm Laboratory
+
+| Chapter | Exercise slots | Eight topics in ID order | Chapter assignment |
+| --- | --- | --- | --- |
+| 25. Percussion fundamentals | 193–200 | Sine kick, click and body, noise burst, metallic strike, hollow membrane, repeatable drum, humanized drum, wavefolded percussion | Build a kit that contrasts body, noise and transient. |
+| 26. Iconic drum machines | 201–208 | Deep sub kick, punchy techno kick, electronic snare, noise and body snare, metallic hi-hat, electronic cowbell, synthetic tom, digital clap | Construct an eight-voice electronic kit. |
+| 27. Modern electronic percussion | 209–216 | Industrial techno kick, tuned 808 bass, hard techno kick, electro zap, dub techno rimshot, minimal click, metallic IDM snare, broken digital cymbal | Compose a groove around one highly processed hit. |
+| 28. Percussion around the world | 217–224 | Darbuka, davul, bendir or def, conga, timbales, güiro, maracas, cumbia tambora | Build synthetic cumbia and Anatolian 9/8 studies with credited listening references. |
+| 29. Acoustic materials and tuned percussion | 225–232 | Wooden claves, temple block, slit drum, steel pan, gamelan gong, kalimba, ceramic percussion, glass chimes | Build a trio of pitched percussion sounds with distinct material cues. |
+| 30. Experimental percussion | 233–240 | Crushed circuits, falling machinery, alien hand drum, exploding crystal, mechanical insect, hydraulic impact, particle snare, impossible cymbal | Arrange an eight-bar study around changes in grain and resonance. |
+| 31. Percussion as melody | 241–248 | Percussive electric piano, metallic bass, synthetic marimba, drum-machine acid, hollow pluck, singing percussion, harmonic drum chords, percussive drone | Write a melodic section with FM Drum voices. |
+| 32. Rhythmic systems | 249–256 | One-track drum machine, morphing drum kit, West African-inspired polyrhythm, Anatolian aksak, cumbia groove, autonomous percussion, rhythm into texture, living drum orchestra | Compose a piece with FM Drum providing drums, bass, melody and atmosphere. |

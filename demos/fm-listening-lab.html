@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-operator listening lab · The FM Bible</title>
+<style>
+  :root { color-scheme: light; font: 17px/1.6 system-ui, sans-serif; }
+  body { margin: 0; background: #f5f2eb; color: #261d1b; }
+  main { max-width: 51rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+  h1, h2 { line-height: 1.15; }
+  h1 { font-family: Georgia, serif; font-size: clamp(2rem, 6vw, 3.4rem); margin-bottom: .5rem; }
+  h2 { font-size: 1.2rem; }
+  a { color: #8b3322; }
+  fieldset, figure { margin: 1.5rem 0; padding: 1rem; border: 1px solid #ac9b8b; border-radius: .5rem; }
+  legend { font-weight: bold; }
+  .controls { display: grid; grid-template-columns: repeat(auto-fit,minmax(13rem,1fr)); gap: .8rem 1.2rem; }
+  label { display: block; font-weight: 600; }
+  input[type=range], select { width: 100%; box-sizing: border-box; accent-color: #8b3322; }
+  select, button { font: inherit; padding: .35rem .65rem; }
+  button { border: 1px solid #803021; border-radius: .3rem; background: #8b3322; color: white; cursor: pointer; }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #235869; outline-offset: 2px; }
+  button:disabled { background: #725e56; border-color: #725e56; cursor: default; }
+  canvas { display: block; width: 100%; height: 14rem; }
+  figcaption { margin-top: .75rem; }
+  .playback { display: flex; gap: .6rem; margin-top: 1rem; align-items: center; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <a href="../README.md">The FM Bible</a>
+  <h1>Two-operator listening lab</h1>
+  <p>One sine modulates the phase of another. Compare ratios, modulation depth and a bright attack at a fixed carrier frequency of 220 Hz.</p>
+
+  <fieldset>
+    <legend>Sound</legend>
+    <div class="controls">
+      <div>
+        <label for="example">Example</label>
+        <select id="example">
+          <option value="sine">Sine carrier</option>
+          <option value="equal">Equal ratios</option>
+          <option value="odd">Odd partials</option>
+          <option value="metal">Metallic</option>
+          <option value="attack">Bright attack</option>
+          <option value="custom">Custom</option>
+        </select>
+      </div>
+      <div>
+        <label for="ratio">Modulator / carrier <output id="ratio-value" for="ratio">1.000</output></label>
+        <input id="ratio" type="range" min=".25" max="4" step=".001" value="1">
+      </div>
+      <div>
+        <label for="index">Modulation index <output id="index-value" for="index">0.00</output></label>
+        <input id="index" type="range" min="0" max="5" step=".01" value="0">
+      </div>
+      <div>
+        <label for="envelope">Index envelope</label>
+        <select id="envelope"><option value="steady">Steady</option><option value="decay">Fast decay</option></select>
+      </div>
+    </div>
+    <div class="playback">
+      <button id="play" type="button">Play tone</button>
+      <button id="stop" type="button" disabled>Stop</button>
+      <span id="status" role="status"></span>
+    </div>
+  </fieldset>
+
+  <figure>
+    <h2>Partial amplitudes</h2>
+    <canvas id="spectrum" aria-hidden="true"></canvas>
+    <figcaption id="peak-text"></figcaption>
+  </figure>
+
+  <p>Each line shows the magnitude of a sine component within 0–5 kHz. The plot uses the selected index at note onset. The fast-decay example approaches index zero as the sound plays. Reflected components combine with their signs before the plot takes their magnitudes. The model uses the sine pair studied by Chowning. [<a href="https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf">Paper</a>]</p>
+</main>
+<script>
+'use strict';
+
+const carrierHz = 220;
+const maxFrequency = 5000;
+const options = {
+  sine: [1, 0, 'steady'],
+  equal: [1, 1.2, 'steady'],
+  odd: [2, 1.8, 'steady'],
+  metal: [1.414, 2.2, 'steady'],
+  attack: [1, 3, 'decay'],
+};
+const byId = (id) => document.getElementById(id);
+const example = byId('example');
+const ratio = byId('ratio');
+const index = byId('index');
+const envelope = byId('envelope');
+const play = byId('play');
+const stop = byId('stop');
+const status = byId('status');
+const canvas = byId('spectrum');
+let audioContext;
+let activeNote;
+
+function bessel(order, depth) {
+  const halfDepth = depth / 2;
+  let term = 1;
+  for (let value = 1; value <= order; value += 1) term *= halfDepth / value;
+  let sum = term;
+  for (let step = 1; step <= 28; step += 1) {
+    term *= -(halfDepth * halfDepth) / (step * (order + step));
+    sum += term;
+    if (Math.abs(term) < 1e-15) break;
+  }
+  return sum;
+}
+
+function partials(modulatorRatio, depth) {
+  const byFrequency = new Map();
+  for (let order = -24; order <= 24; order += 1) {
+    const frequency = carrierHz * (1 + order * modulatorRatio);
+    const roundedFrequency = Math.round(Math.abs(frequency) * 1000) / 1000;
+    if (!roundedFrequency || roundedFrequency > maxFrequency) continue;
+    const orderSign = order < 0 && order % 2 !== 0 ? -1 : 1;
+    const coefficient = bessel(Math.abs(order), depth) * orderSign * Math.sign(frequency);
+    byFrequency.set(roundedFrequency, (byFrequency.get(roundedFrequency) || 0) + coefficient);
+  }
+  return [...byFrequency]
+    .map(([frequency, coefficient]) => [frequency, Math.abs(coefficient)])
+    .filter(([, magnitude]) => magnitude >= .005);
+}
+
+function drawSpectrum(points) {
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  const density = window.devicePixelRatio || 1;
+  canvas.width = Math.round(width * density);
+  canvas.height = Math.round(height * density);
+  const plot = canvas.getContext('2d');
+  plot.scale(density, density);
+  const x0 = 35;
+  const x1 = width - 14;
+  const y0 = 18;
+  const y1 = height - 32;
+  const x = (frequency) => x0 + (x1 - x0) * frequency / maxFrequency;
+  const y = (magnitude) => y1 - (y1 - y0) * magnitude / 1.2;
+  plot.font = '12px system-ui';
+  plot.fillStyle = '#614b45';
+  plot.strokeStyle = '#cebcaf';
+  for (const magnitude of [0, .5, 1]) {
+    const lineY = y(magnitude);
+    plot.fillText(String(magnitude), 3, lineY + 4);
+    plot.beginPath();
+    plot.moveTo(x0, lineY);
+    plot.lineTo(x1, lineY);
+    plot.stroke();
+  }
+  const tickStep = width < 400 ? 2000 : 1000;
+  for (let frequency = 0; frequency <= maxFrequency; frequency += tickStep) {
+    const label = frequency === 0 ? '0' : (frequency / 1000) + 'k';
+    plot.fillText(label, x(frequency) - plot.measureText(label).width / 2, y1 + 19);
+  }
+  plot.strokeStyle = '#8b3322';
+  plot.lineWidth = 2;
+  for (const [frequency, magnitude] of points) {
+    plot.beginPath();
+    plot.moveTo(x(frequency), y1);
+    plot.lineTo(x(frequency), y(magnitude));
+    plot.stroke();
+  }
+}
+
+function update() {
+  byId('ratio-value').value = Number(ratio.value).toFixed(3);
+  byId('index-value').value = Number(index.value).toFixed(2);
+  const points = partials(Number(ratio.value), Number(index.value));
+  drawSpectrum(points);
+  const strongest = [...points].sort((left, right) => right[1] - left[1]).slice(0, 5);
+  const peaks = strongest.map(([frequency, amplitude]) =>
+    frequency.toFixed(1) + ' Hz (' + amplitude.toFixed(2) + ')');
+  byId('peak-text').textContent = 'Strongest partials in view. ' + peaks.join(', ') + '.';
+}
+
+function endNote() {
+  if (!activeNote) return;
+  const note = activeNote;
+  activeNote = undefined;
+  const now = audioContext.currentTime;
+  note.gain.gain.cancelScheduledValues(now);
+  note.gain.gain.setTargetAtTime(0, now, .008);
+  note.source.stop(now + .04);
+  stop.disabled = true;
+}
+
+function renderTone(context, modulatorRatio, depth, falling) {
+  const frameCount = Math.round(context.sampleRate * 1.75);
+  const buffer = context.createBuffer(1, frameCount, context.sampleRate);
+  const samples = buffer.getChannelData(0);
+  for (let frame = 0; frame < frameCount; frame += 1) {
+    const time = frame / context.sampleRate;
+    const edge = Math.min(1, time / .012, (frameCount - frame - 1) / (.035 * context.sampleRate));
+    const modulation = falling ? depth * Math.exp(-time / .22) : depth;
+    const carrierPhase = 2 * Math.PI * carrierHz * time;
+    samples[frame] = .12 * edge * Math.sin(carrierPhase + modulation * Math.sin(carrierPhase * modulatorRatio));
+  }
+  return buffer;
+}
+
+play.addEventListener('click', async () => {
+  play.disabled = true;
+  try {
+    audioContext ??= new AudioContext();
+    await audioContext.resume();
+    endNote();
+    const source = audioContext.createBufferSource();
+    const gain = audioContext.createGain();
+    source.buffer = renderTone(audioContext, Number(ratio.value), Number(index.value), envelope.value === 'decay');
+    source.connect(gain).connect(audioContext.destination);
+    activeNote = { source, gain };
+    source.onended = () => {
+      source.disconnect();
+      gain.disconnect();
+      if (activeNote?.source !== source) return;
+      activeNote = undefined;
+      stop.disabled = true;
+      status.textContent = 'Finished.';
+    };
+    source.start();
+    stop.disabled = false;
+    status.textContent = 'Playing.';
+  } catch {
+    stop.disabled = true;
+    status.textContent = 'Audio could not start in this browser.';
+  } finally {
+    play.disabled = false;
+  }
+});
+
+stop.addEventListener('click', () => {
+  endNote();
+  status.textContent = 'Stopped.';
+});
+
+example.addEventListener('change', () => {
+  const settings = options[example.value];
+  if (settings) [ratio.value, index.value, envelope.value] = settings;
+  update();
+});
+for (const control of [ratio, index, envelope]) {
+  control.addEventListener('input', () => {
+    example.value = 'custom';
+    update();
+  });
+}
+window.addEventListener('resize', update);
+update();
+</script>
+</body>
+</html>

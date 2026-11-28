@@ -1,0 +1,221 @@
+from dataclasses import dataclass
+from html import escape
+from pathlib import Path
+import re
+import shutil
+from urllib.parse import urlsplit, urlunsplit
+
+from markdown import Markdown
+from markdown.extensions.toc import TocExtension
+
+ROOT = Path(__file__).resolve().parents[1]
+DIST = ROOT / "dist"
+VOLUMES = (
+    ("FM foundations", "Hear how operators, ratios and envelopes shape a note."),
+    ("Instruments", "Build keys, bass, mallets, brass and a kick."),
+    ("Experiments", "Make drones, mechanical gestures and patterns that evolve."),
+    ("Rhythm laboratory", "Shape kicks, hats, hand drums and granular percussion."),
+)
+EXERCISE = re.compile(r"^(#{1,2}) (\d{3}) — (.+)$", re.MULTILINE)
+LESSON_HEADING = re.compile(r'(<h[12] id="[^"]+">(\d{3}) — [^\n]+?</h[12]>)')
+SPECTRUM_LESSONS = {"001", "002", "003", "004", "089", "137", "145"}
+
+
+@dataclass
+class Exercise:
+    number: str
+    title: str
+    source: Path
+    anchor: str
+
+    @property
+    def volume(self):
+        return (int(self.number) - 1) // 64 + 1
+
+    @property
+    def href(self):
+        return self.source.relative_to(ROOT).with_suffix(".html").as_posix() + "#" + self.anchor
+
+
+def slug(text, separator="-"):
+    return re.sub(r"[^\w -]", "", text.lower()).replace(" ", separator)
+
+
+def convert_links(html):
+    def replace(match):
+        raw_url = match[1]
+        parsed = urlsplit(raw_url)
+        if parsed.scheme or parsed.netloc or not parsed.path.endswith(".md"):
+            return match[0]
+        route = Path(parsed.path).with_suffix(".html").as_posix()
+        if raw_url.startswith("../"):
+            route = "../" + route.removeprefix("../")
+        return 'href="' + urlunsplit(("", "", route, parsed.query, parsed.fragment)) + '"'
+
+    return re.sub(r'href="([^"]+)"', replace, html)
+
+
+def shell(title, body, *, base="", extra_script=""):
+    full_title = "The FM Bible" if not title else f"{escape(title)} · The FM Bible"
+    scripts = f'<script src="{base}app.js" defer></script>'
+    if extra_script:
+        scripts += f'<script src="{base}{extra_script}" defer></script>'
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A hands-on course in FM synthesis for the Elektron Digitone II.">
+<title>{full_title}</title>
+<link rel="stylesheet" href="{base}style.css">
+{scripts}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="{base}index.html"><span class="brand-icon" aria-hidden="true">∿</span> FM BIBLE</a>
+<nav aria-label="Main"><a href="{base}index.html#lessons">Lessons</a><a href="{base}labs.html">Labs</a><a href="{base}reference/classic-songs.html">Songs</a><a href="{base}library.html">Library</a><a href="{base}CURRICULUM.html">Roadmap</a></nav>
+</div></header>
+<main id="main">{body}</main>
+<footer class="wrap footer"><span>The FM Bible · Digitone II study guide</span><a href="https://github.com/cemergin/digitone-fm-bible">Source on GitHub</a></footer>
+</body>
+</html>
+"""
+
+
+def library(references):
+    entries = []
+    for source in references:
+        title = source.read_text().splitlines()[0].removeprefix("# ")
+        href = source.relative_to(ROOT).with_suffix(".html").as_posix()
+        entries.append(f'<li><a href="{href}">{escape(title)}</a></li>')
+    return shell("Library", f"""<div class="wrap prose"><p class="eyebrow">Read and listen</p><h1>Research library</h1>
+<p>Find listening guides, synthesis research and the Digitone II controls used in the lessons.</p>
+<ul class="library-list">{"".join(entries)}</ul></div>""")
+
+
+def home(exercises):
+    sections = []
+    for volume, (title, description) in enumerate(VOLUMES, 1):
+        items = [item for item in exercises if item.volume == volume]
+        if not items:
+            continue
+        rows = "".join(
+            f'<li data-search="{escape(f"{item.number} {item.title} {title}", quote=True)}">'
+            f'<a href="{item.href}"><span class="mono lesson-id">{item.number}</span>'
+            f'<span>{escape(item.title)}</span><span class="completion" data-check="{item.number}" aria-label="Complete" hidden>✓</span></a></li>'
+            for item in items
+        )
+        sections.append(f'<section class="volume"><p class="eyebrow">Volume {volume}</p>'
+                        f'<h3>{title}</h3><p>{description}</p><ul>{rows}</ul></section>')
+    return shell("", f"""<section class="wrap hero">
+<div><p class="eyebrow">Elektron Digitone II · Study guide</p>
+<h1>The FM<br>Bible<span>.</span></h1>
+<p class="deck">Learn to hear what each operator does. Start with a sine wave and work toward instruments, rhythms and longer pieces.</p>
+<div class="actions"><a class="button primary" href="{exercises[0].href}">Start with a sine</a><a class="button" href="labs.html">Open the labs</a></div>
+</div>
+<div class="scope"><div class="scope-label"><span>02 / SINE OPERATORS</span><span>220 Hz</span></div>
+<canvas id="hero-wave" width="900" height="440" aria-hidden="true"></canvas>
+<div class="scope-foot"><label for="hero-index">Modulation index <output id="hero-value" for="hero-index">1.20</output></label>
+<input type="range" id="hero-index" min="0" max="5" step=".05" value="1.2">
+<p>Change the shape here. Hear it in the <a href="demos/fm-listening-lab.html">listening lab</a>.</p></div></div>
+</section>
+<section class="wrap course" id="lessons">
+<div class="course-heading"><div><p class="eyebrow">Practice course</p><h2>Pilot lessons</h2></div>
+<p class="mono" data-progress data-total="{len(exercises)}">{len(exercises)} exercises</p></div>
+<label for="lesson-filter">Find a lesson</label>
+<input id="lesson-filter" type="search" placeholder="Try bass, feedback or drum" autocomplete="off">
+<p id="filter-empty" role="status" hidden>No matching lessons.</p>
+<div class="volume-grid">{"".join(sections)}</div>
+<p class="hardware">Recipes target Digitone II OS 1.12 and await hardware testing. The <a href="CURRICULUM.html">full roadmap</a> lays out 256 exercises.</p>
+</section>""")
+
+
+def labs():
+    return shell("Labs", """<div class="wrap prose">
+<p class="eyebrow">Interactive exercises</p><h1>Listening labs</h1>
+<p>Explore a signal or a rhythm in the browser before programming the hardware patch.</p>
+<section class="lab-card"><h2>Spectrum and sidebands</h2><p>Change ratio and index, then compare the pitch and spectrum.</p>
+<a class="button primary" href="demos/fm-listening-lab.html">Open the FM listening lab</a></section>
+<section class="lab-card"><h2>Accents in 9/8</h2><p>Compare evenly spaced eighth notes with two accent groupings. Toggle steps to hear your own dum and tek pattern.</p>
+<a class="button primary" href="rhythm.html">Open the rhythm lab</a></section>
+</div>""")
+
+
+def render_markdown(source, total):
+    content = source.read_text()
+    title = content.splitlines()[0].removeprefix("# ")
+    parser = Markdown(extensions=["tables", "fenced_code", TocExtension(slugify=slug)])
+    html = convert_links(parser.convert(content))
+    base = "../" if source.parent != ROOT else ""
+    if source.parent.name == "lessons":
+        html = LESSON_HEADING.sub(
+            lambda match: match[1] + practice_controls(match[2], base), html
+        )
+    progress = f'<p class="mono" data-progress data-total="{total}"></p>' if source.parent.name == "lessons" else ""
+    return shell(title, f'<article class="wrap prose">{progress}{html}</article>', base=base)
+
+
+def practice_controls(number, base):
+    activity = ""
+    if number in SPECTRUM_LESSONS:
+        activity = f'<a href="{base}demos/fm-listening-lab.html">Try it in the spectrum lab</a>'
+    elif number == "217":
+        activity = f'<a href="{base}rhythm.html">Play the 9/8 pattern</a>'
+    return (f'<p class="practice-controls"><button class="practice" type="button" data-lesson="{number}" '
+            f'aria-pressed="false">Mark as practiced</button>{activity}</p>')
+
+
+def verify_links():
+    id_pattern = re.compile(r'\bid="([^"]+)"')
+    link_pattern = re.compile(r'\b(?:href|src)="([^"]+)"')
+    ids = {path: set(id_pattern.findall(path.read_text())) for path in DIST.rglob("*.html")}
+    for path in ids:
+        for raw_url in link_pattern.findall(path.read_text()):
+            parsed = urlsplit(raw_url)
+            if parsed.scheme or parsed.netloc:
+                continue
+            target = (path.parent / parsed.path).resolve() if parsed.path else path
+            if not target.is_file():
+                raise ValueError(f"{path.relative_to(DIST)} has missing file {raw_url}")
+            if parsed.fragment and target in ids and parsed.fragment not in ids[target]:
+                raise ValueError(f"{path.relative_to(DIST)} has missing anchor {raw_url}")
+
+
+def build():
+    lessons = sorted((ROOT / "lessons").glob("*.md"))
+    references = sorted((ROOT / "reference").glob("*.md"))
+    exercises = sorted(
+        (Exercise(number, title, source, slug(f"{number} — {title}"))
+         for source in lessons for _, number, title in EXERCISE.findall(source.read_text())),
+        key=lambda exercise: exercise.number,
+    )
+    identifiers = [item.number for item in exercises]
+    if len(identifiers) != len(set(identifiers)):
+        raise ValueError("Exercise numbers must be unique.")
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    DIST.mkdir()
+    for source in [ROOT / "README.md", ROOT / "CURRICULUM.md", *lessons, *references]:
+        output = DIST / source.relative_to(ROOT).with_suffix(".html")
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_text(render_markdown(source, len(exercises)))
+    for filename in ("style.css", "app.js", "rhythm.js"):
+        shutil.copyfile(ROOT / "site" / filename, DIST / filename)
+    rhythm_content = (ROOT / "site" / "rhythm.html").read_text()
+    (DIST / "demos").mkdir(exist_ok=True)
+    demo = (ROOT / "demos/fm-listening-lab.html").read_text()
+    (DIST / "demos/fm-listening-lab.html").write_text(demo.replace("../README.md", "../labs.html"))
+    for filename, html in (
+        ("index.html", home(exercises)),
+        ("labs.html", labs()),
+        ("library.html", library(references)),
+        ("rhythm.html", shell("Accents in 9/8", rhythm_content, extra_script="rhythm.js")),
+    ):
+        (DIST / filename).write_text(html)
+    verify_links()
+    print(f"Built and checked {len(list(DIST.rglob('*.html')))} pages and {len(exercises)} exercises.")
+
+
+if __name__ == "__main__":
+    build()
