@@ -33,8 +33,8 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 | 4. [Envelopes and retriggering](lessons/04-envelopes.md) | 025–032 | Write a rhythm whose accents come from envelope behavior. |
 | 5. [Pitch, ratios and key tracking](lessons/05-pitch-and-scaling.md) | 033–040 | Adapt one patch to a bass register and a treble register. |
 | 6. [Filters, gain and effects](lessons/06-filters-gain-effects.md) | 041–048 | Record dry, filtered and spatial readings of the same phrase. |
-| 7. Parameter locks and performance | 049–056 | Perform a pattern with both fixed and live timbral changes. |
-| 8. Designing from a reference | 057–064 | Rebuild a timbral gesture and document the controls that create it. |
+| 7. [Parameter locks and performance](lessons/07-performance.md) | 049–056 | Perform a pattern with both fixed and live timbral changes. |
+| 8. [Designing from a reference](lessons/08-reference-design.md) | 057–064 | Rebuild a timbral gesture and document the controls that create it. |
 
 ## Volume II — Instruments and musical vocabulary
 
@@ -66,7 +66,7 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 
 | Chapter | Exercise slots | Eight topics in ID order | Chapter assignment |
 | --- | --- | --- | --- |
-| 25. Percussion fundamentals | 193–200 | Sine kick, click and body, noise burst, metallic strike, hollow membrane, repeatable drum, humanized drum, wavefolded percussion | Build a kit that contrasts body, noise and transient. |
+| 25. [Percussion fundamentals](lessons/25-percussion-foundations.md) | 193–200 | Sine kick, click and body, noise burst, metallic strike, hollow membrane, repeatable drum, humanized drum, wavefolded percussion | Build a kit that contrasts body, noise and transient. |
 | 26. Iconic drum machines | 201–208 | Deep sub kick, punchy techno kick, electronic snare, noise and body snare, metallic hi-hat, electronic cowbell, synthetic tom, digital clap | Construct an eight-voice electronic kit. |
 | 27. Modern electronic percussion | 209–216 | Industrial techno kick, tuned 808 bass, hard techno kick, electro zap, dub techno rimshot, minimal click, metallic IDM snare, broken digital cymbal | Compose a groove around one highly processed hit. |
 | 28. Percussion around the world | 217–224 | Darbuka, davul, bendir or def, conga, timbales, güiro, maracas, cumbia tambora | Build synthetic cumbia and Anatolian 9/8 studies with credited listening references. |

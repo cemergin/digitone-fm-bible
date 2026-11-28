@@ -1,0 +1,85 @@
+# Chapter 25 — Percussion fundamentals
+
+**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin each exercise with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and use MIDI 43, a fixed velocity and a gate long enough for the full hit to sound, unless specified. On SYN 3, DEC and LEV control the body. On SYN 4, NDEC and NLEV control the noise branch and TLEV controls the chosen transient’s level. Start with the track filter wide open and effects off. [Elektron OS 1.12 manual, pp. 93–96](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=93)
+
+## 193 — Tune a sine kick by its tail
+
+**Listen.** In the FM Drum pilot’s [deep kick](iv-fm-drum-pilot.md#201--deep-sub-kick), listen for the point where the pitch stops moving and the low tone becomes clear.
+
+**Reconstruct.** Keep A MOD, B MOD, FOLD, FDBK, NLEV and TLEV at zero. Use MIDI 36, C sine, PH.C 0, HOLD 0, body LEV 90 and DEC 52. With SDEP 0, record the tail. Keep the pitch fixed and compare STIM 13 with SDEP 18, then with SDEP 36. Check the last portion against the zero-depth take.
+
+**Experiment.** Keep the chosen SDEP and change STIM from 13 to 28. Note whether you hear a longer slide and whether the final pitch remains the same. Shorten body DEC first if the tail overlaps the next hit.
+
+**Apply.** Use three short kicks and a longer final kick in a four-beat phrase. Maintain one note pitch throughout and change only duration on the last trig.
+
+## 194 — Build a click and a body separately
+
+**Listen.** Focus on the first few milliseconds of an electronic drum and then on the last audible sound. Treat these as two layers with different jobs. [FM Drum walkthrough](https://www.youtube.com/watch?v=Tpt5ucR32-w)
+
+**Reconstruct.** Start from 193 with SDEP 18, STIM 13 and body DEC 41. Set NLEV to 0, NDEC 20, BASE 0 and WDTH fully open. Use TRAN to choose a short, click-like transient. Record TLEV 0, 20 and 45. Then set body LEV to 0 briefly so you can hear the chosen transient alone.
+
+**Experiment.** Restore the matched body level. Raise BASE until the click thins or changes texture and compare it with the unfiltered click at similar level. Keep the body controls fixed.
+
+**Apply.** Give a kick a quiet click by default. Lock a brighter or louder transient onto one accented trig and listen to both with the rest of the pattern.
+
+## 195 — Shape a noise burst
+
+**Listen.** Compare a soft hiss and a tight tick in isolation. Hear how much identifiable pitch remains after the start.
+
+**Reconstruct.** Set body LEV and TLEV to 0. Set NLEV 70, NHLD 0, NDEC 14, BASE 0, WDTH fully open and use the smooth end of GRAN. Turn NRST ON and NRM OFF. Record the burst and compare NDEC 14 and 38 at the same level.
+
+**Experiment.** Keep NDEC 14 and increase NHLD to hear a held segment before decay. Return it to zero and use BASE and WDTH to narrow the branch. Compare noise duration and spectral brightness separately.
+
+**Apply.** Set up three notes on one track using the same pitch. Give every other trig a slightly longer noise tail to imply an opening movement.
+
+## 196 — Make metallic resonance with an operator pair
+
+**Listen.** Compare the pure tone and inharmonic color in the [sideband lab](../demos/fm-listening-lab.html) before applying them to a short hit.
+
+**Reconstruct.** Use ALGO 1, C and A/B sine, zero sweep, body LEV 85, HOLD 0, DEC 35, TLEV and NLEV 0. Keep B MOD 0, and set A MOD 38, A DEC 23 and A END 6. Play MIDI 56 and compare A RATIO 2.00 and the nearest available value to 1.41. Document the actual displayed ratio.
+
+**Experiment.** Restore the ratio you preferred, then compare A END 0 and 12 at the same A DEC. Hear whether the metal impression is mostly in the attack or present into the ring.
+
+**Apply.** Use the short metallic sound to answer a clean kick. Move the answer up a few notes only after locking in an envelope that remains clear.
+
+## 197 — Suggest a hollow membrane
+
+**Listen.** In [Ibi Malik’s doum demonstration](https://darbuka.org/play/the-doum/), follow the low resonant stroke and describe how much high-frequency sound accompanies it. Use the observation as a starting point for an original membrane sound.
+
+**Reconstruct.** Set MIDI 43, C sine, STIM 18, SDEP 10, body HOLD 0, DEC 45 and LEV 90. Keep B MOD 0 and use A RATIO near 1.41, A MOD 20, A DEC 20 and END 0. Leave TLEV and NLEV at 0. Compare with the same patch at A MOD 0.
+
+**Experiment.** Restore A MOD 20 and compare body DEC 26 and 53. Then add a little noise with NLEV near 12 and short NDEC. Keep noise low enough that you can still hear the body’s pitch come forward.
+
+**Apply.** Put one strongly pitched stroke on a downbeat and the shorter version in an answering position. Keep the register fixed for the first pass and vary only body decay.
+
+## 198 — Make an attack repeat
+
+**Listen.** Play four identical hits and listen to the leading edge. Note differences in the rest of the tail separately from the attack.
+
+**Reconstruct.** Use a C sine, SDEP and FOLD 0, body LEV 65, body DEC 24, NLEV 28, NHLD 0 and NDEC 20. Keep NRM and TLEV at zero. Compare eight equal trigs with PH.C 0 and NRST ON against eight with PH.C OFF and NRST ON, then eight with PH.C 0 and NRST OFF. Leave enough silence for the previous hit to die out. [Elektron manual, p. 95](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=95)
+
+**Experiment.** With PH.C fixed at 0, compare NRST settings with body LEV set briefly to zero. Restore the body, mute noise and compare displayed phase 0 and 90 on the same sine. Listen at matched gain.
+
+**Apply.** Use the most consistent version for a fixed repeating pulse. Annotate the phase setting and noise reset separately in your recipe.
+
+## 199 — Add variation with fixed accents
+
+**Listen.** Hear the repeatable patch at the end of 198. Decide what should vary in repeated hits and what must remain steady for the pattern to feel anchored.
+
+**Reconstruct.** Keep C phase at 0 and switch NRST OFF. Enable a small amount of noise at NLEV 25, NDEC 19, while keeping body LEV 70 and DEC 27. At 100 BPM, use steps 1, 5, 9 and 13 for identical trigs. Make a dry reference with NRST ON, then a matching pass with it OFF.
+
+**Experiment.** Keep NRST OFF and lock body DEC to 35 on only step 13. Listen for seeded variation versus the intentional last-hit accent. If they compete, lower NLEV or narrow the noise with WDTH.
+
+**Apply.** Make a bar where the principal accent lands reliably in the same place. Let only the low-level texture vary between passes.
+
+## 200 — Fold the body and keep the noise separate
+
+**Listen.** Compare a rounded body and a bright edge. In a kick or tom the extra edge can change perceived strength even with the same note and decay.
+
+**Reconstruct.** On MIDI 45 use C sine, SDEP 0, body DEC 34, body LEV 82, A and B MOD 0, TLEV 0 and NLEV 0. Record with FOLD 0, then increase FOLD gradually to a clear difference and write the value. Restore FOLD 0, set body LEV 0, and add noise at NLEV 55, NDEC 24. Repeat both FOLD settings on the noise-only patch to hear what stays the same. [Elektron manual, p. 94](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=94)
+
+**Experiment.** Blend the branches and match level between the zero-fold and folded takes. Compare adding body tones with FOLD and raising the noise level instead. Keep all downstream effects off.
+
+**Apply.** Use one folded body as a contrasting hit in a three-sound drum pattern. Leave the two other voices dry and simple so the difference is audible.
+
+**Chapter assignment.** Build a short three-voice kit with a pitched body, a noise-dominant sound and a transient-led hit. Submit a four-bar pattern and exposed takes of each branch. Include the reset settings and one clear comparison at matched playback level.
