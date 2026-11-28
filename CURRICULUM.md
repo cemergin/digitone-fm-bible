@@ -53,14 +53,14 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 
 | Chapter | Exercise slots | Chapter assignment |
 | --- | --- | --- |
-| 17. Drones | 129–136 | Record a drone whose internal motion changes across a minute. |
-| 18. Glass, stone and imagined materials | 137–144 | Build three gestures that suggest different materials. |
-| 19. Machines and mechanical gestures | 145–152 | Score a short machine cycle using three related timbres. |
-| 20. Moving atmospheres | 153–160 | Arrange a foreground cue and a slow-moving background. |
-| 21. Psychoacoustic studies | 161–168 | Make a matched-level A/B study around one perceptual effect. |
+| 17. [Drones](lessons/17-drones.md) | 129–136 | Record a drone whose internal motion changes across a minute. |
+| 18. [Glass, stone and imagined materials](lessons/18-material-sounds.md) | 137–144 | Build three gestures that suggest different materials. |
+| 19. [Machines and mechanical gestures](lessons/19-mechanical-gestures.md) | 145–152 | Score a short machine cycle using three related timbres. |
+| 20. [Moving atmospheres](lessons/20-moving-atmospheres.md) | 153–160 | Arrange a foreground cue and a slow-moving background. |
+| 21. [Psychoacoustic studies](lessons/21-psychoacoustics.md) | 161–168 | Make a matched-level A/B study around one perceptual effect. |
 | 22. [Space and cinematic sound](lessons/22-cinematic-sound.md) | 169–176 | Score an entrance, transition and exit with related patches. |
-| 23. Generative synthesis | 177–184 | Record a pattern whose layers repeat on different cycles. |
-| 24. Experimental composition | 185–192 | Produce a short scene with a generative motif and an audible ending. |
+| 23. [Generative synthesis](lessons/23-generative-synthesis.md) | 177–184 | Record a pattern whose layers repeat on different cycles. |
+| 24. [Experimental composition](lessons/24-experimental-composition.md) | 185–192 | Produce a short scene with a generative motif and an audible ending. |
 
 ## Volume IV — The Rhythm Laboratory
 
