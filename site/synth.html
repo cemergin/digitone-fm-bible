@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play a four-operator FM synthesizer, change its routing, and inspect the sound in real time.">
+  <title>FM Synth Studio · The FM Bible</title>
+  <link rel="stylesheet" href="synth.css">
+  <script src="synth.js" defer></script>
+</head>
+<body>
+<main class="studio">
+  <nav class="navigation" aria-label="Labs">
+    <a href="labs.html">← FM Bible labs</a>
+    <a href="demos/fm-listening-lab.html">Two-operator lab</a>
+  </nav>
+  <header>
+    <h1>FM Synth Studio</h1>
+    <p>Play a note, follow the arrows, and change the sound while it’s held.</p>
+  </header>
+  <div class="toolbar">
+    <label>Patch <select id="patch"></select></label>
+    <label>Algorithm <select id="algorithm"></select></label>
+    <label>Output level <input id="volume" type="range" min="0" max="100" value="65" aria-label="Output level"></label>
+  </div>
+  <div class="workspace">
+    <section class="panel">
+      <h2>Signal path</h2>
+      <div id="signal" class="signal">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+          <g id="connections"></g>
+        </svg>
+        <div id="nodes"></div>
+        <span class="out-node">OUT</span>
+      </div>
+      <p id="path-text" class="detail"></p>
+    </section>
+    <section class="panel analysis">
+      <h2>Output analysis</h2>
+      <div class="plots">
+        <figure><figcaption>Waveform</figcaption><canvas id="wave" aria-label="Live output waveform" role="img"></canvas></figure>
+        <figure><figcaption>Spectrum <span>0–5 kHz</span></figcaption><canvas id="spectrum" aria-label="Live output spectrum from zero to five kilohertz" role="img"></canvas></figure>
+      </div>
+      <p id="voice-status" role="status" class="detail">Ready to play.</p>
+    </section>
+  </div>
+  <section class="panel keyboard-panel">
+    <div class="keyboard-head">
+      <h2>Keyboard</h2>
+      <div class="keyboard-actions">
+        <button id="octave-down" type="button" aria-label="Shift down one octave">−</button>
+        <output id="octave" aria-live="polite">C3–C5</output>
+        <button id="octave-up" type="button" aria-label="Shift up one octave">+</button>
+        <button id="hold" type="button" aria-pressed="false">Hold notes</button>
+        <button id="clear" type="button" disabled>Release all</button>
+      </div>
+    </div>
+    <div id="keyboard" class="keyboard" role="group" aria-label="Piano keyboard"></div>
+    <p class="detail">Click or tap the keys. On a computer, play A W S E D F T G Y H U J K O L P ;. Hold notes to free your hands for patching.</p>
+  </section>
+  <section class="panel editor" aria-labelledby="operator-heading">
+    <div class="editor-head"><h2 id="operator-heading">Operator <span id="operator-name">A</span></h2><label><input type="checkbox" id="enabled" checked> Enabled</label></div>
+    <div id="operator-tabs" class="operator-tabs" role="group" aria-label="Select an operator"></div>
+    <div class="operator-controls">
+      <label>Waveform <select id="shape"><option value="sine">Sine</option><option value="triangle">Triangle</option><option value="square">Square</option><option value="saw">Sawtooth</option></select></label>
+      <label>Destination <select id="destination"></select></label>
+      <label>Frequency ratio <output id="ratio-value" for="ratio"></output><input id="ratio" type="range" min=".25" max="8" step=".01"></label>
+      <label><span id="amount-label">Modulation depth</span> <output id="amount-value" for="amount"></output><input id="amount" type="range" min="0" max="5" step=".01"></label>
+      <label>Decay <output id="decay-value" for="decay"></output><input id="decay" type="range" min=".03" max="3" step=".01"></label>
+      <label>Sustain <output id="sustain-value" for="sustain"></output><input id="sustain" type="range" min="0" max="1" step=".01"></label>
+    </div>
+    <figure class="operator-model"><figcaption>Selected waveform · one cycle</figcaption><canvas id="model" aria-label="Selected operator waveform" role="img"></canvas></figure>
+    <p class="detail">An operator sent to OUT is a carrier. An operator sent to another operator changes its phase. All four ratios are relative to the note you play.</p>
+  </section>
+</main>
+</body>
+</html>

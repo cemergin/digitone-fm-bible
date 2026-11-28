@@ -142,6 +142,8 @@ def labs():
     return shell("Labs", """<div class="wrap prose">
 <p class="eyebrow">Interactive exercises</p><h1>Listening labs</h1>
 <p>Explore a signal or a rhythm in the browser before programming the hardware patch.</p>
+<section class="lab-card"><h2>FM Synth Studio</h2><p>Play a keyboard, patch four operators, and watch the sound change in real time.</p>
+<a class="button primary" href="synth.html">Play the FM synth</a></section>
 <section class="lab-card"><h2>FM exploration lab</h2><p>Compare carrier shapes, ratio and index while listening and watching the live waveform.</p>
 <a class="button primary" href="demos/fm-listening-lab.html">Open the FM exploration lab</a></section>
 <section class="lab-card"><h2>Parallel and serial routing</h2><p>Listen to two independent operator pairs or one cascade. Change the output mix and test where the upstream modulator is audible.</p>
@@ -213,13 +215,13 @@ def build():
         output = DIST / source.relative_to(ROOT).with_suffix(".html")
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(render_markdown(source, len(exercises)))
-    for filename in ("style.css", "app.js", "rhythm.js", "routing.js"):
+    for filename in ("style.css", "app.js", "rhythm.js", "routing.js", "synth.css", "synth.js", "synth.html"):
         shutil.copyfile(ROOT / "site" / filename, DIST / filename)
     rhythm_content = (ROOT / "site" / "rhythm.html").read_text()
     routing_content = (ROOT / "site" / "routing.html").read_text()
     (DIST / "demos").mkdir(exist_ok=True)
     demo = (ROOT / "demos/fm-listening-lab.html").read_text()
-    (DIST / "demos/fm-listening-lab.html").write_text(demo.replace("../README.md", "../labs.html"))
+    (DIST / "demos/fm-listening-lab.html").write_text(demo.replace("../README.md", "../labs.html").replace("../site/synth.html", "../synth.html"))
     for filename, html in (
         ("index.html", home(exercises)),
         ("labs.html", labs()),
