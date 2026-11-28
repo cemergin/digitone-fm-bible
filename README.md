@@ -5,12 +5,12 @@ A hands-on FM synthesis course for the Elektron Digitone II. Start with a sine w
 ## Start here
 
 1. Open the [two-operator listening lab](demos/fm-listening-lab.html) in a browser. It plays original synthesized examples and works offline.
-2. Set up a [practice track](reference/digitone-ii.md#practice-track), then work through [the first four FM Tone lessons](lessons/01-fm-fundamentals.md).
+2. Set up a [practice track](reference/digitone-ii.md#practice-track), then work through [Chapter 1's eight FM Tone lessons](lessons/01-fm-fundamentals.md).
 3. Continue with [feedback](lessons/02-feedback.md), [instrument patches](lessons/ii-instruments-pilot.md), and [experimental sound design](lessons/iii-experimental-pilot.md).
 4. Build a kick, hat, two hand-drum articulations, and a granular hit in the [FM Drum lab](lessons/iv-fm-drum-pilot.md).
 5. Consult the [OS 1.12 machine reference](reference/digitone-ii.md), [research bibliography](reference/bibliography.md), and [curriculum](CURRICULUM.md) as you go.
 
-The original plan calls for a 20-exercise first release and a 256-exercise course across 32 chapters and four volumes. This pilot contains all 20 written exercises. All Digitone II recipes target OS 1.12 and are **awaiting hardware testing**. The listening lab uses an idealized two-sine phase-modulation model.
+The [20-exercise pilot](CURRICULUM.md#pilot-v01) is available as a shorter path through the four volumes. The growing course includes the complete eight-exercise opening chapter. All Digitone II recipes target OS 1.12 and are **awaiting hardware testing**. The listening lab uses an idealized two-sine phase-modulation model.
 
 ## Contributing a hardware check
 

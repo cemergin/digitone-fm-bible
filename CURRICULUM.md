@@ -26,7 +26,7 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 
 | Chapter | Exercise slots | Chapter assignment |
 | --- | --- | --- |
-| 1. The two-operator instrument | 001–008 | Compose a bassline and a phrase that share notes and contrast timbre. |
+| 1. [The two-operator instrument](lessons/01-fm-fundamentals.md) | 001–008 | Compose a bassline and a phrase that share notes and contrast timbre. Include a change in ratio or output balance. |
 | 2. Feedback and waveform | 009–016 | Build an eight-bar hook from three versions of one oscillator patch. |
 | 3. Parallel and serial routing | 017–024 | Arrange two timbres that swap foreground and background using MIX. |
 | 4. Envelopes and retriggering | 025–032 | Write a rhythm whose accents come from envelope behavior. |

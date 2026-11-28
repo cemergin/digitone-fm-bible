@@ -18,7 +18,11 @@ VOLUMES = (
 )
 EXERCISE = re.compile(r"^(#{1,2}) (\d{3}) — (.+)$", re.MULTILINE)
 LESSON_HEADING = re.compile(r'(<h[12] id="[^"]+">(\d{3}) — [^\n]+?</h[12]>)')
-SPECTRUM_LESSONS = {"001", "002", "003", "004", "089", "137", "145"}
+SPECTRUM_LESSONS = {"001", "002", "003", "004", "005", "006", "089", "137", "145"}
+PILOT_IDS = {
+    "001", "002", "003", "004", "009", "065", "073", "081", "089", "113",
+    "129", "137", "145", "153", "185", "192", "201", "205", "217", "239",
+}
 
 
 @dataclass
@@ -102,7 +106,8 @@ def home(exercises):
             continue
         search_context = f"{title} {description}" if volume == 4 else title
         rows = "".join(
-            f'<li data-search="{escape(f"{item.number} {item.title} {search_context}", quote=True)}">'
+            f'<li data-pilot="{str(item.number in PILOT_IDS).lower()}" '
+            f'data-search="{escape(f"{item.number} {item.title} {search_context}", quote=True)}">'
             f'<a href="{item.href}"><span class="mono lesson-id">{item.number}</span>'
             f'<span>{escape(item.title)}</span><span class="completion" data-check="{item.number}" aria-label="Complete" hidden>✓</span></a></li>'
             for item in items
@@ -122,10 +127,11 @@ def home(exercises):
 <p>Change the shape here. Hear it in the <a href="demos/fm-listening-lab.html">listening lab</a>.</p></div></div>
 </section>
 <section class="wrap course" id="lessons">
-<div class="course-heading"><div><p class="eyebrow">Practice course</p><h2>Pilot lessons</h2></div>
+<div class="course-heading"><div><p class="eyebrow">Practice course</p><h2>Lessons</h2></div>
 <p class="mono" data-progress data-total="{len(exercises)}">{len(exercises)} exercises</p></div>
-<label for="lesson-filter">Find a lesson</label>
-<input id="lesson-filter" type="search" placeholder="Try bass, feedback or drum" autocomplete="off">
+<div class="course-filters"><div><label for="lesson-filter">Find a lesson</label>
+<input id="lesson-filter" type="search" placeholder="Try bass, feedback or drum" autocomplete="off"></div>
+<label class="pilot-filter"><input id="pilot-filter" type="checkbox"> Show the 20-exercise pilot</label></div>
 <p id="filter-empty" role="status" hidden>No matching lessons.</p>
 <div class="volume-grid">{"".join(sections)}</div>
 <p class="hardware">Recipes target Digitone II OS 1.12 and await hardware testing. The <a href="CURRICULUM.html">full roadmap</a> lays out 256 exercises.</p>
@@ -194,6 +200,8 @@ def build():
     identifiers = [item.number for item in exercises]
     if len(identifiers) != len(set(identifiers)):
         raise ValueError("Exercise numbers must be unique.")
+    if PILOT_IDS - set(identifiers):
+        raise ValueError("The 20-exercise pilot is missing an exercise.")
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()

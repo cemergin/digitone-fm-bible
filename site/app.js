@@ -40,18 +40,24 @@ updateProgress();
 
 const filter = document.querySelector('#lesson-filter');
 if (filter) {
-  filter.addEventListener('input', () => {
+  const pilotFilter = document.querySelector('#pilot-filter');
+  function filterLessons() {
     const terms = filter.value.toLowerCase().trim().split(/\s+/);
     const volumes = [...document.querySelectorAll('.volume')];
     for (const volume of volumes) {
       const rows = [...volume.querySelectorAll('[data-search]')];
       for (const row of rows) {
-        row.hidden = !terms.every(term => row.dataset.search.toLowerCase().includes(term));
+        const matchesText = terms.every(term => row.dataset.search.toLowerCase().includes(term));
+        const matchesPath = !pilotFilter.checked || row.dataset.pilot === 'true';
+        row.hidden = !matchesText || !matchesPath;
       }
       volume.hidden = rows.every(row => row.hidden);
     }
     document.querySelector('#filter-empty').hidden = volumes.some(volume => !volume.hidden);
-  });
+  }
+  filter.addEventListener('input', filterLessons);
+  pilotFilter.addEventListener('change', filterLessons);
+  filterLessons();
 }
 
 const wave = document.querySelector('#hero-wave');

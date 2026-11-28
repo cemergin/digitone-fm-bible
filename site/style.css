@@ -51,6 +51,10 @@ input[type=range] { width: 100%; accent-color: var(--accent); }
 .course-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem; }
 .course-heading .mono { color: var(--muted); font-size: .9rem; }
 label[for=lesson-filter] { display: block; margin-bottom: .3rem; }
+.course-filters { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; align-items: end; }
+.course-filters > div { flex: 1 0 min(100%, 23rem); }
+.pilot-filter { display: inline-flex; align-items: center; gap: .45rem; min-height: 2.8rem; }
+.pilot-filter input { accent-color: var(--accent); }
 input[type=search] { width: min(100%, 27rem); background: var(--panel); color: var(--text); border: 1px solid #5b6254; border-radius: .25rem; font: inherit; padding: .55rem .7rem; }
 input[type=search]::placeholder { color: var(--muted); }
 .volume-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
