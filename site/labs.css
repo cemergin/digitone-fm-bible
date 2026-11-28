@@ -1,0 +1,22 @@
+.lab-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .8rem;
+  align-items: baseline;
+  font-size: .9rem;
+  margin: 0 0 1rem;
+}
+.lab-navigation a { padding-block: .22rem; text-underline-offset: .2em; }
+.lab-navigation [aria-current="page"] { font-weight: 750; text-decoration: none; }
+.routing-path { display: grid; gap: .42rem; min-height: 5rem; align-content: center; }
+.routing-path div { display: flex; gap: .3rem; align-items: center; flex-wrap: wrap; }
+.routing-path strong { color: var(--trace); margin-left: .15rem; }
+.routing-path button { min-width: 2.3rem; }
+.routing-editor { margin-top: 1rem; padding-top: .75rem; border-top: 1px solid var(--line); }
+.routing-editor button { margin-top: .55rem; }
+.routing .key.black { width: 7%; }
+.routing .keyboard-head { padding-bottom: .55rem; }
+.routing output { color: var(--accent); }
+.lab-navigation + h1 { margin-top: .75rem; }
+.routing .operator-controls label[hidden] { display: none; }
+.steps .group-start { border-inline-start-width: 4px; }

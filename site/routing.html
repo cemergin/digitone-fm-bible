@@ -1,26 +1,57 @@
-<article class="wrap prose">
-<p class="eyebrow">FM foundations</p>
-<h1>Hear the operator paths</h1>
-<p>Keep the four oscillator frequencies fixed. Compare an independent pair at each output with one long chain tapped at two points.</p>
-<div class="lab-card">
-<div class="rhythm-controls">
-<div><label for="routing-mode">Routing</label><select id="routing-mode">
-<option value="parallel">Parallel pairs</option>
-<option value="serial">Serial chain</option>
-</select></div>
-<button type="button" id="routing-play" class="button primary">Play tone</button>
-<button type="button" id="routing-stop" class="button" disabled>Stop</button>
-</div>
-<pre id="routing-path">X: A → C
-Y: B2 → B1</pre>
-<label for="routing-depth">B2 modulation depth <output id="routing-depth-value" for="routing-depth">1.50</output></label>
-<input id="routing-depth" type="range" min="0" max="3" value="1.5" step=".05">
-<label for="routing-mix">Output mix <output id="routing-mix-value" for="routing-mix">X only</output></label>
-<input id="routing-mix" type="range" min="0" max="100" value="0" step="5" aria-label="Output mix from X to Y">
-<p id="routing-status" role="status">Ready.</p>
-</div>
-<h2>Predict before playing</h2>
-<p>At X, change B2 depth in Parallel pairs. Decide whether B2 can reach the audible carrier. Switch to Serial chain and repeat. Finally move to Y and compare both routings there. The Y signal is taken from the same B1 oscillator in both examples.</p>
-<p>This sine-only phase-modulation model leaves out feedback and the hardware’s shared B macro. The blend uses a linear crossfade. Use <a href="lessons/03-routing.html#019--add-modulation-to-a-modulator">exercise 019</a> for the separate hardware comparison.</p>
-<p><a href="synth.html">Play these routings on the FM Synth Studio keyboard</a>.</p>
-</article>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operator Routing Lab · The FM Bible</title>
+  <link rel="stylesheet" href="synth.css">
+  <link rel="stylesheet" href="labs.css">
+  <script src="routing.js" defer></script>
+</head>
+<body>
+<main class="studio routing">
+  <!-- LAB NAV -->
+  <header><h1>Operator Routing Lab</h1><p>Compare two parallel pairs with a serial chain tapped at two points.</p></header>
+  <div class="toolbar">
+    <label>Routing <select id="routing-mode"><option value="parallel">Parallel pairs</option><option value="serial">Serial chain</option></select></label>
+    <label>Output mix <input id="routing-mix" type="range" min="0" max="100" value="0" step="5"><output id="routing-mix-value" for="routing-mix"></output></label>
+    <div><button id="routing-play" type="button">Play tone</button> <button id="routing-stop" type="button" disabled>Stop</button></div>
+  </div>
+  <div class="workspace">
+    <section class="panel" aria-labelledby="paths-label">
+      <h2 id="paths-label">Signal paths</h2>
+      <div id="routing-path" class="routing-path" aria-label="Select an operator"></div>
+      <p id="routing-topology" class="detail"></p>
+      <div class="routing-editor">
+        <h2>Operator <span id="routing-operator">B2</span></h2>
+        <div class="operator-controls">
+          <label>Waveform <select id="routing-shape"><option value="sine">Sine</option><option value="triangle">Triangle</option><option value="square">Square</option><option value="saw">Sawtooth</option></select></label>
+          <label>Frequency ratio <output id="routing-ratio-value" for="routing-ratio"></output><input id="routing-ratio" type="range" min=".25" max="5" step=".01"></label>
+          <label id="routing-depth-label"><span>Modulation depth</span> <output id="routing-depth-value" for="routing-depth"></output><input id="routing-depth" type="range" min="0" max="3" step=".05"></label>
+        </div>
+        <p id="routing-role" class="detail"></p>
+        <button id="routing-reset" type="button">Reset operators</button>
+      </div>
+    </section>
+    <section class="panel analysis">
+      <h2>Output analysis</h2>
+      <div class="plots">
+        <figure><figcaption>Waveform</figcaption><canvas id="routing-wave" aria-label="Live output waveform" role="img"></canvas></figure>
+        <figure><figcaption>Spectrum <span>0–5 kHz</span></figcaption><canvas id="routing-spectrum" aria-label="Live output spectrum from zero to five kilohertz" role="img"></canvas></figure>
+      </div>
+      <p id="routing-status" role="status" class="detail">Ready to play.</p>
+    </section>
+  </div>
+  <section class="panel keyboard-panel">
+    <div class="keyboard-head"><h2>Keyboard</h2><button id="routing-hold" type="button" aria-pressed="false">Hold notes</button></div>
+    <div id="routing-keyboard" class="keyboard" role="group" aria-label="Routing lab piano keyboard"></div>
+    <p class="detail">Click or tap the keys, or use A W S E D F T G Y H U J K. Play tone holds A3 for a steady comparison.</p>
+  </section>
+  <section class="panel editor">
+    <h2>Predict before playing</h2>
+    <p>Reset the operators. At X, change the B2 depth in Parallel pairs. Does changing B2 affect X? Then choose Serial chain and repeat. Finally move to Y and compare both layouts. Y taps B1 in both.</p>
+    <p>These paths use linear X/Y crossfade and omit feedback. The default waves are sine. <a href="lessons/03-routing.html#019--add-modulation-to-a-modulator">Try the hardware comparison</a>.</p>
+  </section>
+</main>
+</body>
+</html>

@@ -12,7 +12,7 @@
 | SYN 4 | NHLD 0, NDEC 24, TLEV 0, BASE 0, WDTH fully open, GRAN at smooth end, NLEV 0 |
 | AMP | Dry setup, fast attack, held gate long enough to hear the whole body and noise tail |
 
-Use Algorithm 1 throughout these four pilot exercises. Give each branch room to be heard before adjusting the track AMP or the compressor. Compare the same note, velocity and output gain unless the exercise calls for changing one of them. For an initial recording, use a one-second gate with the pattern stopped or a note long enough for the patch to reach silence.
+Use Algorithm 1 throughout these four pilot exercises. When a recipe first raises TLEV, audition TRAN with body and noise muted, choose a short click and record the displayed choice. Reuse the same transient for comparisons unless instructed to change it. Give each branch room to be heard before adjusting the track AMP or the compressor. Compare the same note, velocity and output gain unless the exercise calls for changing one of them. For an initial recording, use a one-second gate with the pattern stopped or a note long enough for the patch to reach silence.
 
 ## 201 — Deep sub kick
 
@@ -42,7 +42,7 @@ Use Algorithm 1 throughout these four pilot exercises. Give each branch room to 
 
 **Experiment.** Swap the note values while retaining the other stroke settings. Compare how much the articulation depends on pitch and how much comes from the balance and duration of the body and noise branches. If the tek sounds like a second bass note, shorten its body before changing its pitch again.
 
-**Apply.** Make a nine-eighth-note study grouped 2+2+2+3. Begin with dum on eighths 1 and 7, and tek on eighths 3, 5 and 9. Use separate tracks for an initial A/B, or parameter-lock the different settings on one track. Explore one accent variation per repeat.
+**Apply.** Set pattern length to nine steps and speed to 1/2X so each step represents one eighth note. Count the steps as 2+2+2+3. Begin with dum on eighths 1 and 7, and tek on eighths 3, 5 and 9. Use separate tracks for an initial A/B, or parameter-lock the different settings on one track. Explore one accent variation per repeat.
 
 ## 239 — Particle snare
 

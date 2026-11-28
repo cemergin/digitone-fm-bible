@@ -14,7 +14,7 @@
 
 ## 219 — Let a frame-drum-like buzz follow the body
 
-**Listen.** Listen for the membrane and the secondary buzz in a recorded bendir or frame drum with snares. The audible cue to model is a shallow rattle that persists after the initial tone.
+**Listen.** In Paolo Rossetti Murittu’s bendir demonstration, listen for the membrane and the secondary buzz. Model the short rattle that persists after the strike. [Schlagwerk demonstration](https://www.youtube.com/watch?v=eF9WcfQ7HCo)
 
 **Reconstruct.** Set MIDI 47, SDEP 6, body DEC 34, LEV 76, A ratio near 1.41, MOD 18, DEC 13 and END 0. Use NLEV 34, NDEC 40, NHLD 0 and BASE 50. Move GRAN a short distance from the smooth end and write its value.
 

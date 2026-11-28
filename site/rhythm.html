@@ -1,14 +1,15 @@
 <article class="wrap prose">
-<p class="eyebrow">Rhythm laboratory</p>
+<!-- LAB NAV -->
 <h1>Accents in 9/8</h1>
-<p>Keep the eighth notes equally spaced. Change the placement of the low and bright strokes to hear the grouping change. These are simplified synthesized sounds for practicing accents.</p>
+<p>Keep the eighth notes equally spaced. Change grouping, strokes, or tempo as the pattern loops. These are simplified synthesized sounds for practicing accents.</p>
 <div class="rhythm-controls">
 <div><label for="grouping">Grouping</label><select id="grouping"><option value="shortFirst">2 + 2 + 2 + 3</option><option value="longFirst">3 + 2 + 2 + 2</option><option value="even">Even eighth notes</option><option value="custom">Custom</option></select></div>
+<div><label for="rhythm-tempo">Tempo <output id="rhythm-tempo-value" for="rhythm-tempo">110 BPM</output></label><input type="range" id="rhythm-tempo" min="50" max="180" value="110"></div>
 <button type="button" id="rhythm-play" class="button primary">Play pattern</button>
 <button type="button" id="rhythm-stop" class="button" disabled>Stop</button>
 </div>
 <p id="rhythm-status" role="status">Stopped.</p>
-<p>Press a step to cycle between silence, dum and tek. D is the low stroke and T is the bright stroke.</p>
+<p>Press a step to cycle between silence, dum and tek. D is the low stroke and T is the bright stroke. A thicker edge marks the start of each preset group.</p>
 <div class="steps" id="rhythm-steps" role="group" aria-label="Nine eighth-note steps"></div>
 <h2>Try a variation</h2>
 <p>Listen for four accents, then move the three-eighth group to the beginning. Switch back and add a tek just before the final accent. Bring the pattern to <a href="lessons/iv-fm-drum-pilot.html#217--darbuka-inspired-dum-and-tek">exercise 217</a> to program the FM Drum articulations.</p>

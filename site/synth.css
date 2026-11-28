@@ -12,7 +12,6 @@
 * { box-sizing: border-box; }
 body { margin: 0; }
 .studio { max-width: 78rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
-.navigation { display: flex; flex-wrap: wrap; gap: .35rem 1.4rem; font-size: .9rem; }
 a { color: var(--trace); text-underline-offset: .2em; }
 header { margin: 1.25rem 0 1.1rem; }
 header p, .detail { color: var(--soft); margin: .4rem 0 0; }

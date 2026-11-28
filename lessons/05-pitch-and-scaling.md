@@ -10,7 +10,7 @@
 
 **Experiment.** On MIDI 57, set C to 2.00 and A to 4.00. Compare this with the MIDI 69 take taken at C=1.00 and A=2.00. They have the same nominal oscillator frequencies. Keep key tracking, velocity modulation and offsets at zero. Describe any measured or audible difference without attributing a cause until you can isolate it.
 
-**Apply.** Write a three-note answer that moves up an octave once by changing note and once by changing A. Use each gesture where its effect on pitch or timbre serves the phrase.
+**Apply.** Write a three-note answer. Play the reference note first, transpose the second note up an octave, then return to the reference note for the third and change only A. Compare the pitch jump with the timbral accent.
 
 ## 034 — Find a shared harmonic grid
 

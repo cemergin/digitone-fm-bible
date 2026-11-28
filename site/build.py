@@ -138,9 +138,33 @@ def home(exercises):
 </section>""")
 
 
+LAB_PAGES = (
+    ("labs.html", "All labs"),
+    ("synth.html", "Synth Studio"),
+    ("demos/fm-listening-lab.html", "Two-operator"),
+    ("routing.html", "Operator routing"),
+    ("rhythm.html", "Rhythm"),
+)
+
+
+def lab_navigation(current, base=""):
+    links = []
+    for path, label in LAB_PAGES:
+        active = ' aria-current="page"' if path == current else ""
+        links.append(f'<a href="{base}{path}"{active}>{label}</a>')
+    return '<nav class="lab-navigation" aria-label="Switch labs">' + "".join(links) + "</nav>"
+
+
+def add_lab_chrome(html, current, base=""):
+    if 'href="labs.css"' not in html:
+        html = html.replace("</head>", f'<link rel="stylesheet" href="{base}labs.css">\n</head>')
+    return html.replace("<!-- LAB NAV -->", lab_navigation(current, base))
+
+
+
 def labs():
     return shell("Labs", """<div class="wrap prose">
-<p class="eyebrow">Interactive exercises</p><h1>Listening labs</h1>
+<!-- LAB NAV --><h1>FM labs</h1>
 <p>Explore a signal or a rhythm in the browser before programming the hardware patch.</p>
 <section class="lab-card"><h2>FM Synth Studio</h2><p>Play a keyboard, patch four operators, and watch the sound change in real time.</p>
 <a class="button primary" href="synth.html">Play the FM synth</a></section>
@@ -215,19 +239,22 @@ def build():
         output = DIST / source.relative_to(ROOT).with_suffix(".html")
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(render_markdown(source, len(exercises)))
-    for filename in ("style.css", "app.js", "rhythm.js", "routing.js", "synth.css", "synth.js", "synth.html"):
+    for filename in ("style.css", "app.js", "rhythm.js", "routing.js", "synth.css", "synth.js", "labs.css"):
         shutil.copyfile(ROOT / "site" / filename, DIST / filename)
     rhythm_content = (ROOT / "site" / "rhythm.html").read_text()
-    routing_content = (ROOT / "site" / "routing.html").read_text()
     (DIST / "demos").mkdir(exist_ok=True)
     demo = (ROOT / "demos/fm-listening-lab.html").read_text()
-    (DIST / "demos/fm-listening-lab.html").write_text(demo.replace("../README.md", "../labs.html").replace("../site/synth.html", "../synth.html"))
+    demo_path = "demos/fm-listening-lab.html"
+    demo = re.sub(r'<nav aria-label="Labs">.*?</nav>', "<!-- LAB NAV -->", demo, count=1)
+    (DIST / demo_path).write_text(add_lab_chrome(demo, demo_path, "../"))
+    for filename in ("routing.html", "synth.html"):
+        page = (ROOT / "site" / filename).read_text()
+        (DIST / filename).write_text(add_lab_chrome(page, filename))
     for filename, html in (
         ("index.html", home(exercises)),
-        ("labs.html", labs()),
+        ("labs.html", add_lab_chrome(labs(), "labs.html")),
         ("library.html", library(references)),
-        ("rhythm.html", shell("Accents in 9/8", rhythm_content, extra_script="rhythm.js")),
-        ("routing.html", shell("Hear the operator paths", routing_content, extra_script="routing.js")),
+        ("rhythm.html", add_lab_chrome(shell("Accents in 9/8", rhythm_content, extra_script="rhythm.js"), "rhythm.html")),
     ):
         (DIST / filename).write_text(html)
     verify_links()

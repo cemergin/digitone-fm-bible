@@ -12,7 +12,11 @@ const patterns = {
 };
 const strokes = ['rest', 'dum', 'tek'];
 const labels = { rest: '·', dum: 'D', tek: 'T' };
-const stepDuration = .27;
+const tempo = document.querySelector('#rhythm-tempo');
+const groupStarts = { shortFirst: [0, 2, 4, 6], longFirst: [0, 3, 5, 7] };
+tempo.addEventListener('input', () => {
+  document.querySelector('#rhythm-tempo-value').value = tempo.value + ' BPM';
+});
 let pattern = [...patterns.shortFirst];
 let audio;
 let sounds;
@@ -27,7 +31,9 @@ function showPattern() {
   for (const [index, step] of [...steps.children].entries()) {
     const stroke = pattern[index];
     step.dataset.stroke = stroke;
-    step.setAttribute('aria-label', 'Step ' + (index + 1) + ', ' + stroke);
+    const groupStart = groupStarts[grouping.value]?.includes(index) ?? false;
+    step.classList.toggle('group-start', groupStart);
+    step.setAttribute('aria-label', 'Step ' + (index + 1) + ', ' + stroke + (groupStart ? ', group start' : ''));
     step.lastElementChild.textContent = labels[stroke];
   }
 }
@@ -105,7 +111,7 @@ function schedule() {
       }, (nextTime - audio.currentTime) * 1000);
       animationTimers.add(animation);
     }
-    nextTime += stepDuration;
+    nextTime += 30 / Number(tempo.value);
     nextStep = (position + 1) % pattern.length;
   }
 }
