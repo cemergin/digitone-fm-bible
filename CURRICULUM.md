@@ -43,11 +43,11 @@ The complete course is planned for 256 exercises and 32 composition assignments.
 | 9. [Electric keys](lessons/09-electric-keys.md) | 065–072 | Write a chord-and-answer sketch with two velocity responses. |
 | 10. [Bells, mallets and metal](lessons/10-mallets-and-bells.md) | 073–080 | Orchestrate three kinds of decay in a short round. |
 | 11. [Bass](lessons/11-bass.md) | 081–088 | Record three basslines with different modulation attacks. |
-| 12. Brass and reeds | 089–096 | Arrange two phrases that vary brightness across a held note. |
-| 13. Plucked and bowed sounds | 097–104 | Contrast a pluck and a swell on the same four notes. |
-| 14. Yamaha and classic FM architecture | 105–112 | Translate the audible structure of a sourced six-operator example to FM Tone. |
-| 15. Percussion with FM Tone | 113–120 | Build a three-voice FM Tone kit for later comparison with FM Drum. |
-| 16. Genre and arrangement studies | 121–128 | Make an eight-bar sketch guided by a credited listening reference. |
+| 12. [Brass and reeds](lessons/12-brass-and-reeds.md) | 089–096 | Arrange two phrases that vary brightness across a held note. |
+| 13. [Plucked and bowed sounds](lessons/13-plucked-and-bowed.md) | 097–104 | Contrast a pluck and a swell on the same four notes. |
+| 14. [Yamaha and classic FM architecture](lessons/14-classic-fm-architecture.md) | 105–112 | Translate the audible structure of a sourced six-operator example to FM Tone. |
+| 15. [Percussion with FM Tone](lessons/15-fm-tone-percussion.md) | 113–120 | Build a three-voice FM Tone kit for later comparison with FM Drum. |
+| 16. [Genre and arrangement studies](lessons/16-genre-studies.md) | 121–128 | Make an eight-bar sketch guided by a credited listening reference. |
 
 ## Volume III — Experimental sound design
 

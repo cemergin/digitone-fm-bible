@@ -1,0 +1,75 @@
+# Chapter 12 — Brass and reeds
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Build [089, Brass-like swell](ii-instruments-pilot.md#089--brass-like-swell) first. For these original voice studies use the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X, C 1.00 and B LEV zero unless stated. Keep velocity and level consistent during comparisons. [Chowning’s wind examples](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf) · [Gordon Reid on brass attacks](https://www.soundonsound.com/techniques/synthesizing-brass-instruments)
+
+## 090 — Make a short brass stab
+
+**Listen.** Compare the attack of Yamaha’s BTRUMPET example with the slower bloom in 089. Find the point where the note feels fully formed. [DX7 examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
+**Reconstruct.** Play MIDI 64 with A 1.00, LEV 48, ATK 6, DEC 20, END 12 and ATRG ON. Set AMP ADSR with a quick attack, sustain 62 and short release. Use an eighth-note gate followed by a longer test gate.
+
+**Experiment.** Set A ATK 0, then 18. Hold AMP settings fixed. Compare which attack remains articulated at a short gate and how much brightness survives on a long note.
+
+**Apply.** Write two chord stabs with a rest after each. Give the second a longer gate to expose the decay of the brighter edge.
+
+## 091 — Give a held reed a hollow center
+
+**Listen.** Hear the difference between even-plus-odd and odd-heavy partial placement using ratios 1.000 and 2.000 in the [spectrum lab](../demos/fm-listening-lab.html). Use the latter as a cue for a hollow reed color.
+
+**Reconstruct.** Play MIDI 62 with A 2.00, LEV 30 and ATRG OFF. Use A ATK 12, short AMP attack and high sustain. Keep HARM and FDBK off. Compare the exposed note with A 1.00 at the same LEV.
+
+**Experiment.** Return A to 2.00. Try LEV 20, 35 and 50, then use a slightly closed low-pass cutoff to soften only the top end. Compare the tone at MIDI 50 and 74.
+
+**Apply.** Give the hollow version a held role and the 1.00 version a short answer. Keep the first note of both phrases at the same pitch.
+
+## 092 — Put a breath-like gesture before the sustain
+
+**Listen.** Use Dave Bristow’s account of editing a DX7 breath component to think about the short event that identifies an attack. [Bristow’s workshop](https://www.muzines.co.uk/articles/dave-bristow-on-the-yamaha-dx7/6076)
+
+**Reconstruct.** In ALGO 2 set C and B1 to 1.00 and A and B2 to 2.00 and near 1.41 respectively. Set A LEV 22 and ATRG OFF. Set B LEV 84, B DEC 15, B END 0 and BTRG ON. At MIDI 60, move MIX a small amount from X toward Y. This creates a pitched, bright disturbance that decays in timbre. B1’s direct Y tap can still add tone after the disturbance.
+
+**Experiment.** Reduce the Y blend until the effect is apparent only in exposed attacks. Compare B DEC 15 and 30 without changing A or AMP. Record X alone for reference.
+
+**Apply.** Use the blended onset on one isolated low note and retain the quieter X version inside a chord.
+
+## 093 — Let velocity change brass color
+
+**Listen.** Compare a quiet onset and a bright one at the same pitch. Use the [velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s) to separate louder playing from more modulation.
+
+**Reconstruct.** Use 090 with A LEV reduced to 28. In the preset VELOCITY MOD menu assign A LEV a modest positive depth. Sequence MIDI 65 at velocities 50, 80 and 110 with equal gates and AMP settings.
+
+**Experiment.** Disable the assignment and compare, then assign AMP VOL in a separate copy. Match playback level to check which version changed tone more clearly.
+
+**Apply.** Make a repeated-note brass phrase with one soft lead-in, one accent and one return to the soft tone.
+
+## 094 — Build a wider section from two pitches in unison
+
+**Listen.** Follow the separate brass and bass roles in Howard Jones’s [documented DX7 recording](../reference/fm-history-and-patches.md#pop-film-and-club-music). Hear how long the brass needs to hold before it takes the foreground.
+
+**Reconstruct.** Use ALGO 2 with C/B1 1.00/1.00 and A/B2 1.00/2.00. Set A LEV 37, B LEV 72, both gated, and blend a little Y into X. Start at MIDI 62. Compare DTUN 0 and a low-to-moderate setting, which offsets A and B2. On a two-track alternative, use one stable patch and one gently detuned whole voice panned slightly away.
+
+**Experiment.** Compare the two approaches in mono. Note whether the right kind of motion comes from altered modulation ratios or from two voice layers at slightly different pitches.
+
+**Apply.** Put the more stable version under a melody and expose the wider one alone at a phrase boundary.
+
+## 095 — Separate a spectral swell from a filter sweep
+
+**Listen.** Compare the [brass swell](ii-instruments-pilot.md#089--brass-like-swell) with the [positive filter motion](06-filters-gain-effects.md#042--open-a-filter-in-either-direction). Listen for the way each introduces upper partials.
+
+**Reconstruct.** Use MIDI 64, A 1.00, A LEV 46 and AMP sustain high. On one preset use gated A with ATK 35 and an open filter. On a copy set A ATK 0 and use the MULTI-MODE low-pass endpoint with FREQ lowered, moderate positive ENV and filter ATK increased until both gestures take roughly the same time.
+
+**Experiment.** Match the sustained levels and compare both with a short gate. Restore the long gate and check which version’s timbre changes more across an octave.
+
+**Apply.** Use one mechanism on a held brass answer and the other to ease a quieter sustained layer into the arrangement.
+
+## 096 — Arrange two wind phrases with distinct attacks
+
+**Listen.** Compare your sharper brass stab and hollow reed. Identify the places each sound leaves space for another line.
+
+**Reconstruct.** At 96 BPM place 090 on one track and 091 on another. Let the first play two offbeat stabs and the second a longer answer. Use the same MIDI 62 first so you can hear the difference at a common pitch.
+
+**Experiment.** Exchange the gates without changing either preset. Then restore the original gates and make a take with each part shifted in register. Decide which cues survive the exchange.
+
+**Apply.** Write eight bars with a clear front-to-back handoff. Save one exposed note per voice at the same level and pitch.
+
+**Chapter assignment.** Submit the two phrases and note which events come from AMP, modulation depth, routing or filtering. Identify the reference cues that shaped each original patch.

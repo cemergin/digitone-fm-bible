@@ -1,0 +1,85 @@
+# Chapter 13 — Plucked and bowed sounds
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X with C 1.00 and B LEV zero unless specified. The [Yamaha HARP, CELLO, and VIOLIN demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html) provide listening targets. The patches model selected traits using the Digitone II controls.
+
+## 097 — Make a pluck with a fading attack
+
+**Listen.** Use Yamaha’s HARP audio to judge how soon the bright attack gives way to a simpler pitched tail.
+
+**Reconstruct.** At MIDI 64 set A 3.00, LEV 33, ATK 0, DEC 17, END 0 and ATRG ON. Set AMP ADSR with fast attack, DEC 44, SUS 0 and short release. Hold long enough for the dry tail to finish.
+
+**Experiment.** Reduce A DEC while increasing AMP DEC. Compare with the inverse change at identical pitch. Label which recording retains a pitched tail with the least brightness.
+
+**Apply.** Make an arpeggiated answer with two short notes and one note left to decay beyond the next empty step.
+
+## 098 — Leave a bright pick edge
+
+**Listen.** Use the DX7 ELECTRIC GUITAR example for the separation between the pick and the held tone. [Yamaha demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
+**Reconstruct.** On MIDI 55 set A 2.00, LEV 49, ATK 0, DEC 12 and END 7 with ATRG ON. Use AMP DEC 48 and sustain 24. Compare HARM 0 and a small positive setting. Keep B muted and FDBK off.
+
+**Experiment.** Shorten the gate before decreasing AMP release. Decide which change most clearly creates a muted pluck. Compare a lightly picked note by lowering velocity-to-A-LEV or applying a step lock.
+
+**Apply.** Sequence four notes on two strings’ worth of register, moving one accent from the highest to the lowest note.
+
+## 099 — Hear the body resonate after the pluck
+
+**Listen.** Identify an exposed tail in 097 and imagine it coupling to a second resonant body. Use the [comb filter study](06-filters-gain-effects.md#045--make-a-comb-filter-ring-from-an-fm-impulse) for the contrast.
+
+**Reconstruct.** Take 097 at MIDI 57 and use COMB− with ENV zero and low filter feedback. Tune FREQ until a hollow secondary ring can be heard. Compare the open and resonant takes at the same output level.
+
+**Experiment.** Play an octave above and below the reference note. See when the extra resonant pitch becomes a distraction, and reduce filter feedback or choose another FREQ to support the range.
+
+**Apply.** Give a short motif one exposed tail and one damped answer. Write the filter machine name and FREQ in your recipe.
+
+## 100 — Build a bowed onset in stages
+
+**Listen.** Compare the quieter onset and growing brightness of Yamaha’s CELLO example. Listen for which component seems to start first.
+
+**Reconstruct.** On MIDI 57 use A 1.00, LEV 43, ATK 35 and ATRG OFF. Start with AMP ATK 18, sustain high and modest REL. Hold for two seconds. Adjust A ATK by ear so the color continues developing after sound is audible.
+
+**Experiment.** Set AMP ATK 0 without changing A and record the dry note. Then restore AMP and set A ATK 0. Compare which abrupt onset is more conspicuous.
+
+**Apply.** Give a low melody a shorter articulation and a higher answer a longer swell. Leave sustain clear enough for the note to settle.
+
+## 101 — Add subtle movement to a bowed hold
+
+**Listen.** Find a held note in the [Digitone string study](https://www.youtube.com/watch?v=_E47MDz_iF4&t=681s). Hear the motion after the attack as a separate gesture.
+
+**Reconstruct.** Use 100 and add a sine LFO to A LEV with shallow depth and a slow speed. Start in FREE mode. Keep the waveform and pitch fixed during the comparison. Record a held note with the LFO off and on.
+
+**Experiment.** Change to TRIG mode at the same speed and compare four equal notes. If the modulation becomes too conspicuous, reduce depth until it is easier to hear in the sustained tone than in the onset.
+
+**Apply.** Program a chord that keeps moving quietly while a pluck answers it. Give the chord enough time to expose at least one full cycle.
+
+## 102 — Add independent attacks to a string section
+
+**Listen.** Compare a single bowed line and the wider sustained layer in Yamaha’s STRINGS examples. Observe whether the two voices seem to enter together. [Yamaha demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
+**Reconstruct.** Use ALGO 2 with C/B1 1.00/1.00, A 1.00 and B2 2.00. At MIDI 60 set A LEV 40 and ATK 26, B LEV 76 and ATK 43. Leave both groups gated and use high AMP sustain. Record X, Y and a slightly X-weighted blend.
+
+**Experiment.** Set both operator attacks to 26 and repeat. Reset to the staggered take and add a little BDEL on a separate copy. Identify when the second timbre feels like another entrance rather than part of one note.
+
+**Apply.** Use the wider blend on a held chord, then harden the entry of a single reply by returning to X alone.
+
+## 103 — Keep expression through note overlaps
+
+**Listen.** Compare a bowed voice on perfectly separated notes and an overlap between them. Hear whether the second attack restarts the expressive contour.
+
+**Reconstruct.** Use the 100 patch on a MONO track. Set A LEV 45, ATK 27 and ATRG OFF, with ADEL zero. At 90 BPM play MIDI 55 then 60, once with overlapping gates and once with a small gap. Keep PHRT and AMP settings fixed. Compare ARST ON and OFF on the separated phrase.
+
+**Experiment.** Change AMP RSET alone and listen to the handoff. Make only one reset change at a time and note any difference between separated trigs and overlapped playing.
+
+**Apply.** Write a connected answer to the dry pluck. Record a separated take as a comparison.
+
+## 104 — Turn four notes into a pluck and a swell
+
+**Listen.** Compare the shortest and slowest notes you made in this chapter. Describe the time it takes for each to make its pitch and color clear.
+
+**Reconstruct.** On two tracks use 097 and 100. Play notes 55, 62, 60 and 64 at the same tempo and velocity. Start with equal gates so you can hear the different patch response without editing the sequence.
+
+**Experiment.** Give the pluck short gates and the swell longer ones. Try one reversed role in the middle of the phrase and compare at matched level.
+
+**Apply.** Use the pluck in the foreground for two bars, then hand the same notes to the swell. Leave the last sustained note exposed.
+
+**Chapter assignment.** Deliver the same four-note phrase as a pluck and a swell, plus an arrangement that uses both. Annotate the attack, decay, sustain and motion controls that distinguish them.
