@@ -1,0 +1,75 @@
+# Chapter 9 — Electric keys
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. For [065, Electric piano](ii-instruments-pilot.md#065--electric-piano), build the pilot patch and save a dry copy. The remaining exercises start from that copy unless specified. Use ALGO 2 at X, middle-register input, and an open filter for the first pass. Enter numbers on the instrument display. Use the preset’s [velocity modulation controls](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=39) for the assignments below.
+
+## 066 — Separate a tine attack from the held body
+
+**Listen.** Compare a real tine piano demonstration and the brighter attack of DX7 E. PIANO 1 analyzed by Megan Lavengood. Follow the attack and the remainder of a held tone as separate events. [Rhodes MK8 demonstrations](https://rhodesmusic.com/rhodes-mk8/) · [DX7 timbre analysis](https://doi.org/10.1525/jpms.2019.313009)
+
+**Reconstruct.** Play MIDI 60. On the pilot patch use A LEV 49, A ATK 0, DEC 22 and END 4. Set AMP ADSR with ATK 2, DEC 53, SUS 44 and REL 25. Hold for two beats. First hear C alone with A LEV zero and then restore the full patch.
+
+**Experiment.** Set A DEC to 38 without changing AMP. Restore A DEC and shorten AMP DEC instead. Compare how much of the bright attack precedes the quieter body at matched level.
+
+**Apply.** Play an open voicing followed by a short treble note. On the single note use a shorter A DEC than on the chord and listen for the gap that creates.
+
+## 067 — Give velocity two different jobs
+
+**Listen.** Ask whether a stronger strike increases the level, brightness, or both in the [velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s).
+
+**Reconstruct.** Set A LEV 28, DEC 25, END 6 and ATRG ON. On one preset copy assign velocity to A LEV with a small positive depth. On a second copy assign velocity to AMP VOL instead, leaving A LEV unchanged. Test MIDI 60 at velocities 50, 78 and 110. Check the velocity response already present before adding the assignments.
+
+**Experiment.** Compare the softer and harder takes at matched playback level. Then restore their natural level differences and decide which response would make a chord playable across its full dynamic range.
+
+**Apply.** Use the brighter velocity response for a right-hand figure and the level response for a soft accompaniment. Play softly again after the accent so the response is clear.
+
+## 068 — Give a reed-like key a harsher strike
+
+**Listen.** Compare Yamaha’s CP electric-piano types. Hear whether the aggressive part of the attack lasts into the tail. [Yamaha reface CP audio examples](https://usa.yamaha.com/musical-instruments/keyboards/products/synthesizers/reface/)
+
+**Reconstruct.** Use MIDI 57, C 1.00, A 1.00, A LEV 47, DEC 37 and END 12, with ATRG ON. Try HARM 0 and a small positive value with B muted. Keep the AMP envelope used in 066. Save the cleaner and rougher passes dry.
+
+**Experiment.** Keep the chosen source sound and close the low-pass cutoff slightly. Compare this with lowering A END at open cutoff. Check the rough attack and quieter held portion separately.
+
+**Apply.** Alternate soft chord stabs and a hard offbeat stab. Set the harder version by velocity or a lock on one control so the contour remains repeatable.
+
+## 069 — Make a short clav-like key
+
+**Listen.** Follow the rhythm of the bright doubling line in the Level 42 study. Observe how quickly it leaves space after a note. [Verse study](../reference/classic-songs.md#level-42--running-in-the-family-1987)
+
+**Reconstruct.** Use A 2.00, A LEV 54, DEC 17, END 10 and ATRG ON. Set AMP ADSR to fast attack, DEC 31, low sustain and REL 11. On MIDI 64 compare staccato notes with longer gates. Keep track effects at zero.
+
+**Experiment.** Compare HARM +5 with HARM 0 at equal level. Try holding a note long enough for both envelope decays to finish. Decide whether the extra edge is useful in the attack or makes the tail too prominent.
+
+**Apply.** Write a two-bar syncopated chord part with alternating long and short gates. Use one lower A LEV lock where the line overlaps another lead.
+
+## 070 — Add a quiet octave branch to the strike
+
+**Listen.** Compare the first octave above a soft note with the note’s body. Listen for a brighter strike without a second melody.
+
+**Reconstruct.** In ALGO 8 use C 1.00, A 2.00, A LEV 30 and ATRG ON. Set B1 2.00, B2 1.00, B LEV 43, B ATK 0, DEC 14, END 0 and BTRG ON. Audition X and Y before bringing MIX from −64 toward center. At Y the B1 envelope shapes the audible octave.
+
+**Experiment.** Compare B DEC 14 and 32 while leaving the X patch unchanged. Match output level and listen for the point where the octave becomes a separate voice rather than an attack.
+
+**Apply.** Use the brighter blend on the final chord of a phrase. Return to X on a short answer and document both MIX settings.
+
+## 071 — Make one key preset work across a voicing
+
+**Listen.** Play a low note and the same note two octaves higher. Identify which register makes the attack seem too loud or too bright.
+
+**Reconstruct.** Use 066 on MIDI 45, 57, 69 and 81 at equal velocity and gate. On SYN 4 compare KEY TRACK A 0 with a modest positive value. Leave preset key tracking and velocity assignments off on the first pass. Select the lowest setting that softens the upper notes enough for the intended part.
+
+**Experiment.** Play a low root and high third together. If the high key becomes too soft in color, back off A scaling before raising the entire track level. Repeat while playing one note of the chord harder.
+
+**Apply.** Voice a two-bar chord pattern to leave a space between the bass and upper answer. Save single-note references from two registers beside the full take.
+
+## 072 — Arrange a soft chord and a bright answer
+
+**Listen.** Choose one example with a clear sustained bed and one that leaves space after a short stab. Hear how long each role needs to remain audible before the other enters.
+
+**Reconstruct.** Use 066 for held three-note voicings and 069 for single-note answers. At 90 BPM start with voicings 48/55/64 and 50/57/65. Use velocities around 60 for the chords and 90 for the answers, after checking their relative levels.
+
+**Experiment.** Record one pass with velocity-to-volume and one with velocity-to-A-LEV on the answer. Keep the notes and gates fixed. Ask which performance makes the answer easier to follow without increasing level first.
+
+**Apply.** Arrange eight bars with one rest before the response, a single octave attack from 070, and a clear final release. Capture both a dry mix and an exposed pair of notes.
+
+**Chapter assignment.** Deliver the chord-and-answer sketch with two velocity passes. List the roles of SYN A DEC, AMP decay, velocity assignment and key scaling, and identify one register where a small change made the part easier to play.
