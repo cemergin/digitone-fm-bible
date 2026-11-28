@@ -100,8 +100,9 @@ def home(exercises):
         items = [item for item in exercises if item.volume == volume]
         if not items:
             continue
+        search_context = f"{title} {description}" if volume == 4 else title
         rows = "".join(
-            f'<li data-search="{escape(f"{item.number} {item.title} {title}", quote=True)}">'
+            f'<li data-search="{escape(f"{item.number} {item.title} {search_context}", quote=True)}">'
             f'<a href="{item.href}"><span class="mono lesson-id">{item.number}</span>'
             f'<span>{escape(item.title)}</span><span class="completion" data-check="{item.number}" aria-label="Complete" hidden>✓</span></a></li>'
             for item in items
