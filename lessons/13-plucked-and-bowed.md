@@ -1,12 +1,18 @@
 # Chapter 13 — Plucked and bowed sounds
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X with C 1.00 and B LEV zero unless specified. Build the contrasting attacks and tails on your Digitone II using the settings below.
+Use attack, decay and resonance to make the same notes read as plucked or bowed. Listen for the pitched tail after a pick and the slow arrival of brightness on a sustained note. Play one four-note phrase both ways and arrange the two versions together.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X with C 1.00 and B LEV zero unless specified.
+
+Build the contrasting attacks and tails on your Digitone II using the settings below.
 
 ## 097 — Make a pluck with a fading attack
 
+Build a pluck whose bright strike gives way to a simpler tail. Use the A decay for the color and AMP for how long the note remains audible.
+
 **Listen.** Aim for a bright plucked start that quickly gives way to a simpler pitched tail.
 
-**Reconstruct.** At MIDI 64 set A 3.00, LEV 33, ATK 0, DEC 17, END 0 and ATRG ON. Set AMP ADSR with fast attack, DEC 44, SUS 0 and short release. Hold long enough for the dry tail to finish.
+**Reconstruct.** At E5 set A 3.00, LEV 33, ATK 0, DEC 17, END 0 and ATRG ON. Set AMP ADSR with fast attack, DEC 44, SUS 0 and short release. Hold long enough for the dry tail to finish.
 
 **Experiment.** Reduce A DEC while increasing AMP DEC. Compare with the inverse change at identical pitch. Label which recording retains a pitched tail with the least brightness.
 
@@ -16,9 +22,11 @@
 
 ## 098 — Leave a bright pick edge
 
+Let a quick pick-like edge identify the start of the note. Keep a softer pitched body underneath so the phrase still has shape.
+
 **Listen.** Aim for a bright pick edge with a quieter, smoother pitched body underneath. Hold the note long enough to hear the handoff.
 
-**Reconstruct.** On MIDI 55 set A 2.00, LEV 49, ATK 0, DEC 12 and END 7 with ATRG ON. Use AMP DEC 48 and sustain 24. Compare HARM 0 and a small positive setting. Keep B muted and FDBK off.
+**Reconstruct.** On G4 set A 2.00, LEV 49, ATK 0, DEC 12 and END 7 with ATRG ON. Use AMP DEC 48 and sustain 24. Compare HARM 0 and a small positive setting. Keep B muted and FDBK off.
 
 **Experiment.** Shorten the gate before decreasing AMP release. Decide which change most clearly creates a muted pluck. Compare a lightly picked note by lowering velocity-to-A-LEV or applying a step lock.
 
@@ -28,9 +36,11 @@
 
 ## 099 — Hear the body resonate after the pluck
 
+A pluck can excite a resonant body that rings after the initial strike. Use the comb filter to hear that extra resonance against the dry patch.
+
 **Listen.** Identify an exposed tail in 097 and imagine it coupling to a second resonant body. Use the [comb filter study](06-filters-gain-effects.md#045--make-a-comb-filter-ring-from-an-fm-impulse) for the contrast.
 
-**Reconstruct.** Take 097 at MIDI 57 and use COMB− with ENV zero and low filter feedback. Tune FREQ until a hollow secondary ring can be heard. Compare the open and resonant takes at the same output level.
+**Reconstruct.** Take 097 at A4 and use COMB− with ENV zero and low filter feedback. Tune FREQ until a hollow secondary ring can be heard. Compare the open and resonant takes at the same output level.
 
 **Experiment.** Play an octave above and below the reference note. See when the extra resonant pitch becomes a distraction, and reduce filter feedback or choose another FREQ to support the range.
 
@@ -38,9 +48,11 @@
 
 ## 100 — Build a bowed onset in stages
 
+Let the note become audible before its bowed brightness fully arrives. Shape AMP and A separately so the buildup has two audible stages.
+
 **Listen.** Keep the AMP attack soft and listen for the tone to grow brighter after you can already hear its pitch.
 
-**Reconstruct.** On MIDI 57 use A 1.00, LEV 43, ATK 35 and ATRG OFF. Start with AMP ATK 18, sustain high and modest REL. Hold for two seconds. Adjust A ATK by ear so the color continues developing after sound is audible.
+**Reconstruct.** On A4 use A 1.00, LEV 43, ATK 35 and ATRG OFF. Start with AMP ATK 18, sustain high and modest REL. Hold for two seconds. Adjust A ATK by ear so the color continues developing after sound is audible.
 
 **Experiment.** Set AMP ATK 0 without changing A and record the dry note. Then restore AMP and set A ATK 0. Compare which abrupt onset is more conspicuous.
 
@@ -49,6 +61,8 @@
 **Optional references.** [Yamaha DX7 timbre demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
 
 ## 101 — Add subtle movement to a bowed hold
+
+A long bowed note needs some movement after its attack. Add a slow change that is easy to hear without pulling attention away from the pitch.
 
 **Listen.** Hold the bowed patch from 100. Listen for subtle motion after the attack has finished so the sustain feels alive.
 
@@ -62,9 +76,11 @@
 
 ## 102 — Add independent attacks to a string section
 
+Give two string layers separate entrances. When they blend, you should hear a small second rise inside the sustained note.
+
 **Listen.** Compare each branch by itself, then blend them. Listen for the point where the second branch becomes a distinct later entrance.
 
-**Reconstruct.** Use ALGO 2 with C/B1 1.00/1.00, A 1.00 and B2 2.00. At MIDI 60 set A LEV 40 and ATK 26, B LEV 76 and ATK 43. Leave both groups gated and use high AMP sustain. Record X, Y and a slightly X-weighted blend.
+**Reconstruct.** Use ALGO 2 with C/B1 1.00/1.00, A 1.00 and B2 2.00. At C5 set A LEV 40 and ATK 26, B LEV 76 and ATK 43. Leave both groups gated and use high AMP sustain. Record X, Y and a slightly X-weighted blend.
 
 **Experiment.** Set both operator attacks to 26 and repeat. Reset to the staggered take and add a little BDEL on a separate copy. Identify when the second timbre feels like another entrance rather than part of one note.
 
@@ -74,9 +90,11 @@
 
 ## 103 — Keep expression through note overlaps
 
+Overlapping notes can change how the next attack behaves. Listen for a smoother connection between the notes when you change the reset or articulation.
+
 **Listen.** Compare a bowed voice on perfectly separated notes and an overlap between them. Hear whether the second attack restarts the expressive contour.
 
-**Reconstruct.** Use the 100 patch on a MONO track. Set A LEV 45, ATK 27 and ATRG OFF, with ADEL zero. At 90 BPM play MIDI 55 then 60, once with overlapping gates and once with a small gap. Keep PHRT and AMP settings fixed. Compare ARST ON and OFF on the separated phrase.
+**Reconstruct.** Use the 100 patch on a MONO track. Set A LEV 45, ATK 27 and ATRG OFF, with ADEL zero. At 90 BPM play G4 then C5, once with overlapping gates and once with a small gap. Keep PHRT and AMP settings fixed. Compare ARST ON and OFF on the separated phrase.
 
 **Experiment.** Change AMP RSET alone and listen to the handoff. Make only one reset change at a time and note any difference between separated trigs and overlapped playing.
 
@@ -84,9 +102,11 @@
 
 ## 104 — Turn four notes into a pluck and a swell
 
+Play the same four pitches as a pluck and a swell. Use their different timing to give each version a natural place in the arrangement.
+
 **Listen.** Compare the shortest and slowest notes you made in this chapter. Describe the time it takes for each to make its pitch and color clear.
 
-**Reconstruct.** On two tracks use 097 and 100. Play notes 55, 62, 60 and 64 at the same tempo and velocity. Start with equal gates so you can hear the different patch response without editing the sequence.
+**Reconstruct.** On two tracks use 097 and 100. Play G4, D5, C5 and E5 at the same tempo and velocity. Start with equal gates so you can hear the different patch response without editing the sequence.
 
 **Experiment.** Give the pluck short gates and the swell longer ones. Try one reversed role in the middle of the phrase and compare at matched level.
 

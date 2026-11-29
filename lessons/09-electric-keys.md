@@ -1,12 +1,20 @@
 # Chapter 9 — Electric keys
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. For [065, Electric piano](ii-instruments-pilot.md#065--electric-piano), build the pilot patch and save a dry copy. The remaining exercises start from that copy unless specified. Use ALGO 2 at X, middle-register input, and an open filter for the first pass. Enter numbers on the instrument display. Use the preset’s [velocity modulation controls](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=39) for the assignments below.
+Build electric keys with a brief tine strike, a softer body and a velocity response you can play. Listen for when a harder hit gets louder, brighter or both. Use that contrast in a chord-and-answer sketch.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. For [065, Electric piano](ii-instruments-pilot.md#065--electric-piano), build the pilot patch and save a dry copy.
+
+The remaining exercises start from that copy unless specified. Use ALGO 2 at X, middle-register input, and an open filter for the first pass. Enter numbers on the instrument display.
+
+Use the preset’s [velocity modulation controls](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=39) for the assignments below.
 
 ## 066 — Separate a tine attack from the held body
 
+Make the bright tine and the lower held note easy to hear separately. Compare whether shortening the operator envelope or AMP alters the strike more.
+
 **Listen.** Hold the electric-key patch from 065. Compare the brief bite with the lower tone that remains once the bite fades.
 
-**Reconstruct.** Play MIDI 60. On the pilot patch use A LEV 49, A ATK 0, DEC 22 and END 4. Set AMP ADSR with ATK 2, DEC 53, SUS 44 and REL 25. Hold for two beats. First hear C alone with A LEV zero and then restore the full patch.
+**Reconstruct.** Play C5. On the pilot patch use A LEV 49, A ATK 0, DEC 22 and END 4. Set AMP ADSR with ATK 2, DEC 53, SUS 44 and REL 25. Hold for two beats. First hear C alone with A LEV zero and then restore the full patch.
 
 **Experiment.** Set A DEC to 38 without changing AMP. Restore A DEC and shorten AMP DEC instead. Compare how much of the bright attack precedes the quieter body at matched level.
 
@@ -16,9 +24,13 @@
 
 ## 067 — Give velocity two different jobs
 
+Velocity can make the patch louder, brighter or both. Try each destination by itself so you can choose what stronger playing should do.
+
 **Listen.** Play the same note softly and firmly. In one take the stronger note should get louder. In another it should grow brighter. Compare the two at matched playback level.
 
-**Reconstruct.** Set A LEV 28, DEC 25, END 6 and ATRG ON. On one preset copy assign velocity to A LEV with a small positive depth. On a second copy assign velocity to AMP VOL instead, leaving A LEV unchanged. Test MIDI 60 at velocities 50, 78 and 110. Check the velocity response already present before adding the assignments.
+**Reconstruct.** Set A LEV 28, DEC 25, END 6 and ATRG ON. On one preset copy assign velocity to A LEV with a small positive depth. On a second copy assign velocity to AMP VOL instead, leaving A LEV unchanged. Test C5 at velocities 50, 78 and 110.
+
+Check the velocity response already present before adding the assignments.
 
 **Experiment.** Compare the softer and harder takes at matched playback level. Then restore their natural level differences and decide which response would make a chord playable across its full dynamic range.
 
@@ -28,9 +40,11 @@
 
 ## 068 — Give a reed-like key a harsher strike
 
+Give the keys a short rough edge that suggests a vibrating reed. Check how much of that edge remains when you hold the note.
+
 **Listen.** Aim for a rough, reed-like bite at note-on. Hold the note and check how much of the edge remains in the tail.
 
-**Reconstruct.** Use MIDI 57, C 1.00, A 1.00, A LEV 47, DEC 37 and END 12, with ATRG ON. Try HARM 0 and a small positive value with B muted. Keep the AMP envelope used in 066. Save the cleaner and rougher passes dry.
+**Reconstruct.** Use A4, C 1.00, A 1.00, A LEV 47, DEC 37 and END 12, with ATRG ON. Try HARM 0 and a small positive value with B muted. Keep the AMP envelope used in 066. Save the cleaner and rougher passes dry.
 
 **Experiment.** Keep the chosen source sound and close the low-pass cutoff slightly. Compare this with lowering A END at open cutoff. Check the rough attack and quieter held portion separately.
 
@@ -40,9 +54,11 @@
 
 ## 069 — Make a short clav-like key
 
+A clav-like sound needs a quick bite and room after each note. Shorten the tone until a syncopated part stays clear.
+
 **Listen.** Listen for a clipped, bright note that stops soon enough to leave a gap for the next hit.
 
-**Reconstruct.** Use A 2.00, A LEV 54, DEC 17, END 10 and ATRG ON. Set AMP ADSR to fast attack, DEC 31, low sustain and REL 11. On MIDI 64 compare staccato notes with longer gates. Keep track effects at zero.
+**Reconstruct.** Use A 2.00, A LEV 54, DEC 17, END 10 and ATRG ON. Set AMP ADSR to fast attack, DEC 31, low sustain and REL 11. On E5 compare staccato notes with longer gates. Keep track effects at zero.
 
 **Experiment.** Compare HARM +5 with HARM 0 at equal level. Try holding a note long enough for both envelope decays to finish. Decide whether the extra edge is useful in the attack or makes the tail too prominent.
 
@@ -52,21 +68,31 @@
 
 ## 070 — Add a quiet octave branch to the strike
 
+Blend a short upper octave into the lower body of the note. The octave should lift the strike without sounding like an extra melody.
+
 **Listen.** Compare the first octave above a soft note with the note’s body. Listen for a brighter strike without a second melody.
 
-**Reconstruct.** In ALGO 8 use C 1.00, A 2.00, A LEV 30 and ATRG ON. Set **SYN 1 · D · RATIO B** to **B1 2.00 / B2 1.00**. On the bottom row of **SYN 2**, enter **B ATK 0 / DEC 14 / END 0 / LEV 43**. Set **SYN 3 · F · BTRG ON**. Around **B LEV 43**, the shared macro favors B1 and leaves B2 low. Audition X and Y before bringing MIX from −64 toward center. At Y the B1 envelope shapes the audible octave.
+**Reconstruct.** In ALGO 8 use C 1.00, A 2.00, A LEV 30 and ATRG ON. Set **SYN 1 · D · RATIO B** to **B1 2.00 / B2 1.00**. On the bottom row of **SYN 2**, enter **B ATK 0 / DEC 14 / END 0 / LEV 43**. Set **SYN 3 · F · BTRG ON**.
+
+Around **B LEV 43**, the shared macro favors B1 and leaves B2 low. Audition X and Y before bringing MIX from −64 toward center. At Y the B1 envelope shapes the audible octave.
 
 **Listen for.** At **MIX +63 (Y)**, listen for the short pitched octave. At **−64 (X)**, check for the lower body. In the blend, the octave should read as part of the strike. If it sounds like another note, shorten **SYN 2 · F · B DEC** or move **MIX** back toward X.
 
-**Experiment.** At a fixed MIX setting, compare **B DEC 14** and **32** while leaving the X settings unchanged. Then try **SYN 2 · E · B ATK 34** and **B DEC 54**. Hear how the octave can arrive after the body. Use the short layer for a bright key strike and the slower one for a sustained chord that opens up.
+**Experiment.** At a fixed MIX setting, compare **B DEC 14** and **32** while leaving the X settings unchanged. Then try **SYN 2 · E · B ATK 34** and **B DEC 54**. Hear how the octave can arrive after the body.
+
+Use the short layer for a bright key strike and the slower one for a sustained chord that opens up.
 
 **Apply.** Use the brighter blend on the final chord of a phrase. Return to X on a short answer and document both MIX settings.
 
 ## 071 — Make one key preset work across a voicing
 
+A single keys patch can become uneven as its notes spread across the keyboard. Use scaling and velocity to balance a low chord against its high notes.
+
 **Listen.** Play a low note and the same note two octaves higher. Identify which register makes the attack seem too loud or too bright.
 
-**Reconstruct.** Use 066 on MIDI 45, 57, 69 and 81 at equal velocity and gate. On SYN 4 compare KEY TRACK A 0 with a modest positive value. Leave preset key tracking and velocity assignments off on the first pass. Select the lowest setting that softens the upper notes enough for the intended part.
+**Reconstruct.** Use 066 on A3, A4, A5 and A6 at equal velocity and gate. On SYN 4 compare KEY TRACK A 0 with a modest positive value. Leave preset key tracking and velocity assignments off on the first pass.
+
+Select the lowest setting that softens the upper notes enough for the intended part.
 
 **Experiment.** Play a low root and high third together. If the high key becomes too soft in color, back off A scaling before raising the entire track level. Repeat while playing one note of the chord harder.
 
@@ -74,9 +100,11 @@
 
 ## 072 — Arrange a soft chord and a bright answer
 
+Use one patch for both a soft chord and a brighter reply. The two roles should be apparent from how you play the notes.
+
 **Listen.** Choose one example with a clear sustained bed and one that leaves space after a short stab. Hear how long each role needs to remain audible before the other enters.
 
-**Reconstruct.** Use 066 for held three-note voicings and 069 for single-note answers. At 90 BPM start with voicings 48/55/64 and 50/57/65. Use velocities around 60 for the chords and 90 for the answers, after checking their relative levels.
+**Reconstruct.** Use 066 for held three-note voicings and 069 for single-note answers. At 90 BPM start with two voicings. Play **C4, G4 and E5** together, then **D4, A4 and F5** together. Use velocities around 60 for the chords and 90 for the answers, after checking their relative levels.
 
 **Experiment.** Record one pass with velocity-to-volume and one with velocity-to-A-LEV on the answer. Keep the notes and gates fixed. Ask which performance makes the answer easier to follow without increasing level first.
 

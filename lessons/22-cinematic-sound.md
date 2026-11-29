@@ -1,24 +1,38 @@
 # Chapter 22 — Space and cinematic sound
 
+Use position, level, filtering and reverb to suggest a sound approaching, passing or leaving. Give a recurring sound an identity the listener can recognize as its distance changes. Score an entrance, a transition and an exit.
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start dry using [the Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch). Use stereo monitors or headphones for the position comparison.
 
 ## 169 — A sound passes through the scene
 
+Make a sound seem to approach, pass and recede. Compare pan alone with the effect of changing level and reverberation too.
+
 **Listen.** Hear a note travel left to right with the pitch held fixed. Follow the location first, then compare the sense of distance when reverb and level change.
 
-**Reconstruct.** Select ALGO 2 at X, C ratio 1.00, A ratio 2.00, A LEV 27 and ATRG OFF. Play four half notes on MIDI 45, each with a short release. On the AMP page, lock PAN to −35, −12, +12 and +35. On the first pass leave reverb at zero and leave volume unchanged. In a copy, use lower AMP VOL on the first and last trigs and a higher level on the middle two. Audition those passes at matched levels.
+**Reconstruct.** Select ALGO 2 at X, C ratio 1.00, A ratio 2.00, A LEV 27 and ATRG OFF. Play four half notes on A3, each with a short release. On the AMP page, lock PAN to −35, −12, +12 and +35.
 
-**Experiment.** Keep the second pass and raise REV send on the first and last trigs. Use a moderate decay in the pattern reverb. Listen through the handoff from dry center to wetter edge. Compare the cue in mono to see how much apparent motion survives when the lateral cue is reduced. Leave the note pitches fixed for this comparison. [Chowning, *The Simulation of Moving Sound Sources*](https://aes.org/publications/elibrary/elibrary-page/?id=2220)
+On the first pass leave reverb at zero and leave volume unchanged. In a copy, use lower AMP VOL on the first and last trigs and a higher level on the middle two. Audition those passes at matched levels.
 
-**Apply.** Sound a small off-screen machine that approaches, crosses the scene and recedes. Make the closest point coincide with one visible action without adding another pitched part. Play the pan-only and combined versions for someone unfamiliar with your settings and ask them to mark when it felt closest.
+**Experiment.** Keep the second pass and raise REV send on the first and last trigs. Use a moderate decay in the pattern reverb. Listen through the handoff from dry center to wetter edge.
+
+Compare the cue in mono to see how much apparent motion survives when the lateral cue is reduced. Leave the note pitches fixed for this comparison. [Chowning, *The Simulation of Moving Sound Sources*](https://aes.org/publications/elibrary/elibrary-page/?id=2220)
+
+**Apply.** Sound a small off-screen machine that approaches, crosses the scene and recedes. Make the closest point coincide with one visible action without adding another pitched part.
+
+Play the pan-only and combined versions for someone unfamiliar with your settings and ask them to mark when it felt closest.
 
 **Optional references.** [WERGO recording](https://www.youtube.com/watch?v=mqIPWGwrbng) · [Composer interview](https://econtact.ca/12_2/ChowningJo_Zelli.html)
 
 ## 170 — Give an off-screen object a recognizable identity
 
+Give an off-screen sound an identity you can recognize from its rhythm or color. Check whether it still reads when the pitch or distance changes.
+
 **Listen.** Give a mechanical sound a recognizable two-hit signature. Listen for whether the rhythm and rising motion still identify it after you change distance or pitch.
 
-**Reconstruct.** Use the servo voice from [148](19-mechanical-gestures.md#148--make-a-servo-overshoot-and-settle). Make a two-hit signature on steps 1 and 4 at 100 BPM using MIDI 55 and 60. Keep the rise and the gap fixed for the first test. Record dry, then make a quieter copy with modest REV send.
+**Reconstruct.** Use the servo voice from [148](19-mechanical-gestures.md#148--make-a-servo-overshoot-and-settle). Make a two-hit signature on steps 1 and 4 at 100 BPM using G4 and C5. Keep the rise and the gap fixed for the first test.
+
+Record dry, then make a quieter copy with modest REV send.
 
 **Experiment.** Move the wet copy up three semitones. Ask a listener to group it with one of three other recorded cues. If the identity disappears, restore the original notes and change the cutoff instead.
 
@@ -28,9 +42,13 @@
 
 ## 171 — Decide what the audience notices first
 
+Choose whether a cue happens before or after the imagined action. The timing changes what the listener thinks has happened first.
+
 **Listen.** Tap a table or trigger your latch patch for an imagined opening action. Try the sound just before and just after the movement. Decide when the action first becomes clear by ear.
 
-**Reconstruct.** At 96 BPM put the [moving layer](20-moving-atmospheres.md#154--keep-a-fixed-point-in-a-moving-bed) under an isolated latch from [147](19-mechanical-gestures.md#147--put-weight-behind-a-mechanical-latch). Set the latch to bar 3 beat 1 in a four-bar pattern. Record a second version with the same latch one beat earlier.
+**Reconstruct.** At 96 BPM put the [moving layer](20-moving-atmospheres.md#154--keep-a-fixed-point-in-a-moving-bed) under an isolated latch from [147](19-mechanical-gestures.md#147--put-weight-behind-a-mechanical-latch).
+
+Set the latch to bar 3 beat 1 in a four-bar pattern. Record a second version with the same latch one beat earlier.
 
 **Experiment.** Play each version against a simple filmed or imagined opening action that starts at bar 3. Record whether the earlier cue reads as anticipation, or sounds like another action.
 
@@ -39,6 +57,8 @@
 **Optional references.** [Lucasfilm interview](https://www.lucasfilm.com/news/randy-thom-looks-back-on-40-years-with-skywalker-sound/)
 
 ## 172 — Place a one-time impact in a believable space
+
+Give one impact a convincing sense of space. Check that the room tail follows the hit without obscuring the hit’s identity.
 
 **Listen.** Audition the stone knock from [139](18-material-sounds.md#139--put-weight-into-a-stone-knock) dry and then in reverb. Hear the room after the source stops.
 
@@ -50,6 +70,8 @@
 
 ## 173 — Suggest speed without turning the cue into a melody
 
+Make an object seem to travel faster with changes in timing and position. Keep its pitch movement small enough that the cue stays recognizable as motion.
+
 **Listen.** Return to the [*Turenas* pass-by](#169--a-sound-passes-through-the-scene). Focus on the point where a slight shift in perceived pitch could reinforce lateral travel.
 
 **Reconstruct.** Duplicate 169’s pan, volume and send locks. Put a positive SYN 4 C ratio offset on the first two steps and a negative offset on the last two. Use the smallest available changes that are audible against the unshifted version. Keep A ratio and the MIDI note fixed.
@@ -59,6 +81,8 @@
 **Apply.** Give the same object one slow and one quick pass. Change the timing of the four trigs and preserve the identity of the patch. This stepped pitch cue is an approximation of a continuous pass.
 
 ## 174 — Make a processed state for a recurring sound
+
+Bring a recurring sound back in a more processed form. Leave enough of its rhythm or contour for the listener to connect it with the clean version.
 
 **Listen.** Play the same small motif clean and with overdrive. Listen for a family resemblance even when the processed version sounds more threatening or urgent.
 
@@ -72,9 +96,13 @@
 
 ## 175 — Let a short particle trail signal a transition
 
+Bring short hits close enough together that they begin to sound like a trail. Use the change in density to prepare the next scene.
+
 **Listen.** Compare widely spaced hits with a tight cluster. Listen for the point where you stop following the individual hits and hear a trail.
 
-**Reconstruct.** Use [138’s damped glass](18-material-sounds.md#138--dampen-the-glass-after-the-strike) on a 16-step pattern at 96 BPM. Use short equal gates on steps 1, 5, 9 and 13 at MIDI 72. Duplicate and place all four hits on steps 10, 12, 13 and 14. Start with equal level and no sends.
+**Reconstruct.** Use [138’s damped glass](18-material-sounds.md#138--dampen-the-glass-after-the-strike) on a 16-step pattern at 96 BPM. Use short equal gates on steps 1, 5, 9 and 13 at C6.
+
+Duplicate and place all four hits on steps 10, 12, 13 and 14. Start with equal level and no sends.
 
 **Experiment.** Use the same moderate reverb send on both patterns. Compare the short cluster with the widely spaced hits at similar overall level. Check whether the end reads as one trail or four new events.
 
@@ -83,6 +111,8 @@
 **Optional references.** [Curtis Roads, *Microsound*](https://mitpress.mit.edu/9780262681544/microsound/)
 
 ## 176 — Score entrance, transition and exit
+
+Build a cue with an identifiable entrance, a shift in perspective and a clear exit. Give each stage one main thing for the listener to follow.
 
 **Listen.** Compare your two timings from 171 and two distances from 169. Decide which changes are essential for the three parts of the scene.
 

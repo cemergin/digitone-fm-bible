@@ -1,12 +1,18 @@
 # Chapter 11 — Bass
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Work through [081, FM bass with a clean tail](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) first. Save a dry preset with ALGO 2 at X, C 1.00, B LEV 0 and an open filter. Unless stated, use MIDI 36, fixed velocity, and AMP ADSR with a fast attack, full sustain and short release. These studies reproduce audible roles using original patches.
+Keep a bass note clear while giving its attack enough edge to cut through a pattern. Compare a hollow accent, a harder upper layer and a longer tail against a kick. Record three basslines with different attacks and hear how each one sits in the groove.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Work through [081, FM bass with a clean tail](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) first.
+
+Save a dry preset with ALGO 2 at X, C 1.00, B LEV 0 and an open filter. Unless stated, use C3, fixed velocity, and AMP ADSR with a fast attack, full sustain and short release. These studies reproduce audible roles using original patches.
 
 ## 082 — Preserve a fundamental in a busy pattern
 
+Play a bass in a fuller pattern and check whether you can still follow its lowest tone. Make room for the body before turning up the track.
+
 **Listen.** Play a low anchor, then let a brass note answer it. Listen for enough attack on the bass to mark the pulse before the answer arrives.
 
-**Reconstruct.** Use A 1.00, A LEV 48, ATK 0, DEC 16, END 0 and ATRG ON. Record quarter notes at MIDI 36 and 43. Add the same notes on a dry sine reference track and alternate soloing the two tracks to find whether the bass patch retains the same perceived tail pitch.
+**Reconstruct.** Use A 1.00, A LEV 48, ATK 0, DEC 16, END 0 and ATRG ON. Record quarter notes at C3 and G3. Add the same notes on a dry sine reference track and alternate soloing the two tracks to find whether the bass patch retains the same perceived tail pitch.
 
 **Experiment.** Set A END to 15 and compare away from the other tracks, then add a kick and chord. Match playback level and decide where the stable note supplies more weight than the brighter version.
 
@@ -16,9 +22,11 @@
 
 ## 083 — Make a hollow dance bass accent
 
+A hollow modulation accent can make a dance bass feel more percussive. Find an amount that adds bounce while the root stays clear.
+
 **Listen.** Compare the first instant of a round bass and a hollow bass on the same note. The low part should still carry the same phrase.
 
-**Reconstruct.** Set C 1.00, A 2.00, A LEV 57, ATK 0, DEC 24 and END 9 with ATRG ON. Use MIDI 38 and short eighth-note gates. Record this original patch with open cutoff. Compare A 1.00 while retaining the other settings.
+**Reconstruct.** Set C 1.00, A 2.00, A LEV 57, ATK 0, DEC 24 and END 9 with ATRG ON. Use D3 and short eighth-note gates. Record this original patch with open cutoff. Compare A 1.00 while retaining the other settings.
 
 **Experiment.** Restore A 2.00 and lower A LEV if the tone loses pitch focus. Add a small amount of post-filter overdrive in a separate copy to compare brightness from modulation and from processing.
 
@@ -28,9 +36,11 @@
 
 ## 084 — Blend a soft sub and a harder branch
 
+Blend a clean low branch with a tougher upper one. Keep enough low body for the note to remain clear as you move MIX.
+
 **Listen.** Follow the low weight and the mallet-like attack in the [Soul II Soul recording study](../reference/fm-history-and-patches.md#pop-film-and-club-music). The source interview describes a layered studio bass. Use the separation of roles as your target.
 
-**Reconstruct.** In ALGO 2 set C and B1 both to 1.00, A 1.00, and B2 2.00. Keep A LEV 0. Set B LEV 72, B ATK 0, B DEC 20, B END 0 and BTRG ON. At MIDI 43 hear X then Y, then blend from X toward Y. If Y produces too much low body, keep it at a lower proportion.
+**Reconstruct.** In ALGO 2 set C and B1 both to 1.00, A 1.00, and B2 2.00. Keep A LEV 0. Set B LEV 72, B ATK 0, B DEC 20, B END 0 and BTRG ON. At G3 hear X then Y, then blend from X toward Y. If Y produces too much low body, keep it at a lower proportion.
 
 **Experiment.** Change B1 from 1.00 to 2.00 and match the output level against the original blend. Decide whether the higher direct pitch gives useful definition or begins to sound like an independent note.
 
@@ -38,9 +48,13 @@
 
 ## 085 — Distinguish the accent from the slide
 
+A slide moves pitch between notes, while a modulation accent mostly reshapes their tone. Listen for each move on its own before combining them.
+
 **Listen.** Listen for accents that change brightness at a fixed pitch. Compare them with accents made by changing the note.
 
-**Reconstruct.** Use the note patch from 083 on MIDI 36 and 43. In the preset portamento settings select TRACK and continuous GLIDE with a moderate time on TRIG page 2. Enable portamento on the second trig for the glide comparison. On another take leave portamento off and lock A LEV higher on the second trig. Keep each gate long enough to hear pitch reach its endpoint. [Elektron portamento settings, pp. 38 and 58](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=38)
+**Reconstruct.** Use the note patch from 083 on C3 and G3. In the preset portamento settings select TRACK and continuous GLIDE with a moderate time on TRIG page 2. Enable portamento on the second trig for the glide comparison.
+
+On another take leave portamento off and lock A LEV higher on the second trig. Keep each gate long enough to hear pitch reach its endpoint. [Elektron portamento settings, pp. 38 and 58](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=38)
 
 **Experiment.** Combine the two moves on one trig, then put them on different trigs. Lower the attack depth if it hides the starting pitch of the slide. Compare with the same notes held at fixed velocity.
 
@@ -50,9 +64,11 @@
 
 ## 086 — Design an attack for a small speaker
 
+A small speaker may reveal the bass attack more clearly than the deepest tone. Make an attack that gives the phrase away even when the low end is hard to hear.
+
 **Listen.** Play the patch from 082 on headphones and a small speaker at normal listening levels. Compare how well you can follow short notes on both.
 
-**Reconstruct.** Record MIDI 36, 39 and 43 with A 1.00, LEV 36, DEC 16 and END 3. On a copy change A to 2.00 and raise LEV gradually at the same output level. Choose a short color that helps the attack register without raising the tail level.
+**Reconstruct.** Record C3, D♯3 and G3 with A 1.00, LEV 36, DEC 16 and END 3. On a copy change A to 2.00 and raise LEV gradually at the same output level. Choose a short color that helps the attack register without raising the tail level.
 
 **Experiment.** Keep the chosen modest attack and add a second brief test at one octave higher. If that clarifies rhythm more effectively than the modulation change, write down which notes the original patch failed to communicate.
 
@@ -60,9 +76,11 @@
 
 ## 087 — Fit a bass tail around a kick
 
+A kick and bass can blur when their low tails overlap. Change the bass envelope or timing and listen for the kick to regain a clear onset.
+
 **Listen.** Compare the low tail in [the sine-kick exercise](25-percussion-foundations.md#193--tune-a-sine-kick-by-its-tail) with the tail of 082. Find whether they occupy similar ranges when sequenced together.
 
-**Reconstruct.** At 110 BPM give the kick MIDI 36 at steps 1 and 9, and the bass note 36 at steps 1, 7, 9 and 15. Start with a long bass gate and capture the overlap. For the second pass shorten gates near the kick, then reduce AMP REL on the bass if needed.
+**Reconstruct.** At 110 BPM give the kick C3 at steps 1 and 9, and C3 on the bass at steps 1, 7, 9 and 15. Start with a long bass gate and capture the overlap. For the second pass shorten gates near the kick, then reduce AMP REL on the bass if needed.
 
 **Experiment.** Restore the gates and transpose the bass phrase up an octave. Compare the arrangement with the shorter-gate version. Keep the kick unchanged and choose which edit preserves more of the low voice.
 
@@ -70,9 +88,11 @@
 
 ## 088 — Sequence three bass attacks
 
+Sequence three kinds of bass attack against the same pulse. Keep the musical phrase recognizable so the differences come from the sound.
+
 **Listen.** Compare the dry swells, short bright hits and clean tails in the chapter. Describe three attacks using the same pitch and approximately the same loudness.
 
-**Reconstruct.** Use one four-note sequence on MIDI 36, 41, 43 and 46. Begin with 082 for the short buzz and 083 for the hollow edge. Make a third variation from 082 with A ATK near 28, ATRG OFF and a gate long enough for the color to rise. Record the same loop on all three presets.
+**Reconstruct.** Use one four-note sequence on C3, F3, G3 and A♯3. Begin with 082 for the short buzz and 083 for the hollow edge. Make a third variation from 082 with A ATK near 28, ATRG OFF and a gate long enough for the color to rise. Record the same loop on all three presets.
 
 **Experiment.** Level-match, then replay all three with the same kick and chord parts. Keep the low tail clear and decide whether a slower attack suits any of the step positions.
 

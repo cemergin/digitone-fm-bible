@@ -1,8 +1,16 @@
 # Chapter 3 — Parallel and serial routing
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch). Use MIDI 57 at a fixed velocity, a held gate, and a dry output unless a lesson changes them. The [routing table](../reference/digitone-ii.md#fm-tone-algorithms) follows the diagram on page 107. In the text below, an arrow between operators means modulation. An output tap sends audio to MIX.
+Follow the arrows in the FM Tone algorithm and listen to X and Y separately. You’ll hear when two operator pairs work independently and when a change travels through a chain. Use MIX to move two timbres between foreground and background.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch).
+
+Use A4 at a fixed velocity, a held gate, and a dry output unless a lesson changes them. The [routing table](../reference/digitone-ii.md#fm-tone-algorithms) follows the diagram on page 107.
+
+In the text below, an arrow between operators means modulation. An output tap sends audio to MIX.
 
 ## 017 — Follow two independent paths
+
+Two independent operator pairs can create different timbres within one voice. Listen to each end of MIX before choosing how to blend the results.
 
 **Listen.** Hear X and Y separately. At the middle setting, listen for the low body and upper layer together.
 
@@ -16,9 +24,13 @@
 
 ## 018 — A modulator that also reaches an output
 
+In some algorithms, an operator can reshape another oscillator and reach an output itself. Solo the taps to hear those two jobs.
+
 **Listen.** At the Y endpoint of algorithm 1, hear B1 as a tone. At X, listen for the effect B1 has on C. Use the same notes and gain in each comparison.
 
-**Reconstruct.** Switch to ALGO 1. Keep C at 1.00, set B1 to 2.00, and leave A LEV at 0. Start B2 at 1.00 and B LEV at 43, where the manual’s graph shows B1 high and B2 near its minimum. At X, toggle B LEV between 0 and 43. At Y, repeat the toggle. The dotted B1-to-Y tap goes around the B1 envelope, while its modulation path into C goes through the envelope.
+**Reconstruct.** Switch to ALGO 1. Keep C at 1.00, set B1 to 2.00, and leave A LEV at 0. Start B2 at 1.00 and B LEV at 43, where the manual’s graph shows B1 high and B2 near its minimum. At X, toggle B LEV between 0 and 43.
+
+At Y, repeat the toggle. The dotted B1-to-Y tap goes around the B1 envelope, while its modulation path into C goes through the envelope.
 
 **Experiment.** Keep A LEV at zero and raise B LEV from 43 toward 85. Listen at Y as B2 increasingly modulates B1, then return to X and listen to the resulting change in the modulated carrier. Note how the single knob shifts two linked paths at the same time.
 
@@ -26,9 +38,13 @@
 
 ## 019 — Add modulation to a modulator
 
+A serial chain lets one modulator reshape the next before it reaches the carrier. Change B2 at X and compare how much of that change gets through each routing.
+
 **Listen.** At X, listen for the stage where changing B2 begins to affect the sound. In the parallel pair it feeds only the Y side. In the chain it can reach X through B1 and A.
 
-**Reconstruct.** Use ALGO 4 and MIX at X. The path runs B2 → B1 → A → C, with an additional B1 tap at Y. Set C and A ratios to 1.00, B1 to 2.00, and B2 to 3.00. Keep A LEV 32, comparable AMP gates and B LEV 0 for the first recording. On later takes try B LEV 43, 85 and 112. Leave feedback off. These are positions on the B macro rather than independent operator levels.
+**Reconstruct.** Use ALGO 4 and MIX at X. The path runs B2 → B1 → A → C, with an additional B1 tap at Y. Set C and A ratios to 1.00, B1 to 2.00, and B2 to 3.00. Keep A LEV 32, comparable AMP gates and B LEV 0 for the first recording.
+
+On later takes try B LEV 43, 85 and 112. Leave feedback off. These are positions on the B macro rather than independent operator levels.
 
 **Experiment.** Return B LEV to 43, keep A LEV the same, and switch to ALGO 2 at X. Compare it with the ALGO 4 take and listen for which part of the modulation disappears when the A-to-C pair loses its upstream branch. Report any loudness difference alongside the timbre change.
 
@@ -37,6 +53,8 @@
 **Optional references.** [Routing walkthrough, 4:30](https://www.youtube.com/watch?v=FilDXbQyhpg&t=270s)
 
 ## 020 — Separate the two ends of the B macro
+
+The B LEV knob controls two operators together. At different positions it favors B1, B2 or both, so its effect depends on the algorithm.
 
 **Listen.** A B LEV near 43 emphasizes B1 while B2 is still low. As you approach 85, B2 rises and B1 falls. Above 85, B2 stays high and B1 comes back. Use those three landmarks to hear the balance change.
 
@@ -50,6 +68,8 @@
 
 ## 021 — Send one envelope to several carriers
 
+One A envelope can reshape several operators at once. Use the MIX endpoints to hear which combinations reach X and Y.
+
 **Listen.** In algorithm 3, trace A to C, B2 and B1. C and B2 reach X and B1 reaches Y. Listen to how the same envelope changes the two taps.
 
 **Reconstruct.** Select ALGO 3. Set C to 1.00, A to 2.00, B1 to 1.00 and B2 to 2.00. Set A LEV 40, ATK 0, DEC 27, END 0 and ATRG ON. Keep feedback at zero and audition X and Y on the same held note. Expect the A envelope to affect both taps.
@@ -62,9 +82,13 @@
 
 ## 022 — Hear a direct tap and an enveloped tap
 
+A solid tap uses the operator envelope to shape the level of that layer. Compare it with a direct tap while AMP stays open.
+
 **Listen.** On algorithm 8, C’s dotted line goes straight to X and B1’s solid line uses the B envelope at Y. With AMP held open, hear whether the selected tap stays present or fades on its own.
 
-**Reconstruct.** Use ALGO 8, C ratio 1.00, B1 ratio 2.00 and B2 ratio 3.00. Keep HARM, FDBK and A LEV at zero. Set B LEV 43, B ATK 0, B DEC 20, B END 0 and BTRG ON. Hold the same note with full AMP sustain at X and then at Y. Listen for the C tone that holds at X and the B1 voice that decays at Y.
+**Reconstruct.** Use ALGO 8, C ratio 1.00, B1 ratio 2.00 and B2 ratio 3.00. Keep HARM, FDBK and A LEV at zero. Set B LEV 43, B ATK 0, B DEC 20, B END 0 and BTRG ON. Hold the same note with full AMP sustain at X and then at Y.
+
+Listen for the C tone that holds at X and the B1 voice that decays at Y.
 
 **Experiment.** Set B END to 18 and try again at Y. Then lengthen B DEC while keeping AMP fixed. If an additional tone appears at X, check the B2 path shown in the diagram and verify that the B macro is still near the B1-dominant region.
 
@@ -73,6 +97,8 @@
 **Optional references.** [Elektron manual, p. 107](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
 
 ## 023 — Pick a path from a listening target
+
+Give a sustained chord and a short reply different jobs. Choose the operator paths by how much space each sound leaves for the other.
 
 **Listen.** Hold a chord and place a short note in its first quiet gap. Listen for the chord to keep supporting the response while the short note gets the foreground.
 
@@ -86,6 +112,8 @@
 
 ## 024 — Perform a change of foreground
 
+Set up a patch that can put one timbre forward and another behind it. Use MIX during a phrase to make the handoff audible.
+
 **Listen.** Play the endpoint takes from 017, 018 and 022. Choose two sounds that can be told apart at the same pitch and approximately the same loudness. Keep the recording dry so you can hear the difference that MIX makes.
 
 **Reconstruct.** Save your two-color patch and make a four-bar pattern. Set MIX at the mellow end for bar one, near the middle for bar two, and at the brighter end for bar three. Use the mellow end again for bar four. Keep note velocity fixed during the first pass.
@@ -94,4 +122,6 @@
 
 **Apply.** Use the pattern as an introduction, then bring in the bassline from Chapter 1. Choose a single point where the timbral handoff can be heard before the bass appears.
 
-**Chapter assignment.** Turn the introduction into an eight-bar motif. Hand in one dry take, an annotated routing sketch, and the settings for X, Y and the intermediate blend. Mark which audible taps respond to which envelope and name one control change whose effect depended on the algorithm.
+**Chapter assignment.** Turn the introduction into an eight-bar motif. Hand in one dry take, an annotated routing sketch, and the settings for X, Y and the intermediate blend.
+
+Mark which audible taps respond to which envelope and name one control change whose effect depended on the algorithm.

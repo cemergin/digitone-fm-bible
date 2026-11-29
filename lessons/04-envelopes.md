@@ -1,6 +1,10 @@
 # Chapter 4 — Envelopes and retriggering
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Restore the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch) before each lesson. Use MIDI 57, fixed velocity, and ALGO 2 at X unless specified. Keep a recording of the unmodified patch. Values are display settings. Time controls are compared on the instrument’s own scale. [Elektron OS 1.12 manual, pp. 60–62 and 90–93](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=90)
+Learn to time the onset of the whole note, its brightening and the arrival of a second pitched layer independently. Use AMP, the operator envelopes and retriggers to make accents while keeping the same sequencer steps.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Restore the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch) before each lesson.
+
+Use A4, fixed velocity, and ALGO 2 at X unless specified. Keep a recording of the unmodified patch. Values are display settings. Time controls are compared on the instrument’s own scale. [Elektron OS 1.12 manual, pp. 60–62 and 90–93](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=90)
 
 ## Three jobs for an envelope
 
@@ -10,15 +14,23 @@
 | The pitch is audible first, then new partials emerge | **ALGO 2 · MIX −64**, with **SYN 2 · A LEV / ATK** and **SYN 3 · ADEL**. A modulates C at X. | Put a reed-like bloom behind a clear note entrance or make a held bass brighten after the kick. |
 | A second pitched layer strikes or blooms against a steady body | In **ALGO 8**, X can supply the C body and Y can supply the enveloped B1 layer. Use **SYN 2 · B ATK / DEC / END / LEV** and **SYN 3 · BTRG**. | Add a short octave to an electric-key strike, or fade in the octave while the lower note stays put. |
 
-On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator envelope for the level of that tap. A **dotted line into X or Y** sends the carrier to the tap at its direct level. The AMP envelope still shapes the whole note in either case. A carrier envelope can make an already pitched layer emerge or disappear. A modulator envelope changes the spectrum of the carrier it feeds. Some operators do both jobs in the same algorithm. [Optional manual detail, pp. 107–109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
+On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator envelope for the level of that tap. A **dotted line into X or Y** sends the carrier to the tap at its direct level.
+
+The AMP envelope still shapes the whole note in either case. A carrier envelope can make an already pitched layer emerge or disappear. A modulator envelope changes the spectrum of the carrier it feeds. Some operators do both jobs in the same algorithm. [Optional manual detail, pp. 107–109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
 
 ## 025 — Separate the onset of sound from the onset of brightness
 
+ADEL waits before the modulation envelope starts. Let the pitch arrive cleanly, then bring in a brighter layer later in the same held note.
+
 **Listen.** Start with a soft pitched body, then listen for a second event as brightness grows over it. The aim is one note with two clearly timed stages.
 
-**Reconstruct.** Set **SYN 1 · C · RATIO A = 2.00**. On the top row of **SYN 2**, enter **ATK 12 / DEC 32 / END 0 / LEV 48**. On **SYN 3**, set **B · ATRG ON**. Set **AMP MODE ADSR / ATK 2 / DEC 40 / SUS 127 / REL 25**. Hold the same note for two seconds with **SYN 3 · A · ADEL = 0**, then with **ADEL = 28**.
+**Reconstruct.** Set **SYN 1 · C · RATIO A = 2.00**. On the top row of **SYN 2**, enter **ATK 12 / DEC 32 / END 0 / LEV 48**. On **SYN 3**, set **B · ATRG ON**. Set **AMP MODE ADSR / ATK 2 / DEC 40 / SUS 127 / REL 25**.
 
-**Listen for.** At **0**, the extra edge begins close to note-on. At **28**, hear the clean carrier before the brighter swell. If you miss the second event, lengthen the gate and confirm **A LEV 48**, **ATRG ON** and **MIX −64**. This delayed entry can keep a pad or bass out of the way of another sound’s attack.
+Hold the same note for two seconds with **SYN 3 · A · ADEL = 0**, then with **ADEL = 28**.
+
+**Listen for.** At **0**, the extra edge begins close to note-on. At **28**, hear the clean carrier before the brighter swell. If you miss the second event, lengthen the gate and confirm **A LEV 48**, **ATRG ON** and **MIX −64**.
+
+This delayed entry can keep a pad or bass out of the way of another sound’s attack.
 
 **Experiment.** Keep ADEL 28 and play an eighth note followed by a half note. Compare which brightness events fit inside the audible note. Lengthen AMP REL and repeat to see whether a late event becomes audible again.
 
@@ -26,9 +38,13 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 
 ## 026 — Put decay on the note-off event
 
+ATRG changes when A begins to decay. Compare a drop in brightness during a held note with one that begins after you let go.
+
 **Listen.** Play a repeated note with alternating short and long gates. Listen for the same attack in both and ask when the color begins to relax.
 
-**Reconstruct.** Set A RATIO 2.00, LEV 42, ATK 0, DEC 38 and END 5. Set ADEL 0 and AMP REL 54 so a tail remains audible after release. Record quarter-note and whole-note gates with ATRG ON, then record the identical gates with ATRG OFF. The gated operator sustains at the level set by LEV and begins its decay at note-off.
+**Reconstruct.** Set A RATIO 2.00, LEV 42, ATK 0, DEC 38 and END 5. Set ADEL 0 and AMP REL 54 so a tail remains audible after release. Record quarter-note and whole-note gates with ATRG ON, then record the identical gates with ATRG OFF.
+
+The gated operator sustains at the level set by LEV and begins its decay at note-off.
 
 **Listen for.** With **ATRG ON** the brightness should already be fading during a long gate. With **ATRG OFF**, listen just after you lift the key. If you hear only volume fall, keep **AMP REL 54** and increase **A DEC** before comparing again.
 
@@ -37,6 +53,8 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 **Apply.** Make a two-bar phrase with a long main note and two short answers. Use gated A for a color downshift on the main note's release and triggered A for the shorter answers, using a second preset if needed.
 
 ## 027 — Let two envelope endings establish different tails
+
+END sets how much modulation remains after decay. Give one note a clean tail and another a lingering edge with the same opening strike.
 
 **Listen.** In an electric-piano part, follow the early strike and what stays audible after it. Compare a sound that loses nearly all brightness with one that retains a small edge. [Sakamoto electric-piano study](ii-instruments-pilot.md#065--electric-piano)
 
@@ -50,9 +68,13 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 
 ## 028 — Restart an envelope during its attack
 
+A second trig can arrive before the first envelope has finished rising. Change ARST and hear whether the rise restarts or carries on.
+
 **Listen.** In a pair of close hits, listen for whether the second starts soft and grows again or carries on from the sound already in motion.
 
-**Reconstruct.** Select MONO in Voice Setup. Set A RATIO 2.00, LEV 55, ATK 45, DEC 43, END 12, ATRG ON, ADEL 0 and PHRT ALL. Use AMP ADSR with a fast attack, high sustain and REL 45. Program a pair of equal notes at steps 1 and 3 of a 16-step pattern at 110 BPM, with each gate one sixteenth note. Record ARST ON and OFF. Keep AMP RSET fixed and adjust A ATK if necessary to make the second trig arrive while A is still rising.
+**Reconstruct.** Select MONO in Voice Setup. Set A RATIO 2.00, LEV 55, ATK 45, DEC 43, END 12, ATRG ON, ADEL 0 and PHRT ALL. Use AMP ADSR with a fast attack, high sustain and REL 45.
+
+Program a pair of equal notes at steps 1 and 3 of a 16-step pattern at 110 BPM, with each gate one sixteenth note. Record ARST ON and OFF. Keep AMP RSET fixed and adjust A ATK if necessary to make the second trig arrive while A is still rising.
 
 **Listen for.** Focus on the second trig. **ARST ON** should make a fresh rise easier to hear. **OFF** can carry the previous contour into the second hit. If both sound alike, put the trigs closer together or make **A ATK** slower.
 
@@ -62,9 +84,13 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 
 ## 029 — Use the two envelope groups as a staggered pair
 
+Delay one envelope while the other starts immediately. The combined tone can have an early edge and a later detail within the same note.
+
 **Listen.** In [Chapter 3](03-routing.md#017--follow-two-independent-paths), listen to the two endpoints alone. Hear how two attacks can be recognized even when their carrier pitches match.
 
-**Reconstruct.** Use ALGO 2 with C/B1 ratios both 1.00, A 2.00 and B2 3.00. For A set LEV 45, ATK 0, DEC 21, END 0 and ATRG ON. For B set LEV 85, ATK 3, DEC 38, END 0, BTRG ON and BDEL 28. Use ADEL 0 and a sustained AMP gate. Record X, Y and MIX 0. At Y, B1 is tapped directly and the delayed B path changes its color.
+**Reconstruct.** Use ALGO 2 with C/B1 ratios both 1.00, A 2.00 and B2 3.00. For A set LEV 45, ATK 0, DEC 21, END 0 and ATRG ON. For B set LEV 85, ATK 3, DEC 38, END 0, BTRG ON and BDEL 28. Use ADEL 0 and a sustained AMP gate.
+
+Record X, Y and MIX 0. At Y, B1 is tapped directly and the delayed B path changes its color.
 
 **Listen for.** At **X (−64)**, listen for a single early bright event. At **Y (+63)**, listen for the later change in the B1 tone. **MIX 0** gives you a blend with an early edge and a late detail. This can give a soft mallet a second shimmer without adding another trig.
 
@@ -74,9 +100,13 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 
 ## 030 — Choose a gate-controlled or fixed drum length
 
+A fixed hold can give a drum the same length across different gates. Compare it with a hold that ends when you release the note.
+
 **Listen.** Tap two notes with sharply different lengths. Compare the note’s duration against the decay you hear.
 
-**Reconstruct.** Keep ALGO 2 at X. Set A RATIO 2.00, LEV 36, ATK 0, DEC 16, END 0 and ATRG ON. Set AMP MODE AHD, ATK 2, HOLD 23 and DEC 36. Play gates of one sixteenth and one half note. Repeat with HOLD set to NOTE. Fixed HOLD runs to its own endpoint, while NOTE lets note-off end the hold phase.
+**Reconstruct.** Keep ALGO 2 at X. Set A RATIO 2.00, LEV 36, ATK 0, DEC 16, END 0 and ATRG ON. Set AMP MODE AHD, ATK 2, HOLD 23 and DEC 36. Play gates of one sixteenth and one half note. Repeat with HOLD set to NOTE.
+
+Fixed HOLD runs to its own endpoint, while NOTE lets note-off end the hold phase.
 
 **Listen for.** With **HOLD 23**, the short and long gates should sound much closer in duration. At **HOLD NOTE** their tails should begin at different times. This makes a fixed hold useful for a drum that should speak consistently at different programmed gate lengths.
 
@@ -85,6 +115,8 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 **Apply.** Make a low pitched hit and a high answer. Use fixed hold for the repeating hit and a note-controlled gate for the answer. Add one extended gate and listen for which sound responds.
 
 ## 031 — Compare phase and envelope resets independently
+
+PHRT resets the oscillator’s phase, and ARST resets A’s envelope. Listen at the very start for one effect and farther into the note for the other.
 
 **Listen.** Review [the phase reset exercise](02-feedback.md#015--oscillator-phase-and-retriggered-attacks). Hear which differences occur in the first instant and which persist farther into the note.
 
@@ -98,9 +130,13 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 
 ## 032 — Compose accents from envelope changes
 
+A note can feel accented after its actual trig. Build a rhythm whose bright points or tails change even when its steps stay in place.
+
 **Listen.** Compare the timing of three audible gestures from this chapter. Use one delayed brightening, one connected retrigger and one short fixed-length hit.
 
-**Reconstruct.** At 108 BPM set up three tracks using the recipes from 025, 028 and 030. Keep them dry and begin with MIDI 45, 57 and 69, respectively. Give the fixed-length hit a repeating pulse, the connected pair a brief mid-bar appearance and the delayed track one held note every other bar.
+**Reconstruct.** At 108 BPM set up three tracks using the recipes from 025, 028 and 030. Keep them dry and begin with A3, A4 and A5, respectively.
+
+Give the fixed-length hit a repeating pulse, the connected pair a brief mid-bar appearance and the delayed track one held note every other bar.
 
 **Listen for.** The trigs should feel differently accented while their timing stays the same. Look for a note whose bright point has moved later, a pair that now hangs together, and a hit with a longer or shorter audible tail.
 
@@ -110,6 +146,8 @@ On the FM Tone algorithm diagram, a **solid line into X or Y** uses the operator
 
 ### Try a carrier-layer envelope
 
-Duplicate a dry track and use the [electric-key octave recipe](09-electric-keys.md#070--add-a-quiet-octave-branch-to-the-strike). At **ALGO 8 / MIX +63**, hold the same note and compare **SYN 2 · B ATK / DEC / END / LEV** at **0 / 14 / 0 / 43** and **34 / 54 / 0 / 43**, with **SYN 3 · F · BTRG ON**. Keep AMP unchanged. The first pass gives a quick pitched accent. The second gives the octave time to arrive and fade. Blend back toward X until a low body is audible from the start. Use the quick version for impact and the slow version for a later harmonic layer.
+Duplicate a dry track and use the [electric-key octave recipe](09-electric-keys.md#070--add-a-quiet-octave-branch-to-the-strike). At **ALGO 8 / MIX +63**, hold the same note and compare **SYN 2 · B ATK / DEC / END / LEV** at **0 / 14 / 0 / 43** and **34 / 54 / 0 / 43**, with **SYN 3 · F · BTRG ON**. Keep AMP unchanged.
+
+The first pass gives a quick pitched accent. The second gives the octave time to arrive and fade. Blend back toward X until a low body is audible from the start. Use the quick version for impact and the slow version for a later harmonic layer.
 
 **Chapter assignment.** Submit a dry take and a short timeline showing note-on, note-off and the most audible envelope changes. Identify which shifts come from the operator envelopes and which come from AMP.

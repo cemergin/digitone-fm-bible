@@ -1,18 +1,26 @@
 # Chapter 23 — Generative synthesis
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [browser rhythm lab](../labs.html) to sketch event spacing, then program the hardware. Work at 96 BPM unless stated. A cycle in the following exercises starts when the sequencer begins at step 1. [Elektron manual, pattern timing and trig conditions](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+Keep a steady pulse while other events repeat on different cycles, happen by chance or arrive on a manual cue. Listen for the points where the layers meet again. Record two passes and identify what stays fixed and what changes.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [browser rhythm lab](../labs.html) to sketch event spacing, then program the hardware.
+
+Work at 96 BPM unless stated. A cycle in the following exercises starts when the sequencer begins at step 1. [Elektron manual, pattern timing and trig conditions](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
 ## 177 — Give chance a fixed anchor
 
+Keep a reliable accent while another layer happens only on some cycles. The fixed pulse should make the changing part easier to follow.
+
 **Listen.** Tap along with an unconditional downbeat and hear how optional replies change the space afterward.
 
-**Reconstruct.** Use the [clean-tail bass](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) at MIDI 45 on step 1 with PROB 100%. Add MIDI 48 and 52 on steps 7 and 12 with PROB 35% and 65% and unrestricted conditions. Use short gates.
+**Reconstruct.** Use the [clean-tail bass](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) at A3 on step 1 with PROB 100%. Add C4 and E4 on steps 7 and 12 with PROB 35% and 65% and unrestricted conditions. Use short gates.
 
 **Experiment.** Log eight loops with the track playing on its own. Set both reply probabilities to 100% and compare the repeated phrase. Use the log to describe variety without expecting an exact randomized order.
 
 **Apply.** Keep one reply optional and use its absence to leave room for another instrument.
 
 ## 178 — Alternate deterministic replies
+
+Use trig conditions to alternate between two replies. Listen for a pattern that changes predictably each time it comes around.
 
 **Listen.** Hear the rhythmic anchor from 177 and count two loops as one longer phrase.
 
@@ -24,6 +32,8 @@
 
 ## 179 — Change when cycles realign
 
+Patterns with different lengths eventually share an onset again. Listen for that return and count how many steps it takes.
+
 **Listen.** Tap a 16-step pulse while repeating a shorter rhythm. Note where a once-familiar accent moves.
 
 **Reconstruct.** Use per-track length with equal scale and a master length long enough for the comparison. Keep the bass track at length 16 and set the second track to 12. Use a wood hit on steps 1 and 8 of that shorter track. Start both together.
@@ -34,9 +44,11 @@
 
 ## 180 — Hear the effect of one displaced onset
 
+Move just one hit off its expected place. Hear how that small displacement changes the feel of an otherwise steady pattern.
+
 **Listen.** Sketch a distributed rhythm in the lab. Compare its spacing to the same number of hits collected at one end of the bar.
 
-**Reconstruct.** Use a bright short patch at MIDI 67. At 16 steps place hits on 1, 4, 7, 10 and 13. Use equal gate and velocity. Copy the pattern and move the step 10 hit to step 11.
+**Reconstruct.** Use a bright short patch at G5. At 16 steps place hits on 1, 4, 7, 10 and 13. Use equal gate and velocity. Copy the pattern and move the step 10 hit to step 11.
 
 **Experiment.** Record against an unvarying quarter-note bass and compare the gaps with and without the displaced hit. Move only that hit in a third version.
 
@@ -44,9 +56,13 @@
 
 ## 181 — Randomize color while fixing the rhythm
 
+Vary the sound of a hit while keeping its placement steady. The pulse should stay recognizable even when successive trigs have different colors.
+
 **Listen.** Hear whether the listener can keep time when three strikes of the same pitch have noticeably different brightness.
 
-**Reconstruct.** Use [139](18-material-sounds.md#139--put-weight-into-a-stone-knock) on four evenly spaced steps. Assign a random LFO to A LEV in HOLD mode with depth near +8 and tempo-relative SPD 24 and MULT ×4 so there is time for the free-running LFO to change between hits. Keep all trigs unconditional. Use a midrange base value so modulation has room in both directions.
+**Reconstruct.** Use [139](18-material-sounds.md#139--put-weight-into-a-stone-knock) on four evenly spaced steps. Assign a random LFO to A LEV in HOLD mode with depth near +8 and tempo-relative SPD 24 and MULT ×4 so there is time for the free-running LFO to change between hits.
+
+Keep all trigs unconditional. Use a midrange base value so modulation has room in both directions.
 
 **Experiment.** Record the held random voice and a copy with depth zero. If values change too little, increase speed, then compare with a deeper setting. Check whether every beat remains clearly audible.
 
@@ -54,15 +70,21 @@
 
 ## 182 — Add a variation by hand
 
+Keep one variation available to trigger by hand. Bring it in when it helps the phrase and compare it with the repeating version.
+
 **Listen.** Learn the repeating phrase from 178 so you can recognize when a manual action changes it.
 
-**Reconstruct.** Use both replies from that exercise, plus a one-beat accent on a third track from [117](15-fm-tone-percussion.md#117--add-a-hard-stick-like-transient). Set the accent’s condition to FILL. Record four loops without activating FILL, then a pass with the accent enabled for one loop.
+**Reconstruct.** Use both replies from that exercise, plus a one-beat accent on a third track from [117](15-fm-tone-percussion.md#117--add-a-hard-stick-like-transient). Set the accent’s condition to FILL.
+
+Record four loops without activating FILL, then a pass with the accent enabled for one loop.
 
 **Experiment.** Hear the fill on an odd cycle and an even cycle. Note how the fixed accents and different replies affect its prominence.
 
 **Apply.** Use exactly one fill as a section cue and record the loop on which it occurs.
 
 ## 183 — Make variation audible on two time scales
+
+Make one change easy to hear within a bar and another clear over several cycles. Give the slow change enough time to emerge.
 
 **Listen.** Compare 179’s moving alignment and 181’s changing color. Hear which change can be recognized within a single loop.
 
@@ -73,6 +95,8 @@
 **Apply.** Introduce one mechanism first and the second later. End on a shared cycle start with the anchor exposed.
 
 ## 184 — Document a generative performance
+
+Record two runs of the same generative pattern. List the events that recur reliably and the ones that can differ from take to take.
 
 **Listen.** Identify one event that repeats on schedule and one that can change between recordings of 183.
 

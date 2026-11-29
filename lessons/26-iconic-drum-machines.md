@@ -1,12 +1,18 @@
 # Chapter 26 — Iconic drum machines
 
-**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin each sound with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) unless an exercise names another starting point. Compare hits at fixed velocity. Roland’s originals provide listening targets for these FM patches. [TR-808 owner’s manual](https://cdn.roland.com/assets/media/pdf/TR-808_OM.pdf) · [TR-909 story](https://www.roland.com/uk/promos/roland-tr-909/) · [Kick pilot 201](iv-fm-drum-pilot.md#201--deep-sub-kick) · [Hat pilot 205](iv-fm-drum-pilot.md#205--metallic-hi-hat)
+Build your own electronic drum kit from FM Drum. Give the kick a clean low body, the snare a balance of pitch and noise, and the higher hits distinct lengths and attacks. Put all eight sounds into one pattern.
+
+**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin each sound with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) unless an exercise names another starting point.
+
+Compare hits at fixed velocity. Roland’s originals provide listening targets for these FM patches. [TR-808 owner’s manual](https://cdn.roland.com/assets/media/pdf/TR-808_OM.pdf) · [TR-909 story](https://www.roland.com/uk/promos/roland-tr-909/) · [Kick pilot 201](iv-fm-drum-pilot.md#201--deep-sub-kick) · [Hat pilot 205](iv-fm-drum-pilot.md#205--metallic-hi-hat)
 
 ## 202 — Give a short kick a hard leading edge
 
+Add a harder first instant to a short kick. Listen for a defined edge while the low body still carries the hit.
+
 **Listen.** Compare the attack of a TR-909-style bass drum with the ring in the 201 kick. Track the first instant where the low note is clear.
 
-**Reconstruct.** Set MIDI 36, STIM 9, SDEP 46, body DEC 34 and LEV 88. Leave NLEV zero. Select a short click-like TRAN and compare TLEV 0 and 24. Keep the sustain gate long enough for the whole hit.
+**Reconstruct.** Set C3, STIM 9, SDEP 46, body DEC 34 and LEV 88. Leave NLEV zero. Select a short click-like TRAN and compare TLEV 0 and 24. Keep the sustain gate long enough for the whole hit.
 
 **Experiment.** Lengthen STIM to 20 at the same SDEP. Match loudness and determine whether pitch motion or the click best cuts through eighth-note hats.
 
@@ -14,17 +20,21 @@
 
 ## 203 — Build a pitched electronic snare
 
+Start the snare with a short pitched body. Tune and shape that tone before adding the broader noisy part in the next exercise.
+
 **Listen.** Listen for a short pitched body underneath a broader noise attack. Try each layer alone before balancing them.
 
-**Reconstruct.** Set MIDI 55, STIM 8, SDEP 8, body DEC 22, LEV 72, A ratio 2.00, MOD 22, DEC 12 and END 0. Leave B, noise and transient muted. Compare the resulting tone with A MOD 0.
+**Reconstruct.** Set G4, STIM 8, SDEP 8, body DEC 22, LEV 72, A ratio 2.00, MOD 22, DEC 12 and END 0. Leave B, noise and transient muted. Compare the resulting tone with A MOD 0.
 
-**Experiment.** Add a second starting-patch track at MIDI 64, with body DEC 16 and LEV 38, on the same trig. Compare aligned hits against one modest positive microtiming change on the higher layer.
+**Experiment.** Add a second starting-patch track at E5, with body DEC 16 and LEV 38, on the same trig. Compare aligned hits against one modest positive microtiming change on the higher layer.
 
 **Apply.** Program a backbeat that uses the single body normally and the double body once at the turn of the phrase.
 
 **Optional references.** [Gordon Reid’s snare synthesis demonstrations](https://www.soundonsound.com/techniques/practical-snare-drum-synthesis)
 
 ## 204 — Balance the noise against the snare body
+
+Blend noise with the snare’s pitched body. Bring up the noise until it provides the snap while you can still hear the drum underneath.
 
 **Listen.** Compare a sharply defined backbeat and one with a longer snare-wire tail. Refer to the TR-808 manual’s SNAPPY role.
 
@@ -36,9 +46,11 @@
 
 ## 206 — Make a two-pitch cowbell
 
+Blend two pitches closely enough to sound like one cowbell. Listen for the interval underneath the buzzy strike.
+
 **Listen.** Hear each dry pitch, then trigger both together. Aim for a short buzzy edge with both pitches still identifiable.
 
-**Reconstruct.** Use two FM Drum tracks, MIDI 72 and 79. Keep SDEP and NLEV zero. Use the same brighter OP.C waveform on both, body DEC 22 and 17, and LEV 60 and 45 respectively. Trigger them together at center pan.
+**Reconstruct.** Use two FM Drum tracks, C6 and G6. Keep SDEP and NLEV zero. Use the same brighter OP.C waveform on both, body DEC 22 and 17, and LEV 60 and 45 respectively. Trigger them together at center pan.
 
 **Experiment.** Return both carriers to sine and compare at similar loudness. Restore the bright waveform and move the high tone down one semitone. Write the interval that leaves the two pitches distinguishable.
 
@@ -48,9 +60,11 @@
 
 ## 207 — Tune a synthetic tom fill
 
+Set the pitches of several toms so a fill has a clear contour. Keep their attacks related while the tails change note.
+
 **Listen.** Hear the pitch difference between high and low toms on the timing of a fill. Focus on the tails.
 
-**Reconstruct.** Use MIDI 43, 48 and 55 with STIM 15, SDEP 18, body DEC 37 and LEV 85. Keep A ratio 2.00 with MOD 18, DEC 18, END 0. Turn noise and transient off.
+**Reconstruct.** Use G3, C4 and G4 with STIM 15, SDEP 18, body DEC 37 and LEV 85. Keep A ratio 2.00 with MOD 18, DEC 18, END 0. Turn noise and transient off.
 
 **Experiment.** Reduce SDEP to 4 and compare how quickly the pitch becomes recognizable. Restore the sweep and shorten the highest hit’s body DEC to 23.
 
@@ -58,9 +72,13 @@
 
 ## 208 — Give a clap several short attacks
 
+Make several rapid small attacks read as one clap. Follow the clustered onset into the more diffuse noise that trails it.
+
 **Listen.** Listen for a compact burst of repeated hits and then a more diffuse hiss. The repetitions should read as one clap.
 
-**Reconstruct.** Copy [195’s isolated noise](25-percussion-foundations.md#195--shape-a-noise-burst) across two tracks. Use NDEC 9, NLEV 58 and BASE 45 on the first and NDEC 24, NLEV 43 and BASE 36 on the second. At 112 BPM put both on beat 2. Add a repeated onset using the first track’s retrig function on that step. Start with a fast retrig rate and a short retrig length, or place three offsets in a recorder over the first 35 ms.
+**Reconstruct.** Copy [195’s isolated noise](25-percussion-foundations.md#195--shape-a-noise-burst) across two tracks. Use NDEC 9, NLEV 58 and BASE 45 on the first and NDEC 24, NLEV 43 and BASE 36 on the second. At 112 BPM put both on beat 2.
+
+Add a repeated onset using the first track’s retrig function on that step. Start with a fast retrig rate and a short retrig length, or place three offsets in a recorder over the first 35 ms.
 
 **Experiment.** Bypass the retrig and compare at matched peak level. Then move the tail slightly later and hear when it splits off into its own hit.
 

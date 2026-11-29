@@ -1,12 +1,18 @@
 # Chapter 21 — Psychoacoustic studies
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use [the Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), the [listening lab](../demos/fm-listening-lab.html) and a recorder. Keep monitoring comfortable and randomize the order of comparisons. Match loudness by ear when the exercise calls for it and keep the unequalized recordings for comparison. [Curtis Roads, *The Computer Music Tutorial*](https://mitpress.mit.edu/9780262361545/the-computer-music-tutorial/)
+Test what you hear when tones beat, mask one another or suggest a pitch that is weak or absent. Change one thing at a time and match playback levels before deciding what caused the difference. Make an A/B comparison and use the result in an arrangement.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use [the Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), the [listening lab](../demos/fm-listening-lab.html) and a recorder.
+
+Keep monitoring comfortable and randomize the order of comparisons. Match loudness by ear when the exercise calls for it and keep the unequalized recordings for comparison. [Curtis Roads, *The Computer Music Tutorial*](https://mitpress.mit.edu/9780262361545/the-computer-music-tutorial/)
 
 ## 161 — Hear a pitch whose fundamental is absent
 
+A group of upper partials can imply a pitch whose lowest component is missing. Hum the note you hear and compare it with a sine.
+
 **Listen.** In the lab use equal ratios and raise the index. Follow the lowest peak and sing the apparent pitch separately.
 
-**Reconstruct.** Use three tracks at MIDI 45, with C ratios 2.00, 3.00 and 4.00 and A LEV zero. Trigger the tracks simultaneously at close levels. Keep the lowest 1.00 component absent. Record that chord and a separate sine at ratio 1.00 on the same MIDI note.
+**Reconstruct.** Use three tracks at A3, with C ratios 2.00, 3.00 and 4.00 and A LEV zero. Trigger the tracks simultaneously at close levels. Keep the lowest 1.00 component absent. Record that chord and a separate sine at ratio 1.00 on the same MIDI note.
 
 **Experiment.** Repeat with the 2.00 component muted. Compare which note you tend to hum against the 1.00 reference. Use an analyzer if available to check whether the reference frequency was present in the source recording.
 
@@ -14,9 +20,11 @@
 
 ## 162 — Hear low and midrange tones at comparable loudness
 
+Low and middle notes can feel different in loudness even with similar settings. Match them by ear before comparing another part of their sound.
+
 **Listen.** Alternate quiet equal-length low and middle notes from the starting sine patch. Judge loudness before looking at a meter.
 
-**Reconstruct.** Record MIDI 40 and 69 with the same velocity, AMP settings and two-second gates. At a fixed playback level use a copy of the recordings and adjust the louder note down until the pair seems close. Write down both gains.
+**Reconstruct.** Record E3 and A5 with the same velocity, AMP settings and two-second gates. At a fixed playback level use a copy of the recordings and adjust the louder note down until the pair seems close. Write down both gains.
 
 **Experiment.** Repeat at a quieter monitor setting. Compare the required gain trims. Use the ISO contours to interpret the general dependence on frequency and level. Your recordings include the influence of your playback chain. [ISO 226:2023](https://www.iso.org/standard/83117.html)
 
@@ -24,9 +32,11 @@
 
 ## 163 — Hear when one layer masks another
 
+One layer can hide another without being the loudest thing in the pattern. Introduce a competing tone and listen for the detail that disappears.
+
 **Listen.** Pick a quiet exposed partial or short strike in a recording. Learn to identify it before layering.
 
-**Reconstruct.** Put a sine on MIDI 69 at a low level. On another track use MIDI 57, A ratio 1.00 and A LEV 38, with a long dry gate. Trigger both together and raise the lower layer until the quiet tone becomes hard to follow. Keep all other settings fixed.
+**Reconstruct.** Put a sine on A5 at a low level. On another track use A4, A ratio 1.00 and A LEV 38, with a long dry gate. Trigger both together and raise the lower layer until the quiet tone becomes hard to follow. Keep all other settings fixed.
 
 **Experiment.** Move the quiet note up three semitones and check whether it becomes easier to hear. Compare moving the note against darkening the lower layer with its cutoff.
 
@@ -34,9 +44,11 @@
 
 ## 164 — Compare beating and roughness
 
+Very close tones can beat in a way you can count. Move them farther apart and listen for the pulse to turn into roughness.
+
 **Listen.** Return to [131](17-drones.md#131--let-two-close-tones-beat). Compare a slow flutter with an interval that no longer produces countable pulses at your listening level.
 
-**Reconstruct.** Hold two dry centered sine tracks at MIDI 57. On the second track start with the tuned offset from 131, then try the unshifted MIDI notes 58 and 59 separately. Keep both track levels comparable.
+**Reconstruct.** Hold two dry centered sine tracks at A4. On the second track start with the tuned offset from 131, then try the unshifted A♯4 and B4 separately. Keep both track levels comparable.
 
 **Experiment.** Make short recordings, randomize them and label each as pulsing, rough or two clearly separate notes. Replay an octave higher at comparable loudness.
 
@@ -44,9 +56,13 @@
 
 ## 165 — Hear the attack change what the body suggests
 
+A different attack can make the same body sound like it came from another object. Keep the tail similar and compare the material you imagine.
+
 **Listen.** Compare the attack of the glass and wood studies, even when you cannot identify the exact material.
 
-**Reconstruct.** Record 137 and [140](18-material-sounds.md#140--give-wood-a-short-hollow-resonance) at MIDI 60 using the same gate. In a recorder compare each full hit with an edited version starting after the first 30 ms. Give the edit a few milliseconds of fade-in to prevent a new click.
+**Reconstruct.** Record 137 and [140](18-material-sounds.md#140--give-wood-a-short-hollow-resonance) at C5 using the same gate. In a recorder compare each full hit with an edited version starting after the first 30 ms.
+
+Give the edit a few milliseconds of fade-in to prevent a new click.
 
 **Experiment.** Randomize the two pairs. Have a listener group them by apparent material and record which two clips were most often confused.
 
@@ -54,15 +70,21 @@
 
 ## 166 — Group a pair through common timing
 
+Hits that arrive together can sound like one event. Move one of them later and listen for the point where the pair separates.
+
 **Listen.** Hear a bright pluck and a lower resonance in isolation before deciding how they might belong together.
 
-**Reconstruct.** Put the [pick patch](13-plucked-and-bowed.md#098--leave-a-bright-pick-edge) on one track and the starting sine at MIDI 48 on another, both with short decays. Strike both on step 1 at 96 BPM. Save versions with the lower track delayed by a small microtiming increment and by a whole step.
+**Reconstruct.** Put the [pick patch](13-plucked-and-bowed.md#098--leave-a-bright-pick-edge) on one track and the starting sine at C4 on another, both with short decays. Strike both on step 1 at 96 BPM.
+
+Save versions with the lower track delayed by a small microtiming increment and by a whole step.
 
 **Experiment.** Match the levels of each component while comparing. Ask when the events begin to sound like separate objects. Test that setting again with the higher sound quieter.
 
 **Apply.** Use one alignment for a fused accent and a second for a call-and-response gesture.
 
 ## 167 — Use suspense without filling every gap
+
+A pause can make a listener expect the next sound. Leave deliberate space and listen for how the silence shapes the phrase.
 
 **Listen.** Hear a repeating short sound at a fixed interval. Identify any gap that feels conspicuous before you hear the next note.
 
@@ -73,6 +95,8 @@
 **Apply.** Use one omission to prepare the next section of a sound cue. Choose the entrance after hearing both the empty and quiet versions.
 
 ## 168 — Run a matched comparison someone else can repeat
+
+Keep playback level and settings consistent while you vary one audible feature. Capture the comparison so someone else can check what you heard.
 
 **Listen.** Pick one auditory question from this chapter and write a prediction before preparing the comparison.
 

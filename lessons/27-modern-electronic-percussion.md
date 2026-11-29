@@ -1,8 +1,14 @@
 # Chapter 27 — Modern electronic percussion
 
-**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and [effects comparisons](06-filters-gain-effects.md). Start dry and match playback loudness when comparing altered hits. Adjust track headroom before trying more drive.
+Use waveshaping, delay and sample-rate reduction to push percussion into rougher territory. Compare each processed hit with its dry version and listen for what still marks its position in the beat. Build an eight-bar groove around one treated sound.
+
+**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and [effects comparisons](06-filters-gain-effects.md).
+
+Start dry and match playback loudness when comparing altered hits. Adjust track headroom before trying more drive.
 
 ## 209 — Add a rough edge to an industrial kick
+
+Give an industrial kick a rougher surface without losing its low weight. Compare the processed attack with the dry hit at a similar level.
 
 **Listen.** Compare a low kick with a version that has an audible midrange edge after the click.
 
@@ -14,9 +20,11 @@
 
 ## 210 — Turn a long sub kick into a tuned bass
 
+Stretch a sub kick until its tail can carry a bass note. Tune the settled part to the pattern and leave room before the next note.
+
 **Listen.** Listen past the pitch drop until the low tail settles. Use that part to compare your programmed notes with a tuner or a matching sine.
 
-**Reconstruct.** Begin with [201](iv-fm-drum-pilot.md#201--deep-sub-kick) at MIDI 36. Use SDEP 14, STIM 10, DEC 70 and no noise. Check the steady tail against the source MIDI note, then program MIDI 36, 43, 39 and 36 over four bars.
+**Reconstruct.** Begin with [201](iv-fm-drum-pilot.md#201--deep-sub-kick) at C3. Use SDEP 14, STIM 10, DEC 70 and no noise. Check the steady tail against the source MIDI note, then program C3, G3, D♯3 and C3 over four bars.
 
 **Experiment.** Shorten DEC on a note that overlaps the next entrance. Compare the original and edited bass against a quiet short kick. Keep the long tail’s pitch fixed as you change its duration.
 
@@ -25,6 +33,8 @@
 **Optional references.** [Roland’s discussion of the 808 in hip-hop](https://articles.roland.com/retracing-the-roland-sound-in-hip-hop/)
 
 ## 211 — Make a fast kick keep space for the next beat
+
+Shorten a kick until it fits a fast beat. Listen for when the next hit regains a clear onset while the first still has body.
 
 **Listen.** At a fast tempo, follow the gap between a kick’s body and the next attack rather than judging the kick in isolation.
 
@@ -36,9 +46,11 @@
 
 ## 212 — Turn a pitch sweep into an electro zap
 
+Use a quick pitch sweep to turn a hit into a zap. Shape the tail so the sweep reads as a distinct gesture.
+
 **Listen.** Hear the difference between the brief sweep in 202 and a pitch descent that reads as its own gesture.
 
-**Reconstruct.** Set MIDI 60, STIM 38, SDEP 57, body DEC 41 and LEV 74. Use A ratio 2.00 with MOD 28, DEC 17 and END 0. Keep NLEV and TLEV zero.
+**Reconstruct.** Set C5, STIM 38, SDEP 57, body DEC 41 and LEV 74. Use A ratio 2.00 with MOD 28, DEC 17 and END 0. Keep NLEV and TLEV zero.
 
 **Experiment.** Halve STIM, and separately halve SDEP. Check which adjustment better retains the sharp attack while shortening the audible fall.
 
@@ -46,9 +58,11 @@
 
 ## 213 — Leave a rimshot echo in a sparse groove
 
+Give a rimshot room for a few audible echoes. Set the delay so the repeats answer the dry hit without swallowing the pulse.
+
 **Listen.** Revisit [158’s delay study](20-moving-atmospheres.md#158--let-a-delay-repeat-a-change-in-tone). Hear how repeats extend a small source without giving each repeat its own accent.
 
-**Reconstruct.** Set MIDI 67, body DEC 14, LEV 48, A ratio 2.00, MOD 37, DEC 8 and END 0. Select a short hard transient at TLEV 20. At 110 BPM program one offbeat and set a synced delay near three sixteenths, with low feedback and moderate DEL send.
+**Reconstruct.** Set G5, body DEC 14, LEV 48, A ratio 2.00, MOD 37, DEC 8 and END 0. Select a short hard transient at TLEV 20. At 110 BPM program one offbeat and set a synced delay near three sixteenths, with low feedback and moderate DEL send.
 
 **Experiment.** Record the dry hit and the repeats. Change the delay filtering so successive hits become less prominent. Keep the time and source pitch fixed.
 
@@ -56,25 +70,31 @@
 
 ## 214 — Make the briefest useful click
 
+Reduce a hit to the smallest attack that still reads in a groove. Let the surrounding parts show you how much click you actually need.
+
 **Listen.** In a sparse pattern, find the quietest short sound that still marks the subdivision.
 
 **Reconstruct.** Set body LEV and NLEV to 0. On SYN 4 audition three short TRAN options at TLEV 28 with BASE 0 and WDTH open. Keep the least pitched one. Set BASE near 50 and compare.
 
-**Experiment.** Add a low body on a copy at MIDI 48 with LEV 18 and DEC 8. Match the level and compare whether the click survives under a separate bass.
+**Experiment.** Add a low body on a copy at C4 with LEV 18 and DEC 8. Match the level and compare whether the click survives under a separate bass.
 
 **Apply.** Place four quiet clicks at offbeat positions and increase TLEV on one without adding a new layer.
 
 ## 215 — Turn a snare into a metallic offbeat
 
+Place a ringing metallic snare off the beat. Balance its ring so the accent catches your ear and leaves room for the next pulse.
+
 **Listen.** Compare [204](26-iconic-drum-machines.md#204--balance-the-noise-against-the-snare-body) with [196’s metal study](25-percussion-foundations.md#196--make-metallic-resonance-with-an-operator-pair). Hear where a ringing component starts to dominate.
 
-**Reconstruct.** Start with 204 on MIDI 59, change A ratio to the nearest value to 1.41, set MOD 48 and END 12, and use body DEC 29. Set NLEV 46 and NDEC 18. Start with NRST ON.
+**Reconstruct.** Start with 204 on B4, change A ratio to the nearest value to 1.41, set MOD 48 and END 12, and use body DEC 29. Set NLEV 46 and NDEC 18. Start with NRST ON.
 
 **Experiment.** Raise GRAN gradually and record where you first hear distinct grains. Compare that setting to smooth noise at the same NLEV and play the hits against a dry kick.
 
 **Apply.** Place the metallic snare on the first offbeat of one bar. Repeat the normal snare on the next, keeping their midpoint levels close.
 
 ## 216 — Fracture a cymbal with rate reduction
+
+Use rate reduction to break the surface of a cymbal sound. Compare the original ring with the more fragmented digital tail.
 
 **Listen.** Listen past the first strike to the continuing cymbal ring. Compare that tail again when you add rate reduction.
 

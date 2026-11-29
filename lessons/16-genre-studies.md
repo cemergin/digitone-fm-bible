@@ -1,12 +1,18 @@
 # Chapter 16 — Genre and arrangement studies
 
-**Machine and firmware** Digitone II FM Tone and FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the linked original course patches and compare recordings at fixed gain. The listening references identify musical roles, and the historical guide records where gear attribution is documented. Write new notes and rhythms in each study.
+Put FM patches into musical roles. Try a bass anchor, a brass reply, a mallet accent and short chords, then listen for how their timing changes which sound gets your attention. Arrange an eight-bar sketch with a clear handoff between parts.
+
+**Machine and firmware** Digitone II FM Tone and FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the linked original course patches and compare recordings at fixed gain.
+
+The listening references identify musical roles, and the historical guide records where gear attribution is documented. Write new notes and rhythms in each study.
 
 ## 121 — Trade a bass anchor for a brass response
 
+Let the bass establish the pulse before bringing a brass part forward. A small timing change can make the brass read as an answer to the bass.
+
 **Listen.** Listen for the bass to establish the pulse before the brass arrives. The brass should answer the bass with a new foreground role.
 
-**Reconstruct.** Load 082 for bass and 090 for brass. At 104 BPM make a two-bar phrase with the bass on MIDI 36, 43 and 46. Start the treble answer on 62 after the lowest note has established itself. Keep the first pass dry.
+**Reconstruct.** Load 082 for bass and 090 for brass. At 104 BPM make a two-bar phrase with the bass on C3, G3 and A♯3. Start the treble answer on D5 after the lowest note has established itself. Keep the first pass dry.
 
 **Experiment.** Let the brass enter on the same beat as the bass. Compare the result with a delayed entrance at the same mix level and note lengths.
 
@@ -16,9 +22,11 @@
 
 ## 122 — Put a mallet accent above a bass line
 
+Use a short high mallet strike to answer lower moving notes. Leave enough space afterward for the bass to stay in focus.
+
 **Listen.** Hear three low notes and one dry high strike. Place the high strike where it is easy to follow without making the low line less clear.
 
-**Reconstruct.** Use 081 for bass and 073 for mallet. At 112 BPM put three bass notes in one bar and one mallet answer in a gap. Start with bass MIDI 36 and mallet MIDI 72. Shorten the mallet if it touches the next bass note.
+**Reconstruct.** Use 081 for bass and 073 for mallet. At 112 BPM put three bass notes in one bar and one mallet answer in a gap. Start with bass C3 and mallet C6. Shorten the mallet if it touches the next bass note.
 
 **Experiment.** Move the upper hit down an octave and compare at matched level. Restore pitch and increase decay instead. Choose the change that gives the desired prominence without taking over the line.
 
@@ -28,9 +36,11 @@
 
 ## 123 — Make a sparse electric-key bed behind a lead
 
+Hold the harmony with a quiet electric-key part and leave gaps for the lead. Listen for a short reply that leaves the chords easy to follow.
+
 **Listen.** Follow two jobs in the loop, a steady chord and a short reply. The chord should stay intelligible through the silences in the reply.
 
-**Reconstruct.** Use 066 for held chords and 069 for the clipped line. At 96 BPM keep the chord part around MIDI 48–64 and the response around 65–74. Start with the response absent for the first two beats.
+**Reconstruct.** Use 066 for held chords and 069 for the clipped line. At 96 BPM keep the chord part around C4–E5 and the response around F5–D6. Start with the response absent for the first two beats.
 
 **Experiment.** Bring the clipped line in at the opening. Compare with the delayed version at the same gain, then change only the response’s AMP release.
 
@@ -40,9 +50,11 @@
 
 ## 124 — Make an original house bass motif
 
+Use the kick to set the pulse and give a short bass accent its own place against it. Keep the bass body compact enough to leave room for the kick.
+
 **Listen.** Listen for a repeating low pulse with a short bright opening. Keep the pulse steady when you change the attack.
 
-**Reconstruct.** Start with 083 on FM Tone and 201 on FM Drum. At 123 BPM give the kick quarter notes. Use a three-note bass idea on MIDI 36, 43 and 48, with space on the main drum onsets in the first take.
+**Reconstruct.** Start with 083 on FM Tone and 201 on FM Drum. At 123 BPM give the kick quarter notes. Use a three-note bass idea on C3, G3 and C4, with space on the main drum onsets in the first take.
 
 **Experiment.** Let one bass note extend into a kick, then compare a short gate at the same velocity. Try replacing one bright attack with an FM Tone MIX lock while maintaining the notes.
 
@@ -52,9 +64,11 @@
 
 ## 125 — Layer bass weight and articulation
 
+Add a small mallet layer to selected bass notes. Compare whether it gives the bass a sharper opening or becomes a separate rhythmic event.
+
 **Listen.** Hear the low pitched body first, then add a short mallet layer. Listen for more lift at the opening of chosen notes.
 
-**Reconstruct.** Use 082 and 073 on separate tracks at MIDI 36 and 48. Record them with simultaneous trigs. Keep the mallet below the primary bass and set its AMP tail short enough to clear the next note.
+**Reconstruct.** Use 082 and 073 on separate tracks at C3 and C4. Record them with simultaneous trigs. Keep the mallet below the primary bass and set its AMP tail short enough to clear the next note.
 
 **Experiment.** Move the articulation slightly later and then restore it. Compare each against a version with the mallet muted. Decide whether its role is primarily rhythmic or spectral in your arrangement.
 
@@ -64,9 +78,11 @@
 
 ## 126 — Build a chip-style contrast with a separate noise lane
 
+Use a noise lane for punctuation around a clean, pitched figure. Move the noisy hits to hear when they feel like replies and when they feel like part of the lead.
+
 **Listen.** Listen for one clear pitched lane and one noise lane with its own rhythm. Leave space to hear the two jobs separately.
 
-**Reconstruct.** Use 091 as a short pitched lead and 195 as the separate FM Drum noise voice. At 128 BPM make a two-bar figure around MIDI 60 with a longer pitched note and two short replies. Use the noise only between selected replies.
+**Reconstruct.** Use 091 as a short pitched lead and 195 as the separate FM Drum noise voice. At 128 BPM make a two-bar figure around C5 with a longer pitched note and two short replies. Use the noise only between selected replies.
 
 **Experiment.** Compare with a longer noise decay and with the noise moved onto the onset of each pitched hit. Keep the mix steady and choose whether it reads as punctuation or an attack layer.
 
@@ -75,6 +91,8 @@
 **Optional references.** [history of FM chips and hybrids](../reference/fm-history-and-patches.md#from-computer-music-to-instruments)
 
 ## 127 — Use one bass patch in two rhythmic contexts
+
+Put the same bass patch into two grooves. Shorten either its audible tail or the brightness decay to hear which one takes up more space.
 
 **Listen.** Hear the same brief bass accent in each rhythmic context. Listen for whether the accent reinforces the beat or answers it.
 
@@ -87,6 +105,8 @@
 **Optional references.** [Mixed Signals bass examples](https://www.youtube.com/watch?v=0S6NXIe_NyA&t=153s)
 
 ## 128 — Arrange a new sketch from two reference roles
+
+Use one sound as a steady part and another as an answer. Make the handoff clear enough to point to a specific step or moment.
 
 **Listen.** Choose a steady backing role and a short answer. Start with separate passes, then hear which part draws your attention at the handoff.
 

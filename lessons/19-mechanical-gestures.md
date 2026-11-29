@@ -1,12 +1,18 @@
 # Chapter 19 — Machines and mechanical gestures
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [the Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch), then complete [145, A mechanical gesture](iii-experimental-pilot.md#145--a-mechanical-gesture). Sketch what moves, what clicks into place and what keeps ringing. [Ben Burtt interview on designing sound for *WALL·E*](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
+Make a motor gather speed, a latch close and a servo settle into position. Use rhythm and pitch to suggest each action, then listen for when a timing change makes the same sound feel like a different movement. Combine three related timbres into a machine cycle.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [the Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch), then complete [145, A mechanical gesture](iii-experimental-pilot.md#145--a-mechanical-gesture).
+
+Sketch what moves, what clicks into place and what keeps ringing. [Ben Burtt interview on designing sound for *WALL·E*](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
 
 ## 146 — Accelerate a pulse while holding pitch
 
+Speed up the pulse without transposing the note. The faster repetition should suggest acceleration even though the underlying pitch stays fixed.
+
 **Listen.** Follow the repeated pulse in 145. Tap its rate separately from the pitch of the base tone.
 
-**Reconstruct.** Copy 145 on MIDI 48. Set RATIO A 2.00, A LEV 44 and an AMP gate covering most of a bar. Use a triangle LFO in TRIG mode on SYN 4 A ratio offset, with shallow positive depth. At tempo-relative MULT ×4, try SPD 12, 24 and 36 on three evenly spaced long trigs.
+**Reconstruct.** Copy 145 on C4. Set RATIO A 2.00, A LEV 44 and an AMP gate covering most of a bar. Use a triangle LFO in TRIG mode on SYN 4 A ratio offset, with shallow positive depth. At tempo-relative MULT ×4, try SPD 12, 24 and 36 on three evenly spaced long trigs.
 
 **Experiment.** Play the locks backward and compare the implied motion. Record a third take with only DEP rising. Describe how much motion remains without faster cycling.
 
@@ -14,9 +20,13 @@
 
 ## 147 — Put weight behind a mechanical latch
 
+A short click can suggest a latch, and a lower hit gives it weight. Compare both layers together and decide how far apart they can be.
+
 **Listen.** Close a metal or plastic latch gently and listen for the initial click and the object behind it settling.
 
-**Reconstruct.** Put the [stick-like transient](15-fm-tone-percussion.md#117--add-a-hard-stick-like-transient) on track 1 at MIDI 72. On track 2 use MIDI 38, A ratio 2.00, LEV 23, DEC 15, END 0, ATRG ON and AMP DEC 25 with SUS 0. Trigger both layers together and reduce track 2 until the click is distinct.
+**Reconstruct.** Put the [stick-like transient](15-fm-tone-percussion.md#117--add-a-hard-stick-like-transient) on track 1 at C6. On track 2 use D3, A ratio 2.00, LEV 23, DEC 15, END 0, ATRG ON and AMP DEC 25 with SUS 0.
+
+Trigger both layers together and reduce track 2 until the click is distinct.
 
 **Experiment.** Delay the low hit by the smallest positive microtiming increment. Compare simultaneous and delayed versions. Increase the delay to find where the object seems to perform two actions.
 
@@ -24,25 +34,33 @@
 
 ## 148 — Make a servo overshoot and settle
 
+Let a pitch move briefly past its destination before settling. The overshoot should make the servo feel like it has momentum.
+
 **Listen.** Compare a fixed pitch and a quick movement that briefly passes its eventual resting pitch. Mark where your ear hears the destination.
 
-**Reconstruct.** At MIDI 52 use A ratio 2.00, LEV 28 and ATRG OFF. Sequence steps 1, 2 and 4 with MIDI notes 52, 57 and 55 at 112 BPM. Let each gate run until just before the next onset. Keep the final gate longer and set AMP ATK fast enough to hear the steps.
+**Reconstruct.** At E4 use A ratio 2.00, LEV 28 and ATRG OFF. Sequence steps 1, 2 and 4 with E4, A4 and G4 at 112 BPM. Let each gate run until just before the next onset. Keep the final gate longer and set AMP ATK fast enough to hear the steps.
 
-**Experiment.** Replace the middle note with 55 and keep all timing. Compare the direction of the two gestures. If the stepped sound is too obvious, shorten the middle gate and use a slightly slower AMP attack on step 4.
+**Experiment.** Replace the middle **A4** with **G4** and keep all timing. Compare the original overshoot with the version that reaches G4 directly. If the stepped sound is too obvious, shorten the middle gate and use a slightly slower AMP attack on step 4.
 
 **Apply.** Put the gesture on a fill that feels like an arm correcting its position. Keep the arrival time identical in both versions.
 
 ## 149 — Let a misfire disturb a loop
 
+Make a repeated action predictable, then introduce one misfire. Keep enough of the original shape for the broken event to sound related.
+
 **Listen.** Repeat 146 at a fixed speed. Identify the moment when the steady mechanical pulse starts to feel predictable.
 
-**Reconstruct.** At 100 BPM use a 16-step pattern with the pulse on steps 1, 5, 9 and 13. Lock step 13 to A LEV 56 and a shorter note length, then set its trig condition to 2:4. Add a quieter unconditional normal pulse on another track at that position if you want the beat to remain audible every loop.
+**Reconstruct.** At 100 BPM use a 16-step pattern with the pulse on steps 1, 5, 9 and 13. Lock step 13 to A LEV 56 and a shorter note length, then set its trig condition to 2:4.
+
+Add a quieter unconditional normal pulse on another track at that position if you want the beat to remain audible every loop.
 
 **Experiment.** Run four complete loops twice. Compare with the accent every time. Check whether the recurring disturbance is recognizable without counting along.
 
 **Apply.** Use the misfire as a cue for the first entry of a second machine track. Leave the timing of the fixed pulse alone.
 
 ## 150 — Separate a motor from its room
+
+Keep the motor itself identifiable as you add room sound. Compare a source that stays close with the same source pushed back in space.
 
 **Listen.** Play a dry motor gesture from 146. Identify the part of its sound that should stop when the mechanism stops.
 
@@ -54,9 +72,11 @@
 
 ## 151 — Give a mechanical voice two inflections
 
+Give one mechanical sound two expressive contours. Listen for the pitch movement that makes one version feel like a different reaction.
+
 **Listen.** Compare two bends from the same mechanical patch. Listen for the change in contour that makes the second sound feel like a reaction.
 
-**Reconstruct.** Use the patch from 148. At 100 BPM use a rising interval 55 to 60 and a falling interval 60 to 55, each with the same short first gate and long second gate. Add a SYN 2 A LEV lock of 40 on each arrival, with the preceding value at 28.
+**Reconstruct.** Use the patch from 148. At 100 BPM play **G4 → C5** as a rise and **C5 → G4** as a fall. Give each figure a short first note and a long second note. Add a SYN 2 A LEV lock of 40 on each arrival, with the preceding value at 28.
 
 **Experiment.** Compare with that brighter lock moved to the first note. Play the pair for someone and ask which sound feels more hesitant. Keep the two takes at similar level.
 
@@ -65,6 +85,8 @@
 **Optional references.** [Interview](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
 
 ## 152 — Compose a single machine cycle
+
+Combine a start, a sustained action and a stop into one machine cycle. Leave gaps so each stage has time to register.
 
 **Listen.** Compare the latch, motor and servo in isolation. Label the one feature that makes each easy to identify.
 

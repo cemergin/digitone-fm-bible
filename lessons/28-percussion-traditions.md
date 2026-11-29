@@ -1,12 +1,18 @@
 # Chapter 28 — Percussion around the world
 
-**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch), and use [217, the darbuka pilot](iv-fm-drum-pilot.md#217--darbuka-inspired-dum-and-tek) for contrasting center and rim articulation. The recordings and instruments come from specific performance traditions. The single patches and step patterns are synthetic listening studies.
+Use FM Drum to suggest center and rim strikes, open tones, buzzes, scrapes and shakers. Hear how contrasting articulations divide up a rhythm, then use them in a 9/8 study and a cumbia-inspired sketch.
+
+**Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch), and use [217, the darbuka pilot](iv-fm-drum-pilot.md#217--darbuka-inspired-dum-and-tek) for contrasting center and rim articulation.
+
+The recordings and instruments come from specific performance traditions. The single patches and step patterns are synthetic listening studies.
 
 ## 218 — Contrast a davul-like low strike and light answer
 
+Give a low drum hit a short bright answer. The difference in attack and length should make the two voices easy to follow at similar levels.
+
 **Listen.** Alternate a long low strike with a shorter bright answer. Listen for a clear contrast even at similar playback levels.
 
-**Reconstruct.** On MIDI 38 set STIM 18, SDEP 12, body LEV 92 and DEC 47. Use A ratio 1.50, MOD 18, DEC 20 and END 0, with NLEV 18, NDEC 14. On a duplicate use MIDI 55, body LEV 46, DEC 18, BASE 48, NLEV 42 and SDEP 0.
+**Reconstruct.** On D3 set STIM 18, SDEP 12, body LEV 92 and DEC 47. Use A ratio 1.50, MOD 18, DEC 20 and END 0, with NLEV 18, NDEC 14. On a duplicate use G4, body LEV 46, DEC 18, BASE 48, NLEV 42 and SDEP 0.
 
 **Experiment.** Compare the two patches at the same note briefly. Restore both MIDI notes and find how little noise the lighter stroke needs to retain its function.
 
@@ -16,9 +22,11 @@
 
 ## 219 — Let a frame-drum-like buzz follow the body
 
+Let a short buzz accompany the decay of a frame-drum-like hit. Bring the noise up slowly until it sounds attached to the pitched body.
+
 **Listen.** Hear the pitched membrane first, then bring up the noise layer until a short buzz trails the strike.
 
-**Reconstruct.** Set MIDI 47, SDEP 6, body DEC 34, LEV 76, A ratio near 1.41, MOD 18, DEC 13 and END 0. Use NLEV 34, NDEC 40, NHLD 0 and BASE 50. Move GRAN a short distance from the smooth end and write its value.
+**Reconstruct.** Set B3, SDEP 6, body DEC 34, LEV 76, A ratio near 1.41, MOD 18, DEC 13 and END 0. Use NLEV 34, NDEC 40, NHLD 0 and BASE 50. Move GRAN a short distance from the smooth end and write its value.
 
 **Experiment.** Compare noise-only and body-only recordings, then combine the layers. Shorten NDEC to 18 and hear where the impression of a trailing buzz disappears.
 
@@ -28,9 +36,11 @@
 
 ## 220 — Separate a conga-like open tone and slap
 
+Make an open conga-like tone and a brighter slap. Keep their shared character audible while giving each articulation a different rhythmic job.
+
 **Listen.** Listen for the open hit’s pitched decay and the slap’s brighter, shorter attack. The two should still sound related.
 
-**Reconstruct.** At MIDI 52 set STIM 10, SDEP 7, body DEC 38 and LEV 82. Use A ratio near 1.41, MOD 25, DEC 19 and END 4. Copy for the slap with body DEC 14, NLEV 36, NDEC 10, BASE 52 and a short TRAN at TLEV 15.
+**Reconstruct.** At E4 set STIM 10, SDEP 7, body DEC 38 and LEV 82. Use A ratio near 1.41, MOD 25, DEC 19 and END 4. Copy for the slap with body DEC 14, NLEV 36, NDEC 10, BASE 52 and a short TRAN at TLEV 15.
 
 **Experiment.** Hold the note and compare the decay after temporarily muting noise and transient. Bring each back independently on the slap and record what makes the brightest distinction.
 
@@ -40,15 +50,19 @@
 
 ## 221 — Give a timbale-like strike a contained ring
 
+Give a bright drum strike a compact ring. The tail should suggest a metal shell without blurring your next hit.
+
 **Listen.** Choose a timbales performance from the same collection. Note how much of the metallic ring survives after a strong strike.
 
-**Reconstruct.** Use MIDI 65, body LEV 78, DEC 28, A ratio near 1.62, MOD 43, DEC 17, END 8. Turn SDEP off and add a short transient at TLEV 20. Leave NLEV zero.
+**Reconstruct.** Use F5, body LEV 78, DEC 28, A ratio near 1.62, MOD 43, DEC 17, END 8. Turn SDEP off and add a short transient at TLEV 20. Leave NLEV zero.
 
-**Experiment.** Compare MIDI 61 and 67 with the same settings. Lower A END on the brighter hit until it separates from a simultaneous high percussion line.
+**Experiment.** Compare C♯5 and G5 with the same settings. Lower A END on the brighter hit until it separates from a simultaneous high percussion line.
 
 **Apply.** Play a two-register fill into a low drum, leaving one empty subdivision between them.
 
 ## 222 — Make a güiro-like scrape from pulses
+
+A scrape can be made from many small pulses in a row. Compare a few closely spaced particles with a longer run.
 
 **Listen.** Listen for small repeated pulses in the noise burst. Compare the short stroke with one long enough to reveal the pulse pattern.
 
@@ -62,6 +76,8 @@
 
 ## 223 — Give a maraca-like layer a soft rebound
 
+Use a light noise gesture to fill the subdivisions between low drum strokes. Let the short rebound give the pattern motion.
+
 **Listen.** Play the shaker over your low strokes. Listen for a steady subdivision that remains separate from the heavier drum accents.
 
 **Reconstruct.** Set body LEV and TLEV to 0. Use NLEV 51, NDEC 17, BASE 49, WDTH 57, GRAN just off the smooth end, and NRST OFF. Program eighth notes and alternate NLEV 51 and 33.
@@ -74,9 +90,13 @@
 
 ## 224 — Give a cumbia-inspired pattern a low and high drum articulation
 
+Pair a long low drum with a shorter, brighter reply. Add the shaker after those two parts establish a clear rhythmic relationship.
+
 **Listen.** Listen for the long low drum and the short, bright reply. Add the shaker only after that relationship is clear.
 
-**Reconstruct.** Use MIDI 40, body DEC 40, LEV 88, SDEP 8, STIM 16 and NLEV 13, NDEC 12. Make a hard-attack copy at MIDI 56, body DEC 15, LEV 45, BASE 45 and one short transient at TLEV 32. At 96 BPM try low hits on steps 1 and 9 and the short answer on steps 7 and 15. Add the shaker from 223 on a separate track.
+**Reconstruct.** Use E3, body DEC 40, LEV 88, SDEP 8, STIM 16 and NLEV 13, NDEC 12. Make a hard-attack copy at G♯4, body DEC 15, LEV 45, BASE 45 and one short transient at TLEV 32.
+
+At 96 BPM try low hits on steps 1 and 9 and the short answer on steps 7 and 15. Add the shaker from 223 on a separate track.
 
 **Experiment.** Swap the spacing of the two high answers while keeping the low strokes fixed. Compare with and without the shaker to hear where the phrase still moves.
 

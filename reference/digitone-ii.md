@@ -8,6 +8,23 @@
 2. Press **[SYN]** repeatedly to cycle its pages, or use **[UP]/[DOWN]** inside the group. Press and hold the page key to see current values. In the recipes, **SYN 2** means page 2 of this group. Repeated labels such as **LEV** are identified by page and operator or branch.
 3. For dry comparisons, use a low-pass filter with the cutoff open, filter envelope depth and resonance at zero, and the track's base-width filter open. Set overdrive, sample-rate reduction and the chorus, delay and reverb sends to zero. Set bit depth to its highest value (16 bits). Keep modulation depths at zero. Choose an AMP envelope that leaves time to hear the patch develop. Hold monitoring level, note length and velocity steady. [Elektron manual, §§9–12, 16 and A.1](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
+
+## Note names in this guide
+
+Play the note name shown in the lesson. On the Digitone II, **[KEYBOARD]** lets you play the lit trig keys, and **[+] / [−]** shifts them by an octave. To check a sequenced note, hold its trig and read **NOTE** on the TRIG page.
+
+A MIDI note number identifies the pitch sent by a controller or sequencer. Octave names vary between devices. Digitone II calls middle C **C5**, and many other instruments display the same pitch as **C4**. If the labels disagree, match the MIDI number.
+
+| Digitone II display | MIDI note number | Common controller or DAW display |
+| --- | --- | --- |
+| C4 | 48 | C3 |
+| G4 | 55 | G3 |
+| A4 | 57 | A3 |
+| C5 (middle C) | 60 | C4 |
+| E5 | 64 | E4 |
+
+[Elektron OS 1.12 manual, §§7.3, 8.4, and 8.5.1](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=24)
+
 ## FM Tone
 
 FM Tone gives you four operators, C, A, B1 and B2, and eight algorithms. Follow the arrows on the screen to see which oscillator changes another oscillator's waveform and which oscillator reaches the audio mix. X and Y are two timbre taps inside a voice. MIX crossfades between them. The operator envelope affects a solid route to an output and leaves a dotted output route at its direct level. For the introductory A-to-C patch, select algorithm 2 and listen at the X end. The routes from C to X and B1 to Y run in parallel in this algorithm. [Elektron manual, Appendix B.3 and B.7](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf) · [Elektron FM Tone walkthrough](https://www.youtube.com/watch?v=Tzsi-p_Inag)

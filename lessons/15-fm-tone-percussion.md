@@ -1,24 +1,34 @@
 # Chapter 15 — Percussion with FM Tone
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [113, FM Tone kick](ii-instruments-pilot.md#113--fm-tone-kick) and keep the [FM Drum kick](iv-fm-drum-pilot.md#201--deep-sub-kick) for comparison. Unless specified, restore the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch) and use AMP ADSR with a fast attack, sustain 0 and a gate longer than the intended hit. Match playback levels when comparing attacks.
+Turn FM Tone into a percussion kit. Separate the pitched body, hard onset and metallic ring, then compare how FM Tone and FM Drum handle one rhythmic role. Finish with three sounds you can tell apart in a groove.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [113, FM Tone kick](ii-instruments-pilot.md#113--fm-tone-kick) and keep the [FM Drum kick](iv-fm-drum-pilot.md#201--deep-sub-kick) for comparison.
+
+Unless specified, restore the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch) and use AMP ADSR with a fast attack, sustain 0 and a gate longer than the intended hit. Match playback levels when comparing attacks.
 
 ## 114 — Make a pitched tom from an envelope
 
+Give a synthetic tom an attack that falls away into a clear pitch. The ringing part should make the drum usable at more than one note.
+
 **Listen.** Hear the short attack of the FM Tone kick, then follow the pitch that remains. Keep the new drum ringing long enough to hear a clearer note.
 
-**Reconstruct.** At MIDI 45 use ALGO 2 X, C 1.00, A near 1.41, LEV 30, A DEC 15, END 0 and ATRG ON. Set AMP DEC 45. Record an exposed note and compare the same settings at MIDI 52.
+**Reconstruct.** At A3 use ALGO 2 X, C 1.00, A near 1.41, LEV 30, A DEC 15, END 0 and ATRG ON. Set AMP DEC 45. Record an exposed note and compare the same settings at E4.
 
 **Experiment.** Raise A END to 15 for a separate take. Compare which is easier to tune by ear from its tail. Shorten AMP DEC before changing the input note if adjacent hits overlap.
 
-**Apply.** Use MIDI 45 and 52 as low and high answers to the kick in 113. Alter decay on only the lower hit.
+**Apply.** Use A3 and E4 as low and high answers to the kick in 113. Alter decay on only the lower hit.
 
 **Optional references.** [Reid’s pitched percussion study](https://www.soundonsound.com/techniques/synthesizing-percussion)
 
 ## 115 — Make a bright closed hat
 
+Make a closed hat from a short metallic edge. Trim the tail so the hit marks time without smearing the next subdivision.
+
 **Listen.** Listen for a pitched ring and a wider metallic edge. Change the decay so you can tell which part lingers after the hit.
 
-**Reconstruct.** On ALGO 2 at Y use B1 around 2.00, B2 around 5.00 and B LEV 85. Set B DEC 15, END 0 and BTRG ON. Play MIDI 76 with AMP DEC 16. Keep FDBK at zero first, then increase it slightly to change the B2 modulation source. Remove excess low energy with the base-width filter if needed.
+**Reconstruct.** On ALGO 2 at Y use B1 around 2.00, B2 around 5.00 and B LEV 85. Set B DEC 15, END 0 and BTRG ON. Play E6 with AMP DEC 16. Keep FDBK at zero first, then increase it slightly to change the B2 modulation source.
+
+Remove excess low energy with the base-width filter if needed.
 
 **Experiment.** Hold the same note and compare two neighboring B2 ratios. Then compare with a longer AMP decay, leaving the ratio unchanged. Check whether the sound still reads as percussion at the longer tail.
 
@@ -28,9 +38,13 @@
 
 ## 116 — Add a feedback branch to a snare-like hit
 
+Use feedback to add a rough layer around the pitched part of a snare. Hear the two layers separately before deciding on their balance.
+
 **Listen.** Listen for the low pitched body first. Then bring in the rough attack and check whether both parts remain distinguishable.
 
-**Reconstruct.** On track one use ALGO 2 X at MIDI 48, A 1.00, LEV 18, DEC 12, END 0, ATRG ON and AMP DEC 28. On track two use ALGO 1 X at MIDI 72 with A 3.00, LEV 40, DEC 11 and ATRG ON. Keep its B LEV zero. Increase SYN 1 FDBK cautiously to roughen the A branch, and shorten the second track’s AMP DEC to about 15.
+**Reconstruct.** On track one use ALGO 2 X at C4, A 1.00, LEV 18, DEC 12, END 0, ATRG ON and AMP DEC 28. On track two use ALGO 1 X at C6 with A 3.00, LEV 40, DEC 11 and ATRG ON. Keep its B LEV zero.
+
+Increase SYN 1 FDBK cautiously to roughen the A branch, and shorten the second track’s AMP DEC to about 15.
 
 **Experiment.** Audition the two tracks separately. Bring the upper track in at a low level and compare a version with zero feedback at the same overall level. This patch uses a rough oscillator branch to fill an attack role.
 
@@ -40,9 +54,11 @@
 
 ## 117 — Add a hard stick-like transient
 
+A very short upper component can make a hit sound like it was struck with a stick. Keep the body audible once that edge fades.
+
 **Listen.** Compare the pitched wood impression in [073](ii-instruments-pilot.md#073--wooden-mallet) with a short, harder tap where the tail barely registers.
 
-**Reconstruct.** Play MIDI 67 with ALGO 2 X, C 1.00, A 4.00, LEV 38, A DEC 10, END 0 and ATRG ON. Start AMP DEC 13. On a copy use COMB− with low feedback for a brief secondary ring.
+**Reconstruct.** Play G5 with ALGO 2 X, C 1.00, A 4.00, LEV 38, A DEC 10, END 0 and ATRG ON. Start AMP DEC 13. On a copy use COMB− with low feedback for a brief secondary ring.
 
 **Experiment.** Remove the comb and raise HARM slightly on the negative side to brighten C. Compare at similar apparent loudness. Use the cleaner attack if the ring obscures adjacent notes.
 
@@ -50,9 +66,13 @@
 
 ## 118 — Hear two pitches as one metallic hit
 
+Blend two pitches into one bell-like hit. Choose a balance that keeps the sound unified while you can still pick out the interval.
+
 **Listen.** Hear the individual pitches, then the combined bright accent. Aim for a single cowbell-like strike with a recognizable interval inside it.
 
-**Reconstruct.** Use ALGO 2 with one carrier at C 1.00 and the other at a nearby independent B1 ratio, such as 1.50. Play MIDI 64. Keep A LEV and B LEV at zero for the first comparison so each direct carrier tap is plain. Set AMP DEC 20 and compare X, Y and center. Add A 2.00 and A LEV 18 on a second take.
+**Reconstruct.** Use ALGO 2 with one carrier at C 1.00 and the other at a nearby independent B1 ratio, such as 1.50. Play E5. Keep A LEV and B LEV at zero for the first comparison so each direct carrier tap is plain.
+
+Set AMP DEC 20 and compare X, Y and center. Add A 2.00 and A LEV 18 on a second take.
 
 **Experiment.** Change B1 to the closest available ratio just above or below 1.50. Match output level and compare the blend for pitch stability and beating.
 
@@ -61,6 +81,8 @@
 **Optional references.** [TR-808 sound guide](https://www.roland.com/global/promos/roland_tr-808/)
 
 ## 119 — Compare FM Tone with FM Drum on the same rhythmic role
+
+Build a sound for the same rhythmic role on both FM Tone and FM Drum. Compare how each machine lets you control the attack and body.
 
 **Listen.** Use the closed hat in 115 and the [FM Drum hat](iv-fm-drum-pilot.md#205--metallic-hi-hat). Hear how the tails differ in pitch focus and texture.
 
@@ -71,6 +93,8 @@
 **Apply.** Use both machines in one pattern. Give the cleaner short hit the regular pulse and the rougher sound an occasional answer.
 
 ## 120 — Assemble a three-voice FM Tone kit
+
+Give three FM Tone drum voices different jobs in one pattern. Check that you can pick out each voice with the others playing.
 
 **Listen.** Solo the low kick, paired snare and short hat from this chapter. Judge each against the brief role it needs inside a beat.
 

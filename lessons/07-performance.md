@@ -1,8 +1,16 @@
 # Chapter 7 — Parameter locks and performance
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start from the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) on a spare pattern. Unless stated otherwise, use ALGO 2 at X, A RATIO 2.00, A LEV 32, A ATK 0, A DEC 23, A END 4 and ATRG ON. Use MIDI 45 at fixed velocity and 100 BPM. In grid recording, hold a trig while turning the control to give that step its own value. [Elektron manual, pp. 50–56](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=50)
+Make individual sequencer steps change brightness, switch presets or reshape a note already sounding. Compare parameter locks with live knob moves, then perform a pattern with both programmed accents and one change you make by hand.
+
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start from the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) on a spare pattern.
+
+Unless stated otherwise, use ALGO 2 at X, A RATIO 2.00, A LEV 32, A ATK 0, A DEC 23, A END 4 and ATRG ON. Use A3 at fixed velocity and 100 BPM.
+
+In grid recording, hold a trig while turning the control to give that step its own value. [Elektron manual, pp. 50–56](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=50)
 
 ## 049 — Give one step its own brightness
+
+A parameter lock stores a setting on an individual step. Give one note extra modulation and hear how it marks the beat.
 
 **Listen.** Set four equal notes at steps 1, 5, 9 and 13. Play one loop and identify the note that would benefit from an accent.
 
@@ -14,19 +22,29 @@
 
 ## 050 — Change a held note with a lock trig
 
+A lock trig can change a parameter without starting a new note. Use one inside a held sound to create a timed change in color.
+
 **Listen.** Hear a whole note with steady brightness. Tap the midpoint so you can recognize when a change occurs without another note onset.
 
-**Reconstruct.** Use ADSR, high AMP sustain, A LEV 34 and ATRG OFF. On a 16-step track, place a note on step 1 with a length of 14 steps. Open the MULTI-MODE filter with TYPE at its low-pass endpoint, then place a lock trig on step 9 with [FUNC] + [TRIG]. Lock FLTR FREQ lower on step 9 and keep FLTR ENV at zero.
+**Reconstruct.** Use ADSR, high AMP sustain, A LEV 34 and ATRG OFF. On a 16-step track, place a note on step 1 with a length of 14 steps.
 
-**Experiment.** Compare moving the cutoff via the lock trig with replacing step 9 with a second note trig carrying the same cutoff. Hear the extra attack in the second version. If the cutoff move feels too sharp, use a less extreme value or add a second lock trig between steps 9 and 14.
+Open the MULTI-MODE filter with TYPE at its low-pass endpoint, then place a lock trig on step 9 with [FUNC] + [TRIG]. Lock FLTR FREQ lower on step 9 and keep FLTR ENV at zero.
+
+**Experiment.** Compare moving the cutoff via the lock trig with replacing step 9 with a second note trig carrying the same cutoff. Hear the extra attack in the second version.
+
+If the cutoff move feels too sharp, use a less extreme value or add a second lock trig between steps 9 and 14.
 
 **Apply.** Place an opening or closing movement in a long tone underneath a short bass answer. Leave a gap where the movement can be heard clearly.
 
 ## 051 — Switch timbre with a preset lock
 
+A preset lock lets one trig call up a different sound. Use it to make a reply while the surrounding notes use the main patch.
+
 **Listen.** Compare the same MIDI note on the [FM bass](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) and the [wooden mallet](ii-instruments-pilot.md#073--wooden-mallet). Listen to how much of the hit each voice leaves behind.
 
-**Reconstruct.** Save your two original patches and add both to the project’s preset pool. Load the bass on the track. Place equal notes on steps 1, 5, 9 and 13. In grid recording, hold step 13 and turn LEVEL/DATA to choose the mallet from the pool. Use a shared MIDI note in the two patches’ practical range, such as 48. [Elektron manual, preset pool and locks, pp. 29–30 and 50–51](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=50)
+**Reconstruct.** Save your two original patches and add both to the project’s preset pool. Load the bass on the track. Place equal notes on steps 1, 5, 9 and 13.
+
+In grid recording, hold step 13 and turn LEVEL/DATA to choose the mallet from the pool. Use a shared note in the two patches’ practical range, such as C4. [Elektron manual, preset pool and locks, pp. 29–30 and 50–51](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=50)
 
 **Experiment.** Level-match the two presets by ear. Swap which trig uses the mallet while leaving the rhythm fixed. Compare with a version using only an A DEC parameter lock on the bass patch.
 
@@ -34,15 +52,21 @@
 
 ## 052 — Make a repeatable variation over two cycles
 
+Trig conditions let a sound appear on selected passes through a pattern. Make an audible change that returns on a predictable cycle.
+
 **Listen.** Play a two-bar phrase with a stable anchor, then imagine one short answer that occurs only on the second repeat.
 
 **Reconstruct.** On a 16-step track place unconditional notes on steps 1 and 9. Add a short note on step 13 with COND 2:2 and an A LEV lock of 50. Keep all note trigs at their normal probability for this test. Listen over four cycles and mark when the answer plays.
 
-**Experiment.** Switch the step to 1:2. Compare the first four cycles again after stopping and restarting. Then remove the condition and use the TRIG page probability control at about 50% on that step. Observe the difference between a repeatable cycle and a chance event over several loops.
+**Experiment.** Switch the step to 1:2. Compare the first four cycles again after stopping and restarting. Then remove the condition and use the TRIG page probability control at about 50% on that step.
+
+Observe the difference between a repeatable cycle and a chance event over several loops.
 
 **Apply.** Keep a predictable variation for a section break. Add a separate chance note only where its presence or absence leaves the next bar readable.
 
 ## 053 — Place a timbre event slightly off the grid
+
+Microtiming can move a timbre change a little ahead of or behind the grid. Compare whether it feels like anticipation or a late accent.
 
 **Listen.** Loop the pattern in 049 with a reference click or drum track. Concentrate on the relationship between the accent and the reference pulse.
 
@@ -54,6 +78,8 @@
 
 ## 054 — Record a knob move and compare it with a live take
 
+Record a knob move into the sequencer and perform the same movement by hand. Listen for what becomes more repeatable.
+
 **Listen.** Listen to your held phrase from 050 and notice where an adjustable sweep might make the sound feel less static.
 
 **Reconstruct.** Duplicate the pattern. Enter live recording with [RECORD] held and [PLAY], then turn the low-pass FREQ knob over one bar. Exit recording and play the loop. In the grid, inspect which steps received locks. Use a spare pattern so unplanned recording can be discarded.
@@ -64,15 +90,21 @@
 
 ## 055 — Carry a tweak between patterns
 
+Give two patterns a shared starting point so a tweak feels like part of the transition. Listen for an unintended jump when the pattern changes.
+
 **Listen.** Listen to two patterns that use related sounds. Note whether a simple cutoff change should reset at the boundary or carry into the next pattern.
 
-**Reconstruct.** Use two copied patterns with the same original kit and a slightly different pitch sequence. Keep their tone controls free of locks for this comparison. In Perform Kit mode, enabled with [FUNC] + [PRESET/KIT], turn FREQ to a darker value on pattern A, then switch to pattern B. Check the flashing P indicator and compare the carried tone.
+**Reconstruct.** Use two copied patterns with the same original kit and a slightly different pitch sequence. Keep their tone controls free of locks for this comparison.
+
+In Perform Kit mode, enabled with [FUNC] + [PRESET/KIT], turn FREQ to a darker value on pattern A, then switch to pattern B. Check the flashing P indicator and compare the carried tone.
 
 **Experiment.** Restore the current pattern’s kit with [PRESET/KIT] + [NO]. Disable Perform Kit mode and cross the same boundary again without saving the previous changes to the kit. Write down which controls followed the pattern and which behavior you heard.
 
 **Apply.** Perform four alternating passes of the two patterns. Carry one change across the first transition, then use a deliberate reset to mark the final return.
 
 ## 056 — Perform a pattern with fixed and live accents
+
+Combine a repeatable programmed accent with a change you make live. The listener should be able to follow the pattern through both versions.
 
 **Listen.** Choose one lock from 049, a version of the two-cycle answer from 052 and a hand move from 054. Hear all three in isolation and decide which should remain most prominent.
 

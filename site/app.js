@@ -38,6 +38,15 @@ for (const button of buttons) {
 }
 updateProgress();
 
+const chapterPicker = document.querySelector('#chapter-picker');
+if (chapterPicker) {
+  const openChapterPicker = () => {
+    if (location.hash === '#chapter-picker') chapterPicker.open = true;
+  };
+  openChapterPicker();
+  window.addEventListener('hashchange', openChapterPicker);
+}
+
 const filter = document.querySelector('#lesson-filter');
 if (filter) {
   const pilotFilter = document.querySelector('#pilot-filter');

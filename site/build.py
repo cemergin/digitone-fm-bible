@@ -17,7 +17,8 @@ VOLUMES = (
     ("Rhythm laboratory", "Shape kicks, hats, hand drums and granular percussion."),
 )
 EXERCISE = re.compile(r"^(#{1,2}) (\d{3}) — (.+)$", re.MULTILINE)
-LESSON_HEADING = re.compile(r'(<h[12] id="[^"]+">(\d{3}) — [^\n]+?</h[12]>)')
+LESSON_HEADING = re.compile(r'(<h[12] id="[^"]+">(\d{3}) — [^\n]+?</h[12]>)\n<p>([^\n]+)</p>')
+CHAPTER_HEADING = re.compile(r"# Chapter (\d+) — (.+)")
 SPECTRUM_LESSONS = {"001", "002", "003", "004", "005", "006", "014", "089", "137", "145"}
 PILOT_IDS = {
     "001", "002", "003", "004", "009", "065", "073", "081", "089", "113",
@@ -39,6 +40,17 @@ class Exercise:
     @property
     def href(self):
         return self.source.relative_to(ROOT).with_suffix(".html").as_posix() + "#" + self.anchor
+
+
+@dataclass
+class Chapter:
+    number: int
+    title: str
+    source: Path
+
+    @property
+    def href(self):
+        return self.source.relative_to(ROOT).with_suffix(".html").as_posix()
 
 
 def slug(text, separator="-"):
@@ -98,7 +110,37 @@ def library(references):
 <ul class="library-list">{"".join(entries)}</ul></div>""")
 
 
-def home(exercises):
+def chapter_picker(chapters):
+    groups = []
+    for volume, (title, _) in enumerate(VOLUMES, 1):
+        entries = "".join(
+            f'<li><a href="{chapter.href}"><span class="mono">{chapter.number:02}</span> '
+            f'{escape(chapter.title)}</a></li>'
+            for chapter in chapters if (chapter.number - 1) // 8 + 1 == volume
+        )
+        groups.append(f'<section><h3>{escape(title)}</h3><ol>{entries}</ol></section>')
+    return ('<details class="chapter-picker" id="chapter-picker"><summary>Choose a chapter</summary>'
+            f'<div class="chapter-groups">{"".join(groups)}</div></details>')
+
+
+def chapter_navigation(neighbors, label):
+    previous, following = neighbors
+    links = ['<a class="chapter-all" href="../index.html#chapter-picker">All chapters</a>']
+    for chapter, relation, caption in (
+        (previous, "prev", "← Previous chapter"),
+        (following, "next", "Next chapter →"),
+    ):
+        if chapter:
+            link = (f'<a class="chapter-{relation}" rel="{relation}" href="../{chapter.href}">'
+                    f'<span>{caption}</span><strong>{chapter.number}. {escape(chapter.title)}</strong></a>')
+            if relation == "prev":
+                links.insert(0, link)
+            else:
+                links.append(link)
+    return f'<nav class="chapter-nav" aria-label="{label}">{"".join(links)}</nav>'
+
+
+def home(exercises, chapters):
     sections = []
     for volume, (title, description) in enumerate(VOLUMES, 1):
         items = [item for item in exercises if item.volume == volume]
@@ -129,6 +171,7 @@ def home(exercises):
 <section class="wrap course" id="lessons">
 <div class="course-heading"><div><p class="eyebrow">Practice course</p><h2>Lessons</h2></div>
 <p class="mono" data-progress data-total="{len(exercises)}">{len(exercises)} exercises</p></div>
+{chapter_picker(chapters)}
 <div class="course-filters"><div><label for="lesson-filter">Find a lesson</label>
 <input id="lesson-filter" type="search" placeholder="Try bass, feedback or drum" autocomplete="off"></div>
 <label class="pilot-filter"><input id="pilot-filter" type="checkbox"> Show the 20-exercise pilot</label></div>
@@ -177,7 +220,7 @@ def labs():
 </div>""")
 
 
-def render_markdown(source, total):
+def render_markdown(source, total, neighbors=None):
     content = source.read_text()
     title = content.splitlines()[0].removeprefix("# ")
     parser = Markdown(extensions=["tables", "fenced_code", TocExtension(slugify=slug)])
@@ -185,8 +228,15 @@ def render_markdown(source, total):
     base = "../" if source.parent != ROOT else ""
     if source.parent.name == "lessons":
         html = LESSON_HEADING.sub(
-            lambda match: match[1] + practice_controls(match[2], base), html
+            lambda match: (match[1] + f'<p class="exercise-intro">{match[3]}</p>'
+                           + practice_controls(match[2], base)), html
         )
+    if neighbors is not None:
+        heading, _, paragraphs = html.partition("\n<p>")
+        intro, _, body = paragraphs.partition("</p>")
+        html = (f'{heading}\n<p class="chapter-intro">{intro}</p>'
+                + chapter_navigation(neighbors, "Chapter navigation")
+                + body + chapter_navigation(neighbors, "Continue through the course"))
     progress = f'<p class="mono" data-progress data-total="{total}"></p>' if source.parent.name == "lessons" else ""
     return shell(title, f'<article class="wrap prose">{progress}{html}</article>', base=base)
 
@@ -222,6 +272,18 @@ def verify_links():
 def build():
     lessons = sorted((ROOT / "lessons").glob("*.md"))
     references = sorted((ROOT / "reference").glob("*.md"))
+    chapters = []
+    for source in lessons:
+        heading = CHAPTER_HEADING.fullmatch(source.read_text().splitlines()[0])
+        if heading:
+            chapters.append(Chapter(int(heading[1]), heading[2], source))
+    chapters.sort(key=lambda chapter: chapter.number)
+    if [chapter.number for chapter in chapters] != list(range(1, 33)):
+        raise ValueError("The course must have chapters 1–32 in order.")
+    neighbors = {
+        chapter.source: (previous, following)
+        for chapter, previous, following in zip(chapters, [None, *chapters[:-1]], [*chapters[1:], None])
+    }
     exercises = sorted(
         (Exercise(number, title, source, slug(f"{number} — {title}"))
          for source in lessons for _, number, title in EXERCISE.findall(source.read_text())),
@@ -238,7 +300,7 @@ def build():
     for source in [ROOT / "README.md", ROOT / "CURRICULUM.md", *lessons, *references]:
         output = DIST / source.relative_to(ROOT).with_suffix(".html")
         output.parent.mkdir(parents=True, exist_ok=True)
-        output.write_text(render_markdown(source, len(exercises)))
+        output.write_text(render_markdown(source, len(exercises), neighbors.get(source)))
     for filename in ("style.css", "app.js", "rhythm.js", "routing.js", "synth.css", "synth.js", "labs.css"):
         shutil.copyfile(ROOT / "site" / filename, DIST / filename)
     rhythm_content = (ROOT / "site" / "rhythm.html").read_text()
@@ -251,7 +313,7 @@ def build():
         page = (ROOT / "site" / filename).read_text()
         (DIST / filename).write_text(add_lab_chrome(page, filename))
     for filename, html in (
-        ("index.html", home(exercises)),
+        ("index.html", home(exercises, chapters)),
         ("labs.html", add_lab_chrome(labs(), "labs.html")),
         ("library.html", library(references)),
         ("rhythm.html", add_lab_chrome(shell("Accents in 9/8", rhythm_content, extra_script="rhythm.js"), "rhythm.html")),
