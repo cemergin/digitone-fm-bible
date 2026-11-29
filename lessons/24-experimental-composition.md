@@ -14,13 +14,15 @@
 
 ## 187 — Use register as a formal change
 
-**Listen.** In a passage from [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning), mark a moment when the spectrum seems to broaden downward or upward.
+**Listen.** Play the high layer first and bring the low sine in afterward. Mark the first moment when the texture seems to expand downward.
 
 **Reconstruct.** Use the two layers from [132](17-drones.md#132--place-motion-above-a-low-anchor). At 80 BPM play a four-bar section with no low anchor, then enter on MIDI 40 for four bars. Keep the upper layer’s motion and nominal level continuous.
 
 **Experiment.** Compare the entry of the deep sine with a copy that simply raises the upper layer’s level by a similar amount. Match overall playback level and describe the apparent scale change.
 
 **Apply.** Choose one register shift as a section boundary. Establish the upper register for long enough that the arrival is easy to hear.
+
+**Optional references.** [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
 
 ## 188 — Let the same sound change role
 

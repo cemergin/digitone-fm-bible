@@ -4,7 +4,7 @@
 
 ## 169 — A sound passes through the scene
 
-**Listen.** Find a sound that seems to travel in the WERGO recording of John Chowning’s *Turenas*. Hear the change in position separately from any apparent pitch motion. Chowning discusses the use of Doppler shift in the original piece. The following stereo sketch uses position and apparent distance as two controllable cues. [WERGO recording](https://www.youtube.com/watch?v=mqIPWGwrbng) · [Composer interview](https://econtact.ca/12_2/ChowningJo_Zelli.html)
+**Listen.** Hear a note travel left to right with the pitch held fixed. Follow the location first, then compare the sense of distance when reverb and level change.
 
 **Reconstruct.** Select ALGO 2 at X, C ratio 1.00, A ratio 2.00, A LEV 27 and ATRG OFF. Play four half notes on MIDI 45, each with a short release. On the AMP page, lock PAN to −35, −12, +12 and +35. On the first pass leave reverb at zero and leave volume unchanged. In a copy, use lower AMP VOL on the first and last trigs and a higher level on the middle two. Audition those passes at matched levels.
 
@@ -12,9 +12,11 @@
 
 **Apply.** Sound a small off-screen machine that approaches, crosses the scene and recedes. Make the closest point coincide with one visible action without adding another pitched part. Play the pan-only and combined versions for someone unfamiliar with your settings and ask them to mark when it felt closest.
 
+**Optional references.** [WERGO recording](https://www.youtube.com/watch?v=mqIPWGwrbng) · [Composer interview](https://econtact.ca/12_2/ChowningJo_Zelli.html)
+
 ## 170 — Give an off-screen object a recognizable identity
 
-**Listen.** In Ben Burtt’s discussion of *WALL·E*, pick one example where a recurring sound helps identify a character or action. Describe a cue that could survive changes in pitch or distance. [Sound masterclass](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
+**Listen.** Give a mechanical sound a recognizable two-hit signature. Listen for whether the rhythm and rising motion still identify it after you change distance or pitch.
 
 **Reconstruct.** Use the servo voice from [148](19-mechanical-gestures.md#148--make-a-servo-overshoot-and-settle). Make a two-hit signature on steps 1 and 4 at 100 BPM using MIDI 55 and 60. Keep the rise and the gap fixed for the first test. Record dry, then make a quieter copy with modest REV send.
 
@@ -22,15 +24,19 @@
 
 **Apply.** Put the recognizable motif before and after an imagined closed door. Use the same rhythmic signature and document the cutoff and send changes.
 
+**Optional references.** [Sound masterclass](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
+
 ## 171 — Decide what the audience notices first
 
-**Listen.** In a scene of your choice, turn away from the picture and mark the first point where an action becomes identifiable by sound. Use Randy Thom’s discussion of sound contributing to story as the starting point. [Lucasfilm interview](https://www.lucasfilm.com/news/randy-thom-looks-back-on-40-years-with-skywalker-sound/)
+**Listen.** Tap a table or trigger your latch patch for an imagined opening action. Try the sound just before and just after the movement. Decide when the action first becomes clear by ear.
 
 **Reconstruct.** At 96 BPM put the [moving layer](20-moving-atmospheres.md#154--keep-a-fixed-point-in-a-moving-bed) under an isolated latch from [147](19-mechanical-gestures.md#147--put-weight-behind-a-mechanical-latch). Set the latch to bar 3 beat 1 in a four-bar pattern. Record a second version with the same latch one beat earlier.
 
 **Experiment.** Play each version against a simple filmed or imagined opening action that starts at bar 3. Record whether the earlier cue reads as anticipation, or sounds like another action.
 
 **Apply.** Save the timing that best supports the viewpoint you intended. Include a cue sheet with the sound onset and action frame or time.
+
+**Optional references.** [Lucasfilm interview](https://www.lucasfilm.com/news/randy-thom-looks-back-on-40-years-with-skywalker-sound/)
 
 ## 172 — Place a one-time impact in a believable space
 
@@ -54,7 +60,7 @@
 
 ## 174 — Make a processed state for a recurring sound
 
-**Listen.** In Mick Gordon’s *DOOM* presentation, follow how a processed texture can take on a different dramatic role from its starting sound. [GDC talk](https://www.youtube.com/watch?v=U4FNBMZsqrY)
+**Listen.** Play the same small motif clean and with overdrive. Listen for a family resemblance even when the processed version sounds more threatening or urgent.
 
 **Reconstruct.** Record 170’s two-note signature dry. On a copy turn FX OVER from 0 to an audible moderate value with OD.RT POST. Keep all other FX and notes fixed. Lower playback level of the driven recording until the initial notes sound comparably loud.
 
@@ -62,15 +68,19 @@
 
 **Apply.** Use the dry motif early in a scene. Bring back the processed version at a turning point and keep one dry note afterward to test whether the linkage still reads.
 
+**Optional references.** [GDC talk](https://www.youtube.com/watch?v=U4FNBMZsqrY)
+
 ## 175 — Let a short particle trail signal a transition
 
-**Listen.** Hear how the density of brief sounds changes the perception of a sustained texture. [Curtis Roads, *Microsound*](https://mitpress.mit.edu/9780262681544/microsound/)
+**Listen.** Compare widely spaced hits with a tight cluster. Listen for the point where you stop following the individual hits and hear a trail.
 
 **Reconstruct.** Use [138’s damped glass](18-material-sounds.md#138--dampen-the-glass-after-the-strike) on a 16-step pattern at 96 BPM. Use short equal gates on steps 1, 5, 9 and 13 at MIDI 72. Duplicate and place all four hits on steps 10, 12, 13 and 14. Start with equal level and no sends.
 
 **Experiment.** Use the same moderate reverb send on both patterns. Compare the short cluster with the widely spaced hits at similar overall level. Check whether the end reads as one trail or four new events.
 
 **Apply.** Place the cluster at a transition where a scene loses detail and the next sound takes over. Give the new sound a clear dry entry.
+
+**Optional references.** [Curtis Roads, *Microsound*](https://mitpress.mit.edu/9780262681544/microsound/)
 
 ## 176 — Score entrance, transition and exit
 

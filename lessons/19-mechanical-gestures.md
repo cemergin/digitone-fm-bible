@@ -54,13 +54,15 @@
 
 ## 151 — Give a mechanical voice two inflections
 
-**Listen.** In Burtt’s discussion of *WALL·E*, pick an example where a sound has a mechanical source and still suggests a reaction. Describe the contour that gives it expression. [Interview](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
+**Listen.** Compare two bends from the same mechanical patch. Listen for the change in contour that makes the second sound feel like a reaction.
 
 **Reconstruct.** Use the patch from 148. At 100 BPM use a rising interval 55 to 60 and a falling interval 60 to 55, each with the same short first gate and long second gate. Add a SYN 2 A LEV lock of 40 on each arrival, with the preceding value at 28.
 
 **Experiment.** Compare with that brighter lock moved to the first note. Play the pair for someone and ask which sound feels more hesitant. Keep the two takes at similar level.
 
 **Apply.** Use the falling and rising inflections as answers to two mechanical gestures. Save the same sound preset for both reactions.
+
+**Optional references.** [Interview](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
 
 ## 152 — Compose a single machine cycle
 

@@ -4,7 +4,7 @@
 
 ## 057 — Describe the attack before touching the patch
 
-**Listen.** Use the mallet passages in [Janet Jackson’s “When I Think of You”](../reference/classic-songs.md#janet-jackson--when-i-think-of-you-1986). Describe the first instant, the pitch you can follow, and the length of the tail in three separate phrases.
+**Listen.** Replay the wooden mallet in 073. Describe the first click, the pitched body and the time it takes to fade before you build your version.
 
 **Reconstruct.** Use ALGO 2 at X, C 1.00, A 3.00, A LEV 28, ATK 0, DEC 18, END 0 and ATRG ON. Play MIDI 60 with short AMP decay, low sustain and a gate longer than the decay. Compare the shape of this original sound with the audible mallet role.
 
@@ -12,9 +12,11 @@
 
 **Apply.** Use three sparse accents in a bar over a held chord. Leave an unaccompanied hit so the target articulation can be heard.
 
+**Optional references.** [Janet Jackson’s “When I Think of You”](../reference/classic-songs.md#janet-jackson--when-i-think-of-you-1986)
+
 ## 058 — Match a hollow tone at two strengths
 
-**Listen.** In the chapter on classic songs, follow the contrast between the intro voice and the reedy solo in [Tina Turner’s track](../reference/classic-songs.md#tina-turner--whats-love-got-to-do-with-it-1984). Choose a single sustained color as a target.
+**Listen.** Use a held clean sine and a brighter reed-like version of the same note. Choose one that could sit behind a melody without hiding it.
 
 **Reconstruct.** Select ALGO 2 X. Set C 1.00, A 2.00, A LEV 23, A ATK 12 and ATRG OFF. Use MIDI 65 at a held gate and gentle AMP attack. Increase A LEV to 41 and compare the upper partials while preserving the same pitch and envelope.
 
@@ -22,9 +24,11 @@
 
 **Apply.** Write an original two-note call and play it at two strengths. Use the stronger version only when it will remain clear beside the other parts.
 
+**Optional references.** [Tina Turner’s track](../reference/classic-songs.md#tina-turner--whats-love-got-to-do-with-it-1984)
+
 ## 059 — Recreate a role in a mix
 
-**Listen.** Follow the quiet harmonic bed and the small answering notes in the [Level 42 analysis](../reference/classic-songs.md#level-42--running-in-the-family-1987). Compare how long each stays in the foreground.
+**Listen.** Hold a quiet chord and place two short replies in its gaps. Compare how long each stays in front of the mix.
 
 **Reconstruct.** Start with [the piano](ii-instruments-pilot.md#065--electric-piano) on one track and [a short mallet](ii-instruments-pilot.md#073--wooden-mallet) on another. At 90 BPM play a quiet held tone and two upper strikes. Start with notes 53 and 65 so their relation can be compared.
 
@@ -32,19 +36,23 @@
 
 **Apply.** Write two held chords and a short answering figure. Keep the space the contrast needs while changing the original pitches and rhythm.
 
+**Optional references.** [Level 42 analysis](../reference/classic-songs.md#level-42--running-in-the-family-1987)
+
 ## 060 — Translate a simple DX7 preparation into FM Tone
 
-**Listen.** Use the DX7 preparation in [Massey’s reading path](../reference/core-books.md#howard-massey--the-complete-dx7). Hear one carrier, then add an oscillator as a modulator. Use software or owned hardware to make the listening comparison.
+**Listen.** Play the clean carrier from 001, then raise A LEV using 002. Listen for the bright edge that appears over the same pitch.
 
-**Reconstruct.** In the source instrument, record a two-operator 1:2 carrier-to-modulator pair, using a moderate modulator output and a steady gate. Record a second take on the Digitone II with ALGO 2 at X, C 1.00, A 2.00 and A LEV 30. Feed both the same MIDI 57 at the same velocity. Save the two routing sketches.
+**Reconstruct.** Use the in-guide listening lab at ratio **2.000** and index **1.20** as the source. On Digitone II use **ALGO 2 / MIX −64 / C 1.00 / A 2.00 / A LEV 30** and hold MIDI 57. A DX7 or software editor with a single carrier and modulator can serve as a second source if you have one.
 
 **Experiment.** Vary the receiving A LEV around 30 before changing its ratio. Compare the first two or three audible partials and the level of the held note. Translate the source control by audible effect, keeping each instrument’s numeric scale in its notes.
 
-**Apply.** Use both versions to play the same original two-bar response. Name the part of the contour that transferred and one thing you would rebuild differently if more operators were available.
+**Apply.** Play an original two-bar response on the Digitone II and keep one held note exposed so you can compare it with the source tone. Name the part of the contour that transferred and one thing you would rebuild differently if more operators were available.
+
+**Optional references.** [Massey’s reading path](../reference/core-books.md#howard-massey--the-complete-dx7)
 
 ## 061 — Study a spatial gesture in a recording
 
-**Listen.** Compare a moment in [Chowning’s *Turenas*](https://www.youtube.com/watch?v=mqIPWGwrbng) with a more stationary note. Observe location, intensity and timbre separately. [Chowning’s account of the work](https://econtact.ca/12_2/ChowningJo_Zelli.html)
+**Listen.** Make a steady held note first. On the moving take, listen for the sound to travel laterally while the pitch stays fixed. Describe position and loudness separately.
 
 **Reconstruct.** On ALGO 2 X, set C 1.00, A 2.00, A LEV 25 and ATRG OFF. Make four long dry notes with AMP PAN −30, −10, +10 and +30. Record a second pass with the same settings and add a small A LEV rise to the middle notes.
 
@@ -52,15 +60,19 @@
 
 **Apply.** Place the movement before a short unrelated chord as an entrance cue. Use the weaker version when it should remain in the background.
 
+**Optional references.** [Chowning’s *Turenas*](https://www.youtube.com/watch?v=mqIPWGwrbng) · [Chowning’s account of the work](https://econtact.ca/12_2/ChowningJo_Zelli.html)
+
 ## 062 — Use a contrasting material cue
 
-**Listen.** Compare the two short attacks in [the cymbal synthesis reading](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals) and your own recorded mallet. Write down whether the material impression comes primarily from the onset or the ringing sound.
+**Listen.** Replay your mallet. Listen for which clue tells you what it might be made of. Compare the first strike with the ringing sound that follows.
 
 **Reconstruct.** Make two FM Tone plucks on separate tracks. Keep ALGO 2 X, C 1.00, A LEV 38, ATK 0, DEC 20, END 4 and ATRG ON. Use A 2.00 for one and near 1.41 for the other. Match AMP settings and input pitch.
 
 **Experiment.** Give both the same short gate first. Lengthen the decay on one version without changing the ratios. Listen at matched output level. Write down how much of the change in apparent material depends on the envelope.
 
 **Apply.** Arrange a short dry strike and a longer ring as a call and response. Use a different rhythm from your reference and keep the activity of the two sounds separate.
+
+**Optional references.** [the cymbal synthesis reading](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
 
 ## 063 — Check the change in context
 

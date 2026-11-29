@@ -24,13 +24,15 @@
 
 ## 132 — Place motion above a low anchor
 
-**Listen.** In [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning), track one low tone while a higher band changes. Mark a moment when both are easy to follow.
+**Listen.** Play the low sine first, then bring in the higher branch. Check whether you can keep humming the low pitch as the upper layer changes.
 
 **Reconstruct.** Keep a sine at MIDI 40. On a second track at MIDI 64 use A ratio 2.00, A LEV 38 and a slow triangle LFO on A LEV with depth +10. On the upper track raise FLTR 2 BASE from zero until the lowest part of that layer recedes. Leave WDTH wide.
 
 **Experiment.** Lower the upper track an octave while preserving the relative level. Compare the clarity of the low anchor with BASE open and raised.
 
 **Apply.** Write a four-bar entrance in which the upper layer becomes active while the anchor remains legible at low playback level.
+
+**Optional references.** [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
 
 ## 133 — Change the ratio family over a long note
 
@@ -64,12 +66,14 @@
 
 ## 136 — Sustain a minute of changing attention
 
-**Listen.** Mark where your attention changes in a one-minute excerpt of [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning), even if no clear cut occurs.
+**Listen.** In your one-minute version, listen through once and mark where your attention shifts. A slow change in density or register can be enough.
 
 **Reconstruct.** Start with the low anchor and upper layer from 132. In a 60-second recording, leave the anchor alone for at least five seconds, introduce the upper layer, bring in the close-pitch beating from 131 for the middle and clear it before the ending. Use a continuous held MIDI gate or record long parts separately for assembly.
 
 **Experiment.** Record a second pass with the beating layer entering ten seconds later. Keep every other entrance and exit fixed. Ask someone to mark when the density changes.
 
 **Apply.** Submit the preferred continuous take with a short timeline of its changes in register, beating and brightness.
+
+**Optional references.** [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
 
 **Chapter assignment.** Deliver the one-minute drone and an annotated timeline. Include one matched comparison showing how you preserved a steady pitch through a change in sound.

@@ -4,7 +4,7 @@
 
 ## 082 — Preserve a fundamental in a busy pattern
 
-**Listen.** Follow the low part beneath the vocal in [Howard Jones’s recording study](../reference/fm-history-and-patches.md#pop-film-and-club-music). Notice where its attack is distinct from the brass that follows it.
+**Listen.** Play a low anchor, then let a brass note answer it. Listen for enough attack on the bass to mark the pulse before the answer arrives.
 
 **Reconstruct.** Use A 1.00, A LEV 48, ATK 0, DEC 16, END 0 and ATRG ON. Record quarter notes at MIDI 36 and 43. Add the same notes on a dry sine reference track and alternate soloing the two tracks to find whether the bass patch retains the same perceived tail pitch.
 
@@ -12,15 +12,19 @@
 
 **Apply.** Keep MID-register replies short and leave the low first note audible across at least two steps. Use the lower END on the longest note.
 
+**Optional references.** [Howard Jones’s recording study](../reference/fm-history-and-patches.md#pop-film-and-club-music)
+
 ## 083 — Make a hollow dance bass accent
 
-**Listen.** Compare round and hollow attacks in club-bass patches. Yamaha documents use of DX100 Solid Bass by early house and techno producers. [Yamaha FM Essential history](https://europe.yamaha.com/en/musical-instruments/keyboards/explore/fmgo/)
+**Listen.** Compare the first instant of a round bass and a hollow bass on the same note. The low part should still carry the same phrase.
 
 **Reconstruct.** Set C 1.00, A 2.00, A LEV 57, ATK 0, DEC 24 and END 9 with ATRG ON. Use MIDI 38 and short eighth-note gates. Record this original patch with open cutoff. Compare A 1.00 while retaining the other settings.
 
 **Experiment.** Restore A 2.00 and lower A LEV if the tone loses pitch focus. Add a small amount of post-filter overdrive in a separate copy to compare brightness from modulation and from processing.
 
 **Apply.** At 120 BPM put the shorter version on offbeats and give the longest accent a gap before the kick. Save the fully dry reference so the source shape remains clear.
+
+**Optional references.** [Yamaha FM Essential history](https://europe.yamaha.com/en/musical-instruments/keyboards/explore/fmgo/)
 
 ## 084 — Blend a soft sub and a harder branch
 
@@ -34,13 +38,15 @@
 
 ## 085 — Distinguish the accent from the slide
 
-**Listen.** At [the FM acid phrase](https://www.youtube.com/watch?v=uYVsS_X17bM&t=584s), hear the difference between notes that become brighter and notes that move in pitch.
+**Listen.** Listen for accents that change brightness at a fixed pitch. Compare them with accents made by changing the note.
 
 **Reconstruct.** Use the note patch from 083 on MIDI 36 and 43. In the preset portamento settings select TRACK and continuous GLIDE with a moderate time on TRIG page 2. Enable portamento on the second trig for the glide comparison. On another take leave portamento off and lock A LEV higher on the second trig. Keep each gate long enough to hear pitch reach its endpoint. [Elektron portamento settings, pp. 38 and 58](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=38)
 
 **Experiment.** Combine the two moves on one trig, then put them on different trigs. Lower the attack depth if it hides the starting pitch of the slide. Compare with the same notes held at fixed velocity.
 
 **Apply.** Program an original eight-step phrase with one slide and one brighter accent. Leave enough space around each to hear which mechanism produced it.
+
+**Optional references.** [the FM acid phrase](https://www.youtube.com/watch?v=uYVsS_X17bM&t=584s)
 
 ## 086 — Design an attack for a small speaker
 

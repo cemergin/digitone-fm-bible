@@ -1,10 +1,10 @@
 # Chapter 13 — Plucked and bowed sounds
 
-**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X with C 1.00 and B LEV zero unless specified. The [Yamaha HARP, CELLO, and VIOLIN demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html) provide listening targets. The patches model selected traits using the Digitone II controls.
+**Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X with C 1.00 and B LEV zero unless specified. Build the contrasting attacks and tails on your Digitone II using the settings below.
 
 ## 097 — Make a pluck with a fading attack
 
-**Listen.** Use Yamaha’s HARP audio to judge how soon the bright attack gives way to a simpler pitched tail.
+**Listen.** Aim for a bright plucked start that quickly gives way to a simpler pitched tail.
 
 **Reconstruct.** At MIDI 64 set A 3.00, LEV 33, ATK 0, DEC 17, END 0 and ATRG ON. Set AMP ADSR with fast attack, DEC 44, SUS 0 and short release. Hold long enough for the dry tail to finish.
 
@@ -12,15 +12,19 @@
 
 **Apply.** Make an arpeggiated answer with two short notes and one note left to decay beyond the next empty step.
 
+**Optional references.** [Yamaha DX7 timbre demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
 ## 098 — Leave a bright pick edge
 
-**Listen.** Use the DX7 ELECTRIC GUITAR example for the separation between the pick and the held tone. [Yamaha demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+**Listen.** Aim for a bright pick edge with a quieter, smoother pitched body underneath. Hold the note long enough to hear the handoff.
 
 **Reconstruct.** On MIDI 55 set A 2.00, LEV 49, ATK 0, DEC 12 and END 7 with ATRG ON. Use AMP DEC 48 and sustain 24. Compare HARM 0 and a small positive setting. Keep B muted and FDBK off.
 
 **Experiment.** Shorten the gate before decreasing AMP release. Decide which change most clearly creates a muted pluck. Compare a lightly picked note by lowering velocity-to-A-LEV or applying a step lock.
 
 **Apply.** Sequence four notes on two strings’ worth of register, moving one accent from the highest to the lowest note.
+
+**Optional references.** [Yamaha demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
 
 ## 099 — Hear the body resonate after the pluck
 
@@ -34,7 +38,7 @@
 
 ## 100 — Build a bowed onset in stages
 
-**Listen.** Compare the quieter onset and growing brightness of Yamaha’s CELLO example. Listen for which component seems to start first.
+**Listen.** Keep the AMP attack soft and listen for the tone to grow brighter after you can already hear its pitch.
 
 **Reconstruct.** On MIDI 57 use A 1.00, LEV 43, ATK 35 and ATRG OFF. Start with AMP ATK 18, sustain high and modest REL. Hold for two seconds. Adjust A ATK by ear so the color continues developing after sound is audible.
 
@@ -42,9 +46,11 @@
 
 **Apply.** Give a low melody a shorter articulation and a higher answer a longer swell. Leave sustain clear enough for the note to settle.
 
+**Optional references.** [Yamaha DX7 timbre demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
 ## 101 — Add subtle movement to a bowed hold
 
-**Listen.** Find a held note in the [Digitone string study](https://www.youtube.com/watch?v=_E47MDz_iF4&t=681s). Hear the motion after the attack as a separate gesture.
+**Listen.** Hold the bowed patch from 100. Listen for subtle motion after the attack has finished so the sustain feels alive.
 
 **Reconstruct.** Use 100 and add a sine LFO to A LEV with shallow depth and a slow speed. Start in FREE mode. Keep the waveform and pitch fixed during the comparison. Record a held note with the LFO off and on.
 
@@ -52,15 +58,19 @@
 
 **Apply.** Program a chord that keeps moving quietly while a pluck answers it. Give the chord enough time to expose at least one full cycle.
 
+**Optional references.** [Digitone string study](https://www.youtube.com/watch?v=_E47MDz_iF4&t=681s)
+
 ## 102 — Add independent attacks to a string section
 
-**Listen.** Compare a single bowed line and the wider sustained layer in Yamaha’s STRINGS examples. Observe whether the two voices seem to enter together. [Yamaha demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+**Listen.** Compare each branch by itself, then blend them. Listen for the point where the second branch becomes a distinct later entrance.
 
 **Reconstruct.** Use ALGO 2 with C/B1 1.00/1.00, A 1.00 and B2 2.00. At MIDI 60 set A LEV 40 and ATK 26, B LEV 76 and ATK 43. Leave both groups gated and use high AMP sustain. Record X, Y and a slightly X-weighted blend.
 
 **Experiment.** Set both operator attacks to 26 and repeat. Reset to the staggered take and add a little BDEL on a separate copy. Identify when the second timbre feels like another entrance rather than part of one note.
 
 **Apply.** Use the wider blend on a held chord, then harden the entry of a single reply by returning to X alone.
+
+**Optional references.** [Yamaha demonstrations](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
 
 ## 103 — Keep expression through note overlaps
 

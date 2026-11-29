@@ -34,7 +34,7 @@
 
 ## 236 — Scatter a crystal hit into a widening tail
 
-**Listen.** In SOPHIE’s “BIPP,” pick one foreground hit and describe what suggests its material. Compare the exposed attack and overtone of [232](29-acoustic-materials.md#232--let-glass-chimes-overlap-without-losing-shape). [Numbers release](https://nmbrs.bandcamp.com/track/bipp)
+**Listen.** Compare the exposed strike in 232 with the layered version below. Listen for one solid impact followed by scattered fragments.
 
 **Reconstruct.** Use that patch for one dry MIDI 76 strike. On two extra tracks use body LEV 0, NLEV 43, NDEC 17 and 26, BASE 55 and GRAN just beyond the point where individual grains become audible. Pan the noise tracks gently to opposite sides. Place their onsets one and two sixteenths later than the strike at 112 BPM.
 
@@ -42,15 +42,19 @@
 
 **Apply.** Use the spread once as a transition and the dry strike as a recognizable echo of the idea.
 
+**Optional references.** [Numbers release](https://nmbrs.bandcamp.com/track/bipp)
+
 ## 237 — Turn clicks into a mechanical insect
 
-**Listen.** Listen for the diminishing space between hits in Aphex Twin’s “Bucephalus Bouncing Ball.” Compare a steady tick and a flutter where the number of pulses is hard to count. [Warp release](https://aphextwin.bandcamp.com/track/bucephalus-bouncing-ball)
+**Listen.** Compare countable ticks with hits packed close enough to sound like a flutter. Listen for the point where the rhythm becomes texture.
 
 **Reconstruct.** Use [214](27-modern-electronic-percussion.md#214--make-the-briefest-useful-click) with TLEV 34 and add body LEV 22, DEC 10 and MIDI 77. At 106 BPM use brief retrigs on step 6 and again on step 12 with a faster rate. Keep the same hit level on both groups.
 
 **Experiment.** Increase GRAN on a separate weak noise layer instead of speeding up the retrig. Compare rhythmic jitter with timbral jitter.
 
 **Apply.** Place three chirps between steady drums, retaining one group as a repeated signature.
+
+**Optional references.** [Warp release](https://aphextwin.bandcamp.com/track/bucephalus-bouncing-ball)
 
 ## 238 — Put a rush before a hydraulic impact
 

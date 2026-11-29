@@ -4,13 +4,15 @@
 
 ## 017 — Follow two independent paths
 
-**Listen.** Review Elektron’s MIX demonstration. Listen first to each end, then to the change through the middle. [Exploring FM Tone, 3:33](https://www.youtube.com/watch?v=Tzsi-p_Inag&t=213s)
+**Listen.** Hear X and Y separately. At the middle setting, listen for the low body and upper layer together.
 
 **Reconstruct.** Use ALGO 2. Set C and B1 ratios to 1.00, A to 1.00, and B2 to 2.00. Set A LEV 26 and B LEV 70. Keep ATRG and BTRG OFF. Record a note with MIX at −64, then at +63. Write A → C beside X and B2 → B1 beside Y in your notes.
 
 **Experiment.** At X, raise A LEV to 50, then return it to 26. Repeat at Y. Test B LEV in the other direction. This tells you which control will affect each color after you blend them. If Y seems unchanged, compare B LEV 43 and 85, where the B2 level differs substantially.
 
 **Apply.** Program eight identical notes. Use X for the first four and Y for the second four. Change only MIX, then give the Y phrase a rest and see how the same patch starts to sound like two parts.
+
+**Optional references.** [Exploring FM Tone, 3:33](https://www.youtube.com/watch?v=Tzsi-p_Inag&t=213s)
 
 ## 018 — A modulator that also reaches an output
 
@@ -24,7 +26,7 @@
 
 ## 019 — Add modulation to a modulator
 
-**Listen.** Compare a direct oscillator pair with the deeper paths in Floyd Steinberg’s algorithm walkthrough. Listen for the change in complexity when another oscillator is placed upstream. [Routing walkthrough, 4:30](https://www.youtube.com/watch?v=FilDXbQyhpg&t=270s)
+**Listen.** At X, listen for the stage where changing B2 begins to affect the sound. In the parallel pair it feeds only the Y side. In the chain it can reach X through B1 and A.
 
 **Reconstruct.** Use ALGO 4 and MIX at X. The path runs B2 → B1 → A → C, with an additional B1 tap at Y. Set C and A ratios to 1.00, B1 to 2.00, and B2 to 3.00. Keep A LEV 32, comparable AMP gates and B LEV 0 for the first recording. On later takes try B LEV 43, 85 and 112. Leave feedback off. These are positions on the B macro rather than independent operator levels.
 
@@ -32,9 +34,11 @@
 
 **Apply.** Put a simple pair on the first two bars of a held-note phrase. Use the serial patch as a separate preset for the last two bars. Give the more complex sound fewer notes so the spectrum can be heard.
 
+**Optional references.** [Routing walkthrough, 4:30](https://www.youtube.com/watch?v=FilDXbQyhpg&t=270s)
+
 ## 020 — Separate the two ends of the B macro
 
-**Listen.** Use the graph in the manual to predict where B LEV emphasizes B1 or B2. The graph runs B1 up to 43, down toward 85, and back up by 127. B2 starts rising around 43 and remains high from around 85. [Elektron manual, p. 109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=109)
+**Listen.** A B LEV near 43 emphasizes B1 while B2 is still low. As you approach 85, B2 rises and B1 falls. Above 85, B2 stays high and B1 comes back. Use those three landmarks to hear the balance change.
 
 **Reconstruct.** Set ALGO 4, MIX toward X, A LEV 34 and B1/B2 ratios 2.00/3.00. Use a slow, steady series of held notes. Take readings at B LEV 0, 43, 64, 85 and 127. Keep all other controls as in the starting patch. Write down which steps sound more sharply pitched or more diffuse.
 
@@ -42,9 +46,11 @@
 
 **Apply.** Program three accents in one phrase using three of your readings. Order them by audible brightness in your own recordings. Write down the order, which may differ from the knob values.
 
+**Optional references.** [Elektron manual, p. 109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=109)
+
 ## 021 — Send one envelope to several carriers
 
-**Listen.** Use the manual diagram to trace algorithm 3 from A to C, B2 and B1. C and B2 contribute at X, while B1 contributes at Y. Listen to the same envelope applied to these different combinations. [Elektron manual, p. 107](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
+**Listen.** In algorithm 3, trace A to C, B2 and B1. C and B2 reach X and B1 reaches Y. Listen to how the same envelope changes the two taps.
 
 **Reconstruct.** Select ALGO 3. Set C to 1.00, A to 2.00, B1 to 1.00 and B2 to 2.00. Set A LEV 40, ATK 0, DEC 27, END 0 and ATRG ON. Keep feedback at zero and audition X and Y on the same held note. Expect the A envelope to affect both taps.
 
@@ -52,9 +58,11 @@
 
 **Apply.** Use the patch for a question at X and an answer at Y. Give both the same pitch and envelope so the phrase is recognizable. Listen for the extra direct layer rather than treating the endpoints as two different notes.
 
+**Optional references.** [Elektron manual, p. 107](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
+
 ## 022 — Hear a direct tap and an enveloped tap
 
-**Listen.** Find the dotted C-to-X line and the solid B1-to-Y line in algorithm 8. The dotted tap goes around the operator envelope. The solid tap uses it. Both still go through the track AMP section farther downstream. [Elektron manual, p. 107](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
+**Listen.** On algorithm 8, C’s dotted line goes straight to X and B1’s solid line uses the B envelope at Y. With AMP held open, hear whether the selected tap stays present or fades on its own.
 
 **Reconstruct.** Use ALGO 8, C ratio 1.00, B1 ratio 2.00 and B2 ratio 3.00. Keep HARM, FDBK and A LEV at zero. Set B LEV 43, B ATK 0, B DEC 20, B END 0 and BTRG ON. Hold the same note with full AMP sustain at X and then at Y. Listen for the C tone that holds at X and the B1 voice that decays at Y.
 
@@ -62,15 +70,19 @@
 
 **Apply.** Put the held color and short color on the same note sequence. Use note-level MIX locks to introduce the short octave as a syncopation rather than writing a second melodic line.
 
+**Optional references.** [Elektron manual, p. 107](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
+
 ## 023 — Pick a path from a listening target
 
-**Listen.** In Level 42’s second verse, separate the harmonic floor from the short note answers before you try to synthesize either part. [Recording and second-verse listening study](../reference/classic-songs.md#level-42--running-in-the-family-1987)
+**Listen.** Hold a chord and place a short note in its first quiet gap. Listen for the chord to keep supporting the response while the short note gets the foreground.
 
 **Reconstruct.** Make a held pair and a bright pluck in ALGO 2. Follow 017 for the routing. Set A to a short triggered envelope at X, and leave B gated at Y with a softer modulation amount. Match the loudness at each endpoint by ear. This is an original two-color arrangement exercise.
 
 **Experiment.** Try the same role split with ALGO 8. In that algorithm C has a direct X route and B1 has an enveloped Y route. Decide whether you now prefer the long color at X or at Y. Make the choice based on the tone each path can hold while the shorter sound decays.
 
 **Apply.** Make a two-bar chord and response. For a fair comparison, use the same pitches and rhythm with each algorithm. Record which routing made the short answer easiest to hear at a conservative level.
+
+**Optional references.** [Level 42 recording and second-verse study](../reference/classic-songs.md#level-42--running-in-the-family-1987)
 
 ## 024 — Perform a change of foreground
 

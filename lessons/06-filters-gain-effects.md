@@ -4,13 +4,15 @@
 
 ## 041 — Remove partials or change how they are made
 
-**Listen.** In the [FM acid comparison](https://www.youtube.com/watch?v=uYVsS_X17bM&t=322s), follow the change of attack color as the presenter moves from a resonant filter example to a two-sine patch.
+**Listen.** Listen to the bright test patch dry. In the two comparison takes, notice whether the upper edge is filtered away or changes shape as you reduce modulation.
 
 **Reconstruct.** Select MULTI-MODE on FLTR 1 with TYPE at the low-pass endpoint. Set RESO and ENV to 0 and begin with FREQ fully open. Record the shared patch, then lower FREQ until the upper partials are clearly softer. Keep the same gate and move A LEV downward on a copy with the filter open until the two altered notes sound comparably bright. Save the cutoff and LEV used.
 
 **Experiment.** Compare both notes at matched playback level. If you have a spectrum analyzer, compare the first few peaks at the center of the held note. Test an octave higher and check whether either patch changes character faster across the keyboard.
 
 **Apply.** Use one version under a bass and the other above it in an eight-note phrase. Pick where to use the filter for space and where to use modulation depth for a change in tone.
+
+**Optional references.** [FM acid comparison](https://www.youtube.com/watch?v=uYVsS_X17bM&t=322s)
 
 ## 042 — Open a filter in either direction
 

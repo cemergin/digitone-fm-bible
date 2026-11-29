@@ -4,7 +4,7 @@
 
 ## 065 — Electric piano
 
-**Listen.** Compare the electric piano's initial strike and softer sustained color in Ryuichi Sakamoto's “Kodo Kogen (Loess Plateau).” Yamaha identifies the part as FM electric piano. Use the attack-to-tail balance as the model for this exercise. [Yamaha on Sakamoto's FM instruments](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/anecdotes/011.html)
+**Listen.** The target is a brief tine-like strike over a softer held tone. Keep a note down and listen for a crisp front and a rounder middle.
 
 **Reconstruct.** Use MIDI 57 and set RATIO A to 2.00. Set ATRG ON, ATK 0, LEV 46, DEC 31 and END 7. Give AMP a fast attack, a decay that is longer than the bright strike, medium sustain and short release. Hold the note for two beats. A's triggered envelope supplies the changing tine color and the AMP envelope supplies the longer decay.
 
@@ -12,9 +12,11 @@
 
 **Apply.** At 90 BPM, alternate two held chords with short upper-register answers. Use the hardest velocity on a single answer note. If the chord becomes too strident, reduce the velocity depth before changing the whole patch.
 
+**Optional references.** [Yamaha on Sakamoto's FM instruments](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/anecdotes/011.html)
+
 ## 073 — Wooden mallet
 
-**Listen.** Find “MARIMBA” in Yamaha's DX7 sound examples. Focus on the immediate strike and the brief pitched resonance that follows. [Yamaha DX7 sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+**Listen.** Aim for a hard mallet strike with just enough pitched resonance to identify the note before it stops.
 
 **Reconstruct.** Use MIDI 60. Set RATIO A to 3.00, ATRG ON, ATK 0, LEV 24, DEC 15 and END 0. On AMP use a fast attack, zero sustain, and a short decay that remains audible after the A envelope settles. Use a longer gate than the AMP decay. The higher modulator ratio provides the momentary strike around the simpler pitched tail.
 
@@ -22,9 +24,11 @@
 
 **Apply.** Sequence a one-bar ostinato with six notes and turn it into a two-voice round by delaying a copy by two eighth notes. Shorten the two voices independently until their attacks remain distinct.
 
+**Optional references.** [Yamaha DX7 sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
 ## 081 — FM bass with a clean tail
 
-**Listen.** Hear how the bass in Sakamoto's “G.T.” stays recognizable under the arrangement. Listen for the attack separately from the lower sustaining pitch. [Yamaha on the FM bass in “G.T.”](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/anecdotes/011.html)
+**Listen.** Aim for a bass with enough upper edge to mark the start and a lower tone that remains clear after the edge fades.
 
 **Reconstruct.** Start at MIDI 36. Set RATIO A to 1.00, ATK 0, ATRG ON, LEV 43, DEC 20 and END 5. Use full AMP sustain and a short release. Start with one-quarter-note gates at 108 BPM. The short A envelope adds a buzz over a carrier that anchors the low note.
 
@@ -32,15 +36,19 @@
 
 **Apply.** Program a syncopated two-bar riff with notes 36, 43 and 46. Leave a gap after the longest note. Lock one larger LEV accent per bar and use the same DEC for both accents.
 
+**Optional references.** [Yamaha on the FM bass in “G.T.”](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/anecdotes/011.html)
+
 ## 089 — Brass-like swell
 
-**Listen.** Read the brass example in Chowning's paper, then use **Equal ratios** in the [listening lab](../demos/fm-listening-lab.html) to hear how a rising index can imply a crescendo in color. Compare index 0.4 with 2.0. [Chowning, 1973, brass example](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
+**Listen.** Aim for a note that starts plainly and opens into a brass-like tone. The rise should be audible during the held note.
 
 **Reconstruct.** At MIDI 64, use RATIO A 1.00, ATRG OFF, A ATK 35, LEV 46, DEC 30 and END 0. Use an AMP attack faster than A's attack and a short release. Hold for two seconds. The note should get brighter after it becomes audible because the operator attack is slower than the AMP attack.
 
 **Experiment.** Set A ATK to 0 while keeping AMP unchanged. Compare the onset, then restore A ATK 35 and lengthen the AMP attack until both move together. Record both versions at the same level once they settle.
 
 **Apply.** Alternate a sustained brass-like answer with two short notes. Pick note lengths that let the held notes reach the bright stage while the short notes stay softer.
+
+**Optional references.** [Chowning, 1973, brass example](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
 
 ## 113 — FM Tone kick
 

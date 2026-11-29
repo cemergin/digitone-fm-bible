@@ -24,17 +24,19 @@
 
 ## 251 — Give two pulses a shared twelve-step grid
 
-**Listen.** Follow the repeated bell and the surrounding layers in Smithsonian’s Ewe recording. First clap the recurring bell part as heard. The original programmed exercise below explores two regular pulses on a shared grid. [Ewe drummers, singers and dancers, *Agbaja*](https://folkways.si.edu/agbaja-percussions-and-ritual-chants/world/music/track/smithsonian)
+**Listen.** Clap three evenly spaced attacks and tap two against them. Both patterns share a starting point. Hear how each pulse can stay steady while they interleave.
 
 **Reconstruct.** Count twelve equal subdivisions. Clap three attacks on 1, 5 and 9, then tap two attacks on 1 and 7. On the hardware use a 12-step pattern at 96 BPM, the wood hit from [225](29-acoustic-materials.md#225--make-a-dry-pair-of-wooden-claves) on the three and a low drum from 197 on the two. Run at equal scale.
 
 **Experiment.** Remove step 1 from the high part for one pass. Add back the shared start and swap timbres between the two pulse streams. Note which pulse you follow without counting.
 
-**Apply.** Write an original response to the two pulses, keep its start tied to a recognizable point and credit the Ewe recording that prompted the listening study.
+**Apply.** Write an original response to the two pulses and keep its start tied to a recognizable point in the loop.
+
+**Optional references.** [Ewe drummers, singers and dancers, *Agbaja*](https://folkways.si.edu/agbaja-percussions-and-ritual-chants/world/music/track/smithsonian)
 
 ## 252 — Make an Anatolian 9/8-inspired grouping audible
 
-**Listen.** Use the notated 9/8 examples in the Marmara University study and compare with a credited recording in the Folkways Turkey collection. Use the liner notes to identify the performed meter where available. [Marmara University thesis](https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/1E/T0044340.pdf) · [Folkways collection](https://folkways.si.edu/folk-and-traditional-music-of-turkey/islamica-world/album/smithsonian)
+**Listen.** Count nine equal subdivisions aloud as two, two, two, three. Shift the longest group to the beginning and notice how the accents feel different at the same speed.
 
 **Reconstruct.** Sketch 2+2+2+3 in the rhythm lab using nine steps. On Digitone II use a nine-step pattern with 1/2 scale so each trig represents an eighth note at the project tempo. Begin at 105 BPM. Accent steps 1, 3, 5 and 7. Use low 218 hits on 1 and 7, higher answers on 3 and 5 and a quieter pickup on 9.
 
@@ -42,15 +44,19 @@
 
 **Apply.** Join two statements of the first grouping and end with a low stroke on the last group’s start. Count the subdivisions aloud during playback.
 
+**Optional references.** [Marmara University thesis](https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/1E/T0044340.pdf) · [Folkways collection](https://folkways.si.edu/folk-and-traditional-music-of-turkey/islamica-world/album/smithsonian)
+
 ## 253 — Let a continuous shaker hold a cumbia-inspired study together
 
-**Listen.** In [Los Gaiteros de San Jacinto](https://folkways.si.edu/los-gaiteros-de-san-jacinto/un-fuego-de-sangre-pura-from-colombia/latin-world/music/album/smithsonian), follow one repeated subdivision and one low drum response. Write the listening track’s title in your notes.
+**Listen.** Listen for the shaker to hold a steady subdivision while the low and high drum replies change around it.
 
 **Reconstruct.** At 96 BPM start with [224’s two drum voices](28-percussion-traditions.md#224--give-a-cumbia-inspired-pattern-a-low-and-high-drum-articulation). Set [223’s shaker](28-percussion-traditions.md#223--give-a-maraca-like-layer-a-soft-rebound) on eighth notes, alternate NLEV 51 and 33 and keep the low hit on steps 1 and 9. Copy the pattern with a high reply on step 6 in the first half and step 15 in the second.
 
 **Experiment.** Mute the shaker on alternate bars. Compare whether the low/high answer still implies the same pacing. Restore it and adjust only the weaker shaker accents.
 
-**Apply.** Write a four-bar response to the recording’s interplay between steady movement and variable replies. Document the original pattern you programmed.
+**Apply.** Write four bars in which the shaker stays steady and the drum replies vary. Document the original pattern you programmed.
+
+**Optional references.** [Los Gaiteros de San Jacinto](https://folkways.si.edu/los-gaiteros-de-san-jacinto/un-fuego-de-sangre-pura-from-colombia/latin-world/music/album/smithsonian)
 
 ## 254 — Build autonomous variation around a fixed downbeat
 
@@ -82,4 +88,4 @@
 
 **Apply.** Deliver the full piece with four isolated role recordings, the exact pattern and patch settings, and a cue sheet for entrances, variation and ending.
 
-**Chapter assignment.** Finish the drum orchestra in 256 and deliver the mix, dry comparison and settings. Attach one timing study from 251, 252 or 253 with its credits and explain the relationship you applied in your own arrangement.
+**Chapter assignment.** Finish the drum orchestra in 256 and deliver the mix, dry comparison and settings. Attach one timing study from 251, 252 or 253 and explain the rhythmic relationship you used. Credit any optional recordings you consulted.

@@ -34,7 +34,7 @@
 
 ## 036 — Keep two carriers in tune while detuning their modulation
 
-**Listen.** In [ChrisLody’s parallel-stack demonstration](https://www.youtube.com/watch?v=gwkkqzth59Y&t=395s), distinguish moving an entire pair in pitch from moving a modulator within a pair.
+**Listen.** Listen for even transposition when both operators move together. When only the modulator moves, listen for a new edge or beating around a familiar pitch.
 
 **Reconstruct.** Use ALGO 2 with C and B1 at 1.00, A and B2 at 2.00, A LEV 32, B LEV 68, and MIX 0. Play MIDI 57. Record DTUN 0 and 32. On the Digitone II this control offsets A and B2, so both branch modulators can move while their audible carriers retain the same base ratio.
 
@@ -42,15 +42,19 @@
 
 **Apply.** Use a small DTUN value for a held sound and a tighter version for its short rhythmic reply. Pick a setting that keeps the line recognizable when both tracks play.
 
+**Optional references.** [ChrisLody’s parallel-stack demonstration](https://www.youtube.com/watch?v=gwkkqzth59Y&t=395s)
+
 ## 037 — Adapt brightness to note range
 
-**Listen.** Use the [scaling demonstration](https://www.youtube.com/watch?v=dA1bphMfIDs&t=172s) as a comparison for what happens when upper notes receive less modulation.
+**Listen.** Play the low and high notes with key tracking at zero. After raising tracking, compare the high note with its earlier take. Listen especially to its brightness.
 
 **Reconstruct.** Use ALGO 2 at X with C 1.00, A 2.00, A LEV 45, and ATRG OFF. Set all SYN 4 key tracking controls to zero. Record MIDI 36, 48, 60, 72 and 84 with equal gates and velocity. Set SYN 4 KEY TRACK A to a modest positive setting and repeat the same five notes. Increase the value if the upper-register change is difficult to hear.
 
 **Experiment.** Choose the lowest and highest notes that will actually appear in your music. Compare them at equal apparent level before choosing the final A tracking value. Check one additional octave to see where the patch stops behaving as you intend.
 
 **Apply.** Write a phrase that jumps between bass and treble. Use one preset for all of it. Save the numeric tracking setting and a dry before-and-after take.
+
+**Optional references.** [scaling demonstration](https://www.youtube.com/watch?v=dA1bphMfIDs&t=172s)
 
 ## 038 — Compare two different uses of key tracking
 
@@ -64,13 +68,15 @@
 
 ## 039 — Separate note range from playing strength
 
-**Listen.** In [ChrisLody’s velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s), listen for a brightness change at the same pitch. Then replay your low and high takes from 037 at the same recorded velocity.
+**Listen.** Repeat one note at soft and strong velocity. Listen for a change in color at the same pitch. Then replay your low and high takes from 037 at the same velocity.
 
 **Reconstruct.** Use the X patch from 037 with A LEV 34 and choose one moderate SYN 4 A tracking setting. In the preset VELOCITY MOD menu assign SYN 2 A LEV with modest positive depth. In the sequencer, test MIDI 48 and 72 at velocities 55 and 110, for four comparisons. Leave note length and AMP settings identical. [Elektron settings, p. 39](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=39)
 
 **Experiment.** Remove the velocity assignment and repeat. Then restore it and remove SYN 4 tracking. Compare the four conditions as a two-by-two grid. Pick a depth that makes force audible without erasing the differences you wanted between registers.
 
 **Apply.** Program a hard low note and a soft high reply, then invert the velocities. Choose the version that serves the phrase best, and name which part of its contour came from key tracking.
+
+**Optional references.** [ChrisLody’s velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s)
 
 ## 040 — Write a playable register map
 

@@ -34,13 +34,15 @@
 
 ## 244 — Put an acid-like motion on an articulated line
 
-**Listen.** Focus on a moving cutoff accent in the [FM acid comparison](https://www.youtube.com/watch?v=uYVsS_X17bM&t=322s).
+**Listen.** Play a repeated note with one brighter cutoff setting. Listen for an accent that changes color at the same pitch.
 
 **Reconstruct.** Use MIDI 43 with a brighter OP.C waveform, body DEC 42, LEV 75 and SDEP 0. Add MULTI-MODE low-pass with FREQ near 54, RESO 35, ENV +20, ATK 0, short DEC and SUS 0. Keep FLT.T enabled on note trigs. Sequence four MIDI notes and keep A/B MOD at zero.
 
 **Experiment.** Lock FLTR FREQ higher on one trig and change A MOD alone on a copy using an A ratio of 2.00. Record the differences at similar loudness.
 
 **Apply.** Set two accent types against a plain pulse. Leave the sustained note on a lower, less resonant setting.
+
+**Optional references.** [FM acid comparison](https://www.youtube.com/watch?v=uYVsS_X17bM&t=322s)
 
 ## 245 — Give a hollow pluck a melodic job
 

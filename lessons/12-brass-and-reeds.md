@@ -4,13 +4,15 @@
 
 ## 090 — Make a short brass stab
 
-**Listen.** Compare the attack of Yamaha’s BTRUMPET example with the slower bloom in 089. Find the point where the note feels fully formed. [DX7 examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+**Listen.** Compare the quicker attack you build here with the slower bloom in 089. Listen for when each note feels fully formed.
 
 **Reconstruct.** Play MIDI 64 with A 1.00, LEV 48, ATK 6, DEC 20, END 12 and ATRG ON. Set AMP ADSR with a quick attack, sustain 62 and short release. Use an eighth-note gate followed by a longer test gate.
 
 **Experiment.** Set A ATK 0, then 18. Hold AMP settings fixed. Compare which attack remains articulated at a short gate and how much brightness survives on a long note.
 
 **Apply.** Write two chord stabs with a rest after each. Give the second a longer gate to expose the decay of the brighter edge.
+
+**Optional references.** [DX7 examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
 
 ## 091 — Give a held reed a hollow center
 
@@ -24,7 +26,7 @@
 
 ## 092 — Put a breath-like gesture before the sustain
 
-**Listen.** Use Dave Bristow’s account of editing a DX7 breath component to think about the short event that identifies an attack. [Bristow’s workshop](https://www.muzines.co.uk/articles/dave-bristow-on-the-yamaha-dx7/6076)
+**Listen.** Listen for a short breath-like layer that appears ahead of the steady reed tone and disappears while the note continues.
 
 **Reconstruct.** In ALGO 2 set C and B1 to 1.00 and A and B2 to 2.00 and near 1.41 respectively. Set A LEV 22 and ATRG OFF. Set B LEV 84, B DEC 15, B END 0 and BTRG ON. At MIDI 60, move MIX a small amount from X toward Y. This creates a pitched, bright disturbance that decays in timbre. B1’s direct Y tap can still add tone after the disturbance.
 
@@ -32,9 +34,11 @@
 
 **Apply.** Use the blended onset on one isolated low note and retain the quieter X version inside a chord.
 
+**Optional references.** [Bristow’s workshop](https://www.muzines.co.uk/articles/dave-bristow-on-the-yamaha-dx7/6076)
+
 ## 093 — Let velocity change brass color
 
-**Listen.** Compare a quiet onset and a bright one at the same pitch. Use the [velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s) to separate louder playing from more modulation.
+**Listen.** Play the same note with two velocities. Compare how much harder the strike sounds and how much louder the held body becomes.
 
 **Reconstruct.** Use 090 with A LEV reduced to 28. In the preset VELOCITY MOD menu assign A LEV a modest positive depth. Sequence MIDI 65 at velocities 50, 80 and 110 with equal gates and AMP settings.
 
@@ -42,15 +46,19 @@
 
 **Apply.** Make a repeated-note brass phrase with one soft lead-in, one accent and one return to the soft tone.
 
+**Optional references.** [velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s)
+
 ## 094 — Build a wider section from two pitches in unison
 
-**Listen.** Follow the separate brass and bass roles in Howard Jones’s [documented DX7 recording](../reference/fm-history-and-patches.md#pop-film-and-club-music). Hear how long the brass needs to hold before it takes the foreground.
+**Listen.** Give the low and high branches different amounts of space. Listen for the hold length that lets the upper one take the foreground.
 
 **Reconstruct.** Use ALGO 2 with C/B1 1.00/1.00 and A/B2 1.00/2.00. Set A LEV 37, B LEV 72, both gated, and blend a little Y into X. Start at MIDI 62. Compare DTUN 0 and a low-to-moderate setting, which offsets A and B2. On a two-track alternative, use one stable patch and one gently detuned whole voice panned slightly away.
 
 **Experiment.** Compare the two approaches in mono. Note whether the right kind of motion comes from altered modulation ratios or from two voice layers at slightly different pitches.
 
 **Apply.** Put the more stable version under a melody and expose the wider one alone at a phrase boundary.
+
+**Optional references.** [documented DX7 recording](../reference/fm-history-and-patches.md#pop-film-and-club-music)
 
 ## 095 — Separate a spectral swell from a filter sweep
 

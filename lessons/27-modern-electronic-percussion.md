@@ -14,13 +14,15 @@
 
 ## 210 — Turn a long sub kick into a tuned bass
 
-**Listen.** In a long decay, identify the point where a tuner can settle on the note. [Roland’s discussion of the 808 in hip-hop](https://articles.roland.com/retracing-the-roland-sound-in-hip-hop/)
+**Listen.** Listen past the pitch drop until the low tail settles. Use that part to compare your programmed notes with a tuner or a matching sine.
 
 **Reconstruct.** Begin with [201](iv-fm-drum-pilot.md#201--deep-sub-kick) at MIDI 36. Use SDEP 14, STIM 10, DEC 70 and no noise. Check the steady tail against the source MIDI note, then program MIDI 36, 43, 39 and 36 over four bars.
 
 **Experiment.** Shorten DEC on a note that overlaps the next entrance. Compare the original and edited bass against a quiet short kick. Keep the long tail’s pitch fixed as you change its duration.
 
 **Apply.** Use a long anchor at the phrase start and a short pitched answer under a syncopated drum.
+
+**Optional references.** [Roland’s discussion of the 808 in hip-hop](https://articles.roland.com/retracing-the-roland-sound-in-hip-hop/)
 
 ## 211 — Make a fast kick keep space for the next beat
 
@@ -74,12 +76,14 @@
 
 ## 216 — Fracture a cymbal with rate reduction
 
-**Listen.** Identify which part of a cymbal sound continues after the first strike. [Gordon Reid’s cymbal synthesis](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
+**Listen.** Listen past the first strike to the continuing cymbal ring. Compare that tail again when you add rate reduction.
 
 **Reconstruct.** Begin with [205](iv-fm-drum-pilot.md#205--metallic-hi-hat), set NDEC 48 and body DEC 24, and record the longer version. On a copy set FX SRR to a moderate amount and use SR.RT POST. Keep FX OVER zero.
 
 **Experiment.** Compare SR.RT PRE and POST with a narrow low-pass setting and the same FX value. Note which creates the more conspicuous pitched artifacts and where they appear in the tail.
 
 **Apply.** Use the broken cymbal as the final beat of a groove with mostly clean hits.
+
+**Optional references.** [Gordon Reid’s cymbal synthesis](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
 
 **Chapter assignment.** Record an eight-bar groove around one treated hit and a matched version with that treatment bypassed. Provide the dry patch settings, control values and routing that distinguish them.

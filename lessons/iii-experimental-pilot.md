@@ -4,13 +4,15 @@
 
 ## 129 — A drone with an audible center
 
-**Listen.** In the first minutes of John Chowning's *Stria*, listen for tones that seem stationary while other pitches rise out of the texture. This exercise borrows that foreground/background relationship. [IRCAM recording](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
+**Listen.** Hold one low tone still, then add a higher moving layer. The low tone should remain easy to follow while the upper sound changes.
 
 **Reconstruct.** Use two tracks playing MIDI 45. On the first, leave A LEV at 0 and give AMP a slow attack and full sustain. On the second, use RATIO A near 1.62, A LEV 32, ATRG OFF and slow AMP attack. Set MOD LFO 1 to sine, FREE, SPD 8, MULT ×1 in the tempo-relative group, FADE 0 and DEST SYN 2 A LEV. Start DEP near +10, then adjust SPD until a cycle lasts several seconds. Keep the moving track below the steady one.
 
 **Experiment.** Solo the moving track and compare depths 0 and +10. Unsolo it, then transpose it up 12 semitones. Identify the note or partial your ear uses as an anchor in each version.
 
 **Apply.** Record 32 seconds with an entry, a period of apparent stillness, and a fade. Keep the steady voice audible through all three stages. Use an external sustained MIDI note or retrigger the gate only as necessary for the recording.
+
+**Optional references.** [IRCAM recording](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
 
 ## 137 — Glass strike and glass haze
 
@@ -34,13 +36,15 @@
 
 ## 153 — An atmosphere with independent motion
 
-**Listen.** In *Stria*, identify a passage where the sound seems to move in more than one way at once. Describe pitch density and apparent position separately. [IRCAM recording](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
+**Listen.** Listen to cutoff motion and left-right motion separately before combining them. Try following the brightness without tracking position, then switch.
 
 **Reconstruct.** Use the haze from 137. Choose a low-pass filter with resonance and envelope depth at zero, then set cutoff so it gently darkens the held patch. Assign LFO 1 to filter frequency and LFO 2 to AMP pan. Use sine waves, FREE mode and FADE 0. Start at SPD values 8 and 13 with the same tempo-relative MULT ×1. Use small depths near +8 for cutoff and +12 for pan, reducing either if the center of the sound disappears.
 
 **Experiment.** Listen with each depth at zero in turn. Restore both and set the two SPD values equal to compare synchronized and drifting movement. Adjust the faster LFO until the movement is audible on speakers without making the sustained chord hard to follow.
 
 **Apply.** Make two 16-second passes with the same chord. In the first, let cutoff carry the motion. In the second, fade that motion down while letting pan move. Join the two passes on a held chord.
+
+**Optional references.** [IRCAM recording](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
 
 ## 185 — A motif that changes on each repeat
 
@@ -54,10 +58,12 @@
 
 ## 192 — Score an entrance, a scene and an ending
 
-**Listen.** In a 45-second excerpt of *Stria*, mark the first change of texture you can point to by time. Describe what moved first, such as a new register, more activity, or silence. [IRCAM recording](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
+**Listen.** Play your opening, middle and ending without looking at your cue sheet. Mark the first moment you hear a texture change and name the cue that makes it clear.
 
 **Reconstruct.** At 80 BPM use three four-bar sections. In the first, introduce the steady voice from 129 on MIDI 45. In the second, keep that note and bring in the mechanical gesture from 145 on occasional offbeats. In the third, reduce the mechanical pattern to a single event, then let the glass haze from 137 enter and fade. For the Chapter 24 assignment, add the four trigs from 185 on a separate quiet track in bars 5–8, at this scene’s tempo. Start its first pattern cycle at bar 5 and mute the track at bar 9. Use three patterns or record separate passes into a recorder. Leave the final beat empty and capture the decay.
 
 **Experiment.** Print one version with the entrance of the mechanical sound moved two beats earlier. Compare the versions with the same patch settings and loudness. Mark the first moment the listener can tell a new section has started.
 
 **Apply.** Export the 36-second dry arrangement. If you added 185, record a second dry take with the same arrangement and probability settings. Log which optional trigs actually fired in each recording. Export a separate pass if you want to compare sends. Include an event list with section boundaries and patch IDs. Play the dry take for someone who has not seen the list, then compare the transitions they heard with the ones you intended.
+
+**Optional references.** [IRCAM recording](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)

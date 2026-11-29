@@ -4,7 +4,7 @@
 
 ## 009 — Feedback as a waveform control
 
-**Listen.** In Elektron's FM Tone walkthrough, listen for the change from a clear pitch to a brighter edge as feedback rises. Lower the track level before auditioning the upper part of the control's range. [Exploring FM Tone](https://www.youtube.com/watch?v=Tzsi-p_Inag)
+**Listen.** Start at zero feedback. Listen for the clear pitch to acquire a rougher edge as you turn FDBK up. Lower your monitoring level before trying the upper part of the range.
 
 **Reconstruct.** Use MIDI 57. Keep HARM and DTUN at zero. Set A LEV and B LEV to 45 and both envelopes to gated. With ALGO 2, inspect the small loop on the algorithm diagram to identify the operator receiving feedback. Sweep FDBK between 0, 24 and 55 at the X endpoint, then repeat at Y. Keep the endpoint where the change is most audible. You are hearing how recirculating an oscillator's output changes its waveform or the signal it uses to modulate the next operator. [Elektron OS 1.12 manual, Appendix A.2.1 and B.2](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
@@ -12,9 +12,11 @@
 
 **Apply.** Make an eight-bar hook with three feedback settings. Establish the clean note, introduce a brighter accent on the last step of alternate bars, then use the roughest setting once before returning to the clean note. Leave overdrive at zero and decide whether the feedback accent reads at the same apparent loudness as the clean one.
 
+**Optional references.** [Exploring FM Tone](https://www.youtube.com/watch?v=Tzsi-p_Inag)
+
 ## 010 — Hear a carrier before and after HARM
 
-**Listen.** Play Chapter 1's sine. Then compare the same dry note with lower and higher settings on the negative side of HARM. Listen for upper tones above the same fundamental. Elektron's FM Tone appendix describes HARM as a way to add partials to the operator waveform. [Elektron OS 1.12 manual, Appendix B.6](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+**Listen.** Play Chapter 1’s clean sine. Compare it with a negative HARM setting and listen for upper tones above the same fundamental.
 
 **Reconstruct.** Start from Chapter 1's patch and play MIDI 57. Keep A LEV, B LEV and FDBK at zero. At the X endpoint compare HARM 0, −5 and −12. If you use a spectrum analyzer, capture the middle of each held take. Mark the number of clear partials you can see below 2 kHz.
 
@@ -22,15 +24,19 @@
 
 **Apply.** Make a restrained two-bar lead. Keep the carrier pure for bar one and lock one negative HARM setting on bar two's last note. Balance the accent by ear using the track or trig level if needed.
 
+**Optional references.** [Elektron OS 1.12 manual, Appendix B.6](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+
 ## 011 — Change the waveform of the modulator
 
-**Listen.** At 13:32, Venus Theory moves from tuning the oscillator pair to changing the waveform used for modulation. Focus on which qualities change at the same pitch. [Waveform comparison](https://www.youtube.com/watch?v=wqc8rZnzTVI&t=812s)
+**Listen.** Keep the note and ratio fixed. As you raise positive HARM, listen for a change in the buzz or grain around the note.
 
 **Reconstruct.** At ALGO 2 and MIX fully at X, play MIDI 57. Keep RATIO C at 1.00 and RATIO A at 2.00. Set A LEV to 25, ATRG OFF, B LEV to zero and FDBK to zero. Compare HARM 0, +5 and +12 while holding each note. Only A modulates the audible C path in this setup. Positive HARM can also affect B1 in other routings.
 
 **Experiment.** Return HARM to 0 and adjust A LEV by ear until the note feels about as bright as one of your positive-HARM takes. Keep both recordings. See whether the sustained pitches, overtone balance and roughness tell you which one used the changed waveform.
 
 **Apply.** Save a clean version and a colored version of a one-note rhythmic response. Place them on alternating bars and restrict their lengths to one beat. Use the quieter setting that still reads clearly.
+
+**Optional references.** [Waveform comparison](https://www.youtube.com/watch?v=wqc8rZnzTVI&t=812s)
 
 ## 012 — Feedback before a short envelope
 
@@ -44,13 +50,15 @@
 
 ## 013 — Compare source feedback with overdrive
 
-**Listen.** A feedback change occurs inside the oscillator algorithm. Track overdrive acts on the audio after the synth source, with selectable routing around the filter. Listen for where each change is most audible in the attack and sustain. [Elektron OS 1.12 manual, FX parameters and Appendix B](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+**Listen.** Compare roughness at the attack and in the held part of the note. Feedback changes the oscillator signal, while overdrive affects the track signal downstream.
 
 **Reconstruct.** Keep the patch, endpoint and note from 009. Pick a modest A or B modulation level that gives enough upper partials to hear both processes. Make a dry reference with FDBK and overdrive at zero. Record one take with FDBK at 35 and overdrive at zero. Then return FDBK to zero and raise track overdrive gradually to a clearly audible setting. Leave the filter open for this comparison.
 
 **Experiment.** Level-match the recordings. Reduce the low-pass cutoff and compare both again. For the overdrive take, change its routing around the filter and record the result. Check whether the quiet gaps, attack and tail change independently.
 
 **Apply.** Use one process for the basic bass sound and the other for a short timbral turn. Record them at the same overall level and decide which change still reads under a drum track.
+
+**Optional references.** [Elektron OS 1.12 manual, FX parameters and Appendix B](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
 ## 014 — A louder attack or a brighter attack
 
@@ -64,13 +72,15 @@
 
 ## 015 — Oscillator phase and retriggered attacks
 
-**Listen.** Compare eight repeated notes at the same pitch, gate and velocity. Listen to the first instant of each hit. A phase reset sets the operator’s starting angle at the trig, which can change how repeatable a synthesized attack feels. [Elektron OS 1.12 manual, PHRT in Appendix A.2.1](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+**Listen.** Play eight notes at the same pitch, gate and velocity. Listen to the first instant of each hit. A phase reset changes the oscillator’s starting angle at each trig.
 
 **Reconstruct.** Use ALGO 2 at X, MIDI 48 and RATIO A 2.00. Set A ATK 0, DEC 18, LEV 44 and END 0, then switch ATRG and ARST ON. Use the same short AMP settings throughout. Give the note a complete release before the next trig, and record eight hits at PHRT ALL and eight with PHRT OFF. Use the same level and set FDBK and HARM to zero.
 
 **Experiment.** Compare PHRT C to PHRT ALL, then set PHRT ALL and change ARST alone. The latter comparison is most revealing with close notes whose operator envelopes can overlap. If voices alternate or the hit origin is hard to see, repeat the test on a single track and check the start of the dry waveforms.
 
 **Apply.** Use the more consistent attack on a short pitched percussion rhythm. Try the alternate phase behavior on a separate copy of the pattern. Write down which one you would keep for a pulse and which for a texture.
+
+**Optional references.** [Elektron OS 1.12 manual, PHRT in Appendix A.2.1](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
 ## 016 — Arrange three brightness controls
 

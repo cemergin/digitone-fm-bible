@@ -4,7 +4,7 @@
 
 ## 114 — Make a pitched tom from an envelope
 
-**Listen.** On the FM Tone kick, follow the short bright attack and the pitch that remains once it fades. Compare that with a more clearly pitched drum. [Reid’s pitched percussion study](https://www.soundonsound.com/techniques/synthesizing-percussion)
+**Listen.** Hear the short attack of the FM Tone kick, then follow the pitch that remains. Keep the new drum ringing long enough to hear a clearer note.
 
 **Reconstruct.** At MIDI 45 use ALGO 2 X, C 1.00, A near 1.41, LEV 30, A DEC 15, END 0 and ATRG ON. Set AMP DEC 45. Record an exposed note and compare the same settings at MIDI 52.
 
@@ -12,9 +12,11 @@
 
 **Apply.** Use MIDI 45 and 52 as low and high answers to the kick in 113. Alter decay on only the lower hit.
 
+**Optional references.** [Reid’s pitched percussion study](https://www.soundonsound.com/techniques/synthesizing-percussion)
+
 ## 115 — Make a bright closed hat
 
-**Listen.** Use Reid’s [cymbal work](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals) to hear the contrast between a pitched ring and a more diffuse metallic edge.
+**Listen.** Listen for a pitched ring and a wider metallic edge. Change the decay so you can tell which part lingers after the hit.
 
 **Reconstruct.** On ALGO 2 at Y use B1 around 2.00, B2 around 5.00 and B LEV 85. Set B DEC 15, END 0 and BTRG ON. Play MIDI 76 with AMP DEC 16. Keep FDBK at zero first, then increase it slightly to change the B2 modulation source. Remove excess low energy with the base-width filter if needed.
 
@@ -22,15 +24,19 @@
 
 **Apply.** Add one open accent by extending only AMP decay on an offbeat. Keep the other trigs short.
 
+**Optional references.** [cymbal work](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
+
 ## 116 — Add a feedback branch to a snare-like hit
 
-**Listen.** In the [snare synthesis reading](https://www.soundonsound.com/techniques/practical-snare-drum-synthesis), separate the pitched body and the rougher component in the attack.
+**Listen.** Listen for the low pitched body first. Then bring in the rough attack and check whether both parts remain distinguishable.
 
 **Reconstruct.** On track one use ALGO 2 X at MIDI 48, A 1.00, LEV 18, DEC 12, END 0, ATRG ON and AMP DEC 28. On track two use ALGO 1 X at MIDI 72 with A 3.00, LEV 40, DEC 11 and ATRG ON. Keep its B LEV zero. Increase SYN 1 FDBK cautiously to roughen the A branch, and shorten the second track’s AMP DEC to about 15.
 
 **Experiment.** Audition the two tracks separately. Bring the upper track in at a low level and compare a version with zero feedback at the same overall level. This patch uses a rough oscillator branch to fill an attack role.
 
 **Apply.** Align both tracks on one backbeat. Move the upper sound slightly later on a second backbeat and compare the resulting articulation.
+
+**Optional references.** [snare synthesis reading](https://www.soundonsound.com/techniques/practical-snare-drum-synthesis)
 
 ## 117 — Add a hard stick-like transient
 
@@ -44,13 +50,15 @@
 
 ## 118 — Hear two pitches as one metallic hit
 
-**Listen.** In the [TR-808 sound guide](https://www.roland.com/global/promos/roland_tr-808/), hear the cowbell as a short electronic accent with an identifiable pitch relationship.
+**Listen.** Hear the individual pitches, then the combined bright accent. Aim for a single cowbell-like strike with a recognizable interval inside it.
 
 **Reconstruct.** Use ALGO 2 with one carrier at C 1.00 and the other at a nearby independent B1 ratio, such as 1.50. Play MIDI 64. Keep A LEV and B LEV at zero for the first comparison so each direct carrier tap is plain. Set AMP DEC 20 and compare X, Y and center. Add A 2.00 and A LEV 18 on a second take.
 
 **Experiment.** Change B1 to the closest available ratio just above or below 1.50. Match output level and compare the blend for pitch stability and beating.
 
 **Apply.** Use the dry accent on the longest gap in a kick-and-hat pattern. Move it off the grid once and keep the comparison.
+
+**Optional references.** [TR-808 sound guide](https://www.roland.com/global/promos/roland_tr-808/)
 
 ## 119 — Compare FM Tone with FM Drum on the same rhythmic role
 

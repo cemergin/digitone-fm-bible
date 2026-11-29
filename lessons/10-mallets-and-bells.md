@@ -4,7 +4,7 @@
 
 ## 074 — Strike bright and decay dark
 
-**Listen.** Compare a mallet that becomes dull quickly and a longer metal strike. Use the [DX7 MARIMBA and VIBE sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html) as cues.
+**Listen.** Compare the wooden mallet from 073 with a longer decay. Listen for the point where a dry strike takes on a metallic ring.
 
 **Reconstruct.** On MIDI 65 set A 3.00, LEV 32, ATK 0, DEC 12, END 0 and ATRG ON. Use AMP ADSR, ATK 1, DEC 45, SUS 0 and a gate long enough for the note to fade. Record before changing the ratio.
 
@@ -12,15 +12,19 @@
 
 **Apply.** Put the shortest bright attack on a sixteenth-note reply and the longer one in a phrase-ending gap.
 
+**Optional references.** [DX7 MARIMBA and VIBE sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
 ## 075 — Keep a low fundamental under a bell strike
 
-**Listen.** In the [Dexed bell demonstration](https://www.youtube.com/watch?v=u9nuZvxukNI&t=616s), listen for the ringing component that outlasts the strike.
+**Listen.** Follow the two parts of the bell you build below. The strike identifies the hit, then a more stable pitch keeps ringing.
 
 **Reconstruct.** In ALGO 2 set C/B1 1.00/2.00, A near 1.41, and B2 3.00. Use A LEV 42, DEC 22, END 0 and ATRG ON. Set B LEV around 74, B DEC 55, END 13 and BTRG ON. Use a sustained AMP gate with enough release for both branches, then audition X, Y and center.
 
 **Experiment.** Compare the same blend at MIDI 48 and 72. Shorten B DEC if the high ring masks the return of the next note. Use the X-only take as your pitch reference.
 
 **Apply.** Give a low center note a traceable octave ring. Leave a full beat after it on the first pass and a shorter gap on the second.
+
+**Optional references.** [Dexed bell demonstration](https://www.youtube.com/watch?v=u9nuZvxukNI&t=616s)
 
 ## 076 — Use an inharmonic ratio without losing the phrase
 
@@ -34,7 +38,7 @@
 
 ## 077 — Make a pitched metal bar from two decay lengths
 
-**Listen.** Compare a short strike and a higher resonance in an instrument demonstration. Use Yamaha’s STEEL DRUM I or II example as a tone reference. [DX7 sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+**Listen.** Listen for a short bright strike and a higher ring that hangs over it. The strike should still feel like part of the note.
 
 **Reconstruct.** In ALGO 2 set C/B1 1.00/2.00 and A/B2 2.00/3.00. Set A LEV 32, DEC 18, END 0 and ATRG ON. Set B LEV 70, DEC 42, END 4 and BTRG ON. Hold MIDI 62 with a longer AMP decay that ends in zero sustain. Mix a small amount of Y into X.
 
@@ -42,15 +46,19 @@
 
 **Apply.** Write a three-note figure ending on a longer held note. Pick a balance that keeps the note recognizable after the upper response fades.
 
+**Optional references.** [DX7 sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
+
 ## 078 — Give a struck tone an apparent change of material
 
-**Listen.** Hear one brief attack over two different rings. Use [Farnell’s sound-by-analysis approach](../reference/academic-and-cinematic.md#percussion-and-material-sound) to decide which audible feature to change.
+**Listen.** Keep the strike the same while you make two different rings. Decide which ring would make the sound feel wooden or metallic.
 
 **Reconstruct.** Set MIDI 60, ALGO 2 X, A near 1.41, LEV 38, DEC 14, END 0 and ATRG ON. Keep a short AMP attack and a longer silent-ending decay. Duplicate the patch and replace the open filter with COMB−. Start with low filter feedback and tune FREQ for an audible hollow ring.
 
 **Experiment.** Compare the open and comb-filtered sounds at matched level, then alter only the COMB FREQ. Record the filter machine and its display value. Keep the synth feedback at zero.
 
 **Apply.** Alternate a dry strike and a resonant answer on the same MIDI note. Use negative space to let the altered ring finish once.
+
+**Optional references.** [Farnell’s sound-by-analysis approach](../reference/academic-and-cinematic.md#percussion-and-material-sound)
 
 ## 079 — Put two mallets in a stereo round
 

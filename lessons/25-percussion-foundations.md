@@ -14,13 +14,15 @@
 
 ## 194 — Build a click and a body separately
 
-**Listen.** Focus on the first few milliseconds of an electronic drum and then on the last audible sound. Treat these as two layers with different jobs. [FM Drum walkthrough](https://www.youtube.com/watch?v=Tpt5ucR32-w)
+**Listen.** Compare the first instant of the kick with what is left near the end. The opening click should be identifiable without hiding the pitched body.
 
 **Reconstruct.** Start from 193 with SDEP 18, STIM 13 and body DEC 41. Set NLEV to 0, NDEC 20, BASE 0 and WDTH fully open. Use TRAN to choose a short, click-like transient. Record TLEV 0, 20 and 45. Then set body LEV to 0 briefly so you can hear the chosen transient alone.
 
 **Experiment.** Restore the matched body level. Raise BASE until the click thins or changes texture and compare it with the unfiltered click at similar level. Keep the body controls fixed.
 
 **Apply.** Give a kick a quiet click by default. Lock a brighter or louder transient onto one accented trig and listen to both with the rest of the pattern.
+
+**Optional references.** [FM Drum walkthrough](https://www.youtube.com/watch?v=Tpt5ucR32-w)
 
 ## 195 — Shape a noise burst
 
@@ -44,13 +46,15 @@
 
 ## 197 — Suggest a hollow membrane
 
-**Listen.** In [Ibi Malik’s doum demonstration](https://darbuka.org/play/the-doum/), follow the low resonant stroke and describe how much high-frequency sound accompanies it. Use the observation as a starting point for an original membrane sound.
+**Listen.** Aim for a low, hollow stroke with a short, quiet edge. Listen for how long the body stays clear after the rough part fades.
 
 **Reconstruct.** Set MIDI 43, C sine, STIM 18, SDEP 10, body HOLD 0, DEC 45 and LEV 90. Keep B MOD 0 and use A RATIO near 1.41, A MOD 20, A DEC 20 and END 0. Leave TLEV and NLEV at 0. Compare with the same patch at A MOD 0.
 
 **Experiment.** Restore A MOD 20 and compare body DEC 26 and 53. Then add a little noise with NLEV near 12 and short NDEC. Keep noise low enough that you can still hear the body’s pitch come forward.
 
 **Apply.** Put one strongly pitched stroke on a downbeat and the shorter version in an answering position. Keep the register fixed for the first pass and vary only body decay.
+
+**Optional references.** [Ibi Malik’s doum demonstration](https://darbuka.org/play/the-doum/)
 
 ## 198 — Make an attack repeat
 

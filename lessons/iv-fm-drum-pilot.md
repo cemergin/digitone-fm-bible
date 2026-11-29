@@ -16,7 +16,7 @@ Use Algorithm 1 throughout these four pilot exercises. When a recipe first raise
 
 ## 201 — Deep sub kick
 
-**Listen.** Find the bass drum in Roland's TR-808 reference. Listen for the low, ringing tail after the attack. This patch studies that audible shape using a pitch-swept FM Drum body. [Roland TR-808 story](https://www.roland.com/global/promos/roland_tr-808/)
+**Listen.** Listen past the quick pitch drop. The finish should be a low ring that you can hum or check with a tuner.
 
 **Reconstruct.** Restore the starting patch. Trigger a low note around MIDI 33 (55 Hz) with TUNE centered. Set body DEC 58. Briefly compare SDEP 0 and 32 at STIM 16. Keep noise and transient muted. If necessary, confirm the tail pitch with a tuner during a long-decay audition, then restore the intended decay.
 
@@ -24,9 +24,11 @@ Use Algorithm 1 throughout these four pilot exercises. When a recipe first raise
 
 **Apply.** Lay down quarter-note kicks at 115 BPM. Shorten DEC until the next hit has space. Put a long-decay variant on the last kick of every fourth bar.
 
+**Optional references.** [Roland TR-808 story](https://www.roland.com/global/promos/roland_tr-808/)
+
 ## 205 — Metallic hi-hat
 
-**Listen.** Compare the attack and tail of the open and closed hi-hat in Roland's reference. Listen for brightness and how quickly that brightness dies away. [Roland TR-808 story](https://www.roland.com/global/promos/roland_tr-808/)
+**Listen.** Compare a tight bright tick with a similar hit that stays open longer. Listen for the tail to change more than the initial brightness.
 
 **Reconstruct.** Start from the shared patch and audition a high note around MIDI 84. Keep the sweep off. On SYN 2 set A RATIO near 1.41, MOD 46 and DEC 18. Set body DEC 14 and LEV 40. Raise SYN 4 NLEV to 60 and set NDEC 12. Try BASE 55 with WDTH 65, then move BASE upward until the low hiss recedes. Keep TLEV at zero during the comparison.
 
@@ -34,9 +36,11 @@ Use Algorithm 1 throughout these four pilot exercises. When a recipe first raise
 
 **Apply.** Program eight straight eighth notes. Lock a longer NDEC on the last offbeat. If the body rings through too long, shorten body DEC independently to keep the open effect concentrated in the noise.
 
+**Optional references.** [Roland TR-808 story](https://www.roland.com/global/promos/roland_tr-808/)
+
 ## 217 — Darbuka-inspired dum and tek
 
-**Listen.** Compare the low center stroke and the bright near-rim stroke in Ibi Malik's demonstrations. On each stroke, listen for bass resonance, attack brightness and how long the resonance stays audible. [The Doum](https://darbuka.org/play/the-doum/) · [The Tek](https://darbuka.org/play/the-tek/)
+**Listen.** Compare two dry strokes. The low dum should ring longer. The higher tek should have a sharper attack and a shorter body.
 
 **Reconstruct.** For a dum-like stroke, start at MIDI 43 (98 Hz), set SDEP 12, body DEC 46, body LEV 92, NDEC 14 and NLEV 14. For a tek-like stroke, use MIDI 55 (196 Hz), SDEP 4, body DEC 18 and LEV 55, A RATIO near 1.41, A MOD 35 and A DEC 14. Raise NLEV to 40, set NDEC 12, and move BASE toward 52. Start with TLEV off. Try a small amount of a short transient only if the tek needs a clearer edge.
 
@@ -44,14 +48,18 @@ Use Algorithm 1 throughout these four pilot exercises. When a recipe first raise
 
 **Apply.** Set pattern length to nine steps and speed to 1/2X so each step represents one eighth note. Count the steps as 2+2+2+3. Begin with dum on eighths 1 and 7, and tek on eighths 3, 5 and 9. Use separate tracks for an initial A/B, or parameter-lock the different settings on one track. Explore one accent variation per repeat.
 
+**Optional references.** [The Doum](https://darbuka.org/play/the-doum/) · [The Tek](https://darbuka.org/play/the-tek/)
+
 ## 239 — Particle snare
 
-**Listen.** Use the noise grain section of Elektron's walkthrough. Focus on the transition from smooth hiss to individually audible particles. [Exploring FM Drum](https://www.youtube.com/watch?v=Tpt5ucR32-w)
+**Listen.** Start with smooth noise and turn GRAN until you can pick out individual particles. Notice the point where the tail stops sounding like an even hiss.
 
 **Reconstruct.** Start from the shared patch. Use MIDI 55 with body LEV 34 and body DEC 18. Raise NLEV to 84, NDEC to 40, and BASE to 35 while keeping WDTH open. Sweep GRAN from the smooth end until the particles pull apart. Record the displayed value where this happens. Keep NRM OFF during that comparison.
 
 **Experiment.** Play eight identical hits with NRST ON and eight with it OFF. Focus on the grain timing within the tail. Then switch NRM ON in both versions and audition notes an octave apart. Keep NLEV and body LEV fixed so the changing texture stays easy to hear.
 
 **Apply.** Use the repeatable setting as an anchor on beats 2 and 4. Put an alternate GRAN setting and a longer NDEC at the end of every second bar. Judge the difference after the kick and hat are playing.
+
+**Optional references.** [Exploring FM Drum](https://www.youtube.com/watch?v=Tpt5ucR32-w)
 
 **Lab assignment.** Record an eight-bar pattern with the kick, hat, both hand-drum articulations and the particle snare. In bars 1–4, keep most hits dry and consistent. In bars 5–8, vary only two controls with parameter locks. Let a listener identify where the arrangement changes before you tell them which controls moved.

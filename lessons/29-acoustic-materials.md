@@ -24,7 +24,7 @@
 
 ## 227 — Give a wooden slit drum two related pitches
 
-**Listen.** Explore the description of the Mbembe ikoro to see how a wooden sound body can be struck at different points. For the experiment, listen to the wood patches from this chapter. [Metropolitan Museum Journal](https://resources.metmuseum.org/resources/metpublications/pdf/The_Metropolitan_Museum_Journal_v_48_2013.pdf)
+**Listen.** Compare two strikes from the wood patch below. Listen for the same sense of material as the pitch changes.
 
 **Reconstruct.** Use MIDI 47 and 52 with SDEP 0, body DEC 32 and LEV 84. Set A ratio 2.00, MOD 21, DEC 14 and END 2. Keep the noise branch muted and strike the two pitches with the same gate.
 
@@ -32,9 +32,11 @@
 
 **Apply.** Put the two pitches in a dry call-and-response with an intentional empty beat.
 
+**Optional references.** [Metropolitan Museum Journal](https://resources.metmuseum.org/resources/metpublications/pdf/The_Metropolitan_Museum_Journal_v_48_2013.pdf)
+
 ## 228 — Give a steel-pan-like tone a bright early ring
 
-**Listen.** Examine the Met’s Trinidadian steel drums, then pick a steel-pan recording from the Folkways collection and listen for a clear melody under the bright strike. [Met object record](https://www.metmuseum.org/art/collection/search/503798) · [Folkways recordings](https://folkways.si.edu/new-york-city-global-beat-of-the-boroughs/world/music/album/smithsonian)
+**Listen.** Listen for a clear melodic pitch under the bright metal strike. The bright layer should recede before it competes with the next note.
 
 **Reconstruct.** At MIDI 67 set body DEC 42, LEV 84 and SDEP 0. Use A ratio 2.00, MOD 34, DEC 18 and END 6. Use a second FM Drum track at MIDI 79 with body DEC 21 and LEV 29, no sweep or modulation. Align the attacks and keep noise muted.
 
@@ -42,9 +44,11 @@
 
 **Apply.** Write an original four-note melody. Transpose the upper attack layer with it and lower its level for the quieter notes.
 
+**Optional references.** [Met object record](https://www.metmuseum.org/art/collection/search/503798) · [Folkways recordings](https://folkways.si.edu/new-york-city-global-beat-of-the-boroughs/world/music/album/smithsonian)
+
 ## 229 — Make a gong-like punctuation that decays into pitch
 
-**Listen.** Choose a Javanese gamelan recording and identify a large gong’s role in marking the passage of a cycle. Keep that formal cue in mind for your FM study. [Indonesian Institute of the Arts performance, Smithsonian](https://asia.si.edu/explore-art-culture/audio/javanese-gamelan-music/)
+**Listen.** Listen to the gong-like ring by itself. Then place it at the end of a short loop. Check whether the long decay marks the end even without a new rhythm.
 
 **Reconstruct.** At MIDI 42 set body DEC 82, LEV 88 and SDEP 5 with STIM 16. Use A ratio near 1.62, MOD 46, DEC 50 and END 9. Add low NLEV 12 and NDEC 15. Print the dry ringing sound before adding reverb.
 
@@ -52,15 +56,19 @@
 
 **Apply.** Place two strikes at different structural boundaries and leave enough room for one whole decay.
 
+**Optional references.** [Indonesian Institute of the Arts performance, Smithsonian](https://asia.si.edu/explore-art-culture/audio/javanese-gamelan-music/)
+
 ## 230 — Suggest the release of a kalimba tine
 
-**Listen.** In a lamellaphone recording, hear the light release click separately from the pitch that continues. Construction and playing practice vary across instruments. [Metropolitan Museum lamellaphone overview](https://www.metmuseum.org/de/perspectives/kalimba)
+**Listen.** Listen for a small click at release of the imagined tine and a longer, clean pitched ring. Compare how much each part contributes to the pluck.
 
 **Reconstruct.** At MIDI 62 set body DEC 36 and LEV 77, STIM 8 and SDEP 3. Use A ratio 3.00, MOD 29, DEC 9 and END 1. Add a tiny short transient at TLEV 12 and leave NLEV zero.
 
 **Experiment.** Bypass the transient and contrast A DEC 9 and 20. Listen for the smallest gesture that still makes the note feel plucked.
 
 **Apply.** Make an interlocking pair of melodies in the same register and vary only the release click on one track.
+
+**Optional references.** [Metropolitan Museum lamellaphone overview](https://www.metmuseum.org/de/perspectives/kalimba)
 
 ## 231 — Let a ceramic-like strike ring briefly
 

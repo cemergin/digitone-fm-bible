@@ -4,7 +4,7 @@
 
 ## 066 — Separate a tine attack from the held body
 
-**Listen.** Compare a real tine piano demonstration and the brighter attack of DX7 E. PIANO 1 analyzed by Megan Lavengood. Follow the attack and the remainder of a held tone as separate events. [Rhodes MK8 demonstrations](https://rhodesmusic.com/rhodes-mk8/) · [DX7 timbre analysis](https://doi.org/10.1525/jpms.2019.313009)
+**Listen.** Hold the electric-key patch from 065. Compare the brief bite with the lower tone that remains once the bite fades.
 
 **Reconstruct.** Play MIDI 60. On the pilot patch use A LEV 49, A ATK 0, DEC 22 and END 4. Set AMP ADSR with ATK 2, DEC 53, SUS 44 and REL 25. Hold for two beats. First hear C alone with A LEV zero and then restore the full patch.
 
@@ -12,9 +12,11 @@
 
 **Apply.** Play an open voicing followed by a short treble note. On the single note use a shorter A DEC than on the chord and listen for the gap that creates.
 
+**Optional references.** [Rhodes MK8 demonstrations](https://rhodesmusic.com/rhodes-mk8/) · [DX7 timbre analysis](https://doi.org/10.1525/jpms.2019.313009)
+
 ## 067 — Give velocity two different jobs
 
-**Listen.** Ask whether a stronger strike increases the level, brightness, or both in the [velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s).
+**Listen.** Play the same note softly and firmly. In one take the stronger note should get louder. In another it should grow brighter. Compare the two at matched playback level.
 
 **Reconstruct.** Set A LEV 28, DEC 25, END 6 and ATRG ON. On one preset copy assign velocity to A LEV with a small positive depth. On a second copy assign velocity to AMP VOL instead, leaving A LEV unchanged. Test MIDI 60 at velocities 50, 78 and 110. Check the velocity response already present before adding the assignments.
 
@@ -22,9 +24,11 @@
 
 **Apply.** Use the brighter velocity response for a right-hand figure and the level response for a soft accompaniment. Play softly again after the accent so the response is clear.
 
+**Optional references.** [velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s)
+
 ## 068 — Give a reed-like key a harsher strike
 
-**Listen.** Compare Yamaha’s CP electric-piano types. Hear whether the aggressive part of the attack lasts into the tail. [Yamaha reface CP audio examples](https://usa.yamaha.com/musical-instruments/keyboards/products/synthesizers/reface/)
+**Listen.** Aim for a rough, reed-like bite at note-on. Hold the note and check how much of the edge remains in the tail.
 
 **Reconstruct.** Use MIDI 57, C 1.00, A 1.00, A LEV 47, DEC 37 and END 12, with ATRG ON. Try HARM 0 and a small positive value with B muted. Keep the AMP envelope used in 066. Save the cleaner and rougher passes dry.
 
@@ -32,9 +36,11 @@
 
 **Apply.** Alternate soft chord stabs and a hard offbeat stab. Set the harder version by velocity or a lock on one control so the contour remains repeatable.
 
+**Optional references.** [Yamaha reface CP audio examples](https://usa.yamaha.com/musical-instruments/keyboards/products/synthesizers/reface/)
+
 ## 069 — Make a short clav-like key
 
-**Listen.** Follow the rhythm of the bright doubling line in the Level 42 study. Observe how quickly it leaves space after a note. [Verse study](../reference/classic-songs.md#level-42--running-in-the-family-1987)
+**Listen.** Listen for a clipped, bright note that stops soon enough to leave a gap for the next hit.
 
 **Reconstruct.** Use A 2.00, A LEV 54, DEC 17, END 10 and ATRG ON. Set AMP ADSR to fast attack, DEC 31, low sustain and REL 11. On MIDI 64 compare staccato notes with longer gates. Keep track effects at zero.
 
@@ -42,13 +48,17 @@
 
 **Apply.** Write a two-bar syncopated chord part with alternating long and short gates. Use one lower A LEV lock where the line overlaps another lead.
 
+**Optional references.** [Verse study](../reference/classic-songs.md#level-42--running-in-the-family-1987)
+
 ## 070 — Add a quiet octave branch to the strike
 
 **Listen.** Compare the first octave above a soft note with the note’s body. Listen for a brighter strike without a second melody.
 
-**Reconstruct.** In ALGO 8 use C 1.00, A 2.00, A LEV 30 and ATRG ON. Set B1 2.00, B2 1.00, B LEV 43, B ATK 0, DEC 14, END 0 and BTRG ON. Audition X and Y before bringing MIX from −64 toward center. At Y the B1 envelope shapes the audible octave.
+**Reconstruct.** In ALGO 8 use C 1.00, A 2.00, A LEV 30 and ATRG ON. Set **SYN 1 · D · RATIO B** to **B1 2.00 / B2 1.00**. On the bottom row of **SYN 2**, enter **B ATK 0 / DEC 14 / END 0 / LEV 43**. Set **SYN 3 · F · BTRG ON**. Around **B LEV 43**, the shared macro favors B1 and leaves B2 low. Audition X and Y before bringing MIX from −64 toward center. At Y the B1 envelope shapes the audible octave.
 
-**Experiment.** Compare B DEC 14 and 32 while leaving the X patch unchanged. Match output level and listen for the point where the octave becomes a separate voice rather than an attack.
+**Listen for.** At **MIX +63 (Y)**, listen for the short pitched octave. At **−64 (X)**, check for the lower body. In the blend, the octave should read as part of the strike. If it sounds like another note, shorten **SYN 2 · F · B DEC** or move **MIX** back toward X.
+
+**Experiment.** At a fixed MIX setting, compare **B DEC 14** and **32** while leaving the X settings unchanged. Then try **SYN 2 · E · B ATK 34** and **B DEC 54**. Hear how the octave can arrive after the body. Use the short layer for a bright key strike and the slower one for a sustained chord that opens up.
 
 **Apply.** Use the brighter blend on the final chord of a phrase. Return to X on a short answer and document both MIX settings.
 

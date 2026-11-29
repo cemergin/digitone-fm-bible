@@ -4,7 +4,7 @@
 
 ## 121 — Trade a bass anchor for a brass response
 
-**Listen.** Follow the bass and repeated melody in Howard Jones’s “What Is Love?” The [recording study](../reference/fm-history-and-patches.md#pop-film-and-club-music) records Jones’s account of the two DX7 roles.
+**Listen.** Listen for the bass to establish the pulse before the brass arrives. The brass should answer the bass with a new foreground role.
 
 **Reconstruct.** Load 082 for bass and 090 for brass. At 104 BPM make a two-bar phrase with the bass on MIDI 36, 43 and 46. Start the treble answer on 62 after the lowest note has established itself. Keep the first pass dry.
 
@@ -12,9 +12,11 @@
 
 **Apply.** Build an eight-bar synth-pop sketch with one listener-identifiable point where the two sounds exchange priority.
 
+**Optional references.** [recording study](../reference/fm-history-and-patches.md#pop-film-and-club-music)
+
 ## 122 — Put a mallet accent above a bass line
 
-**Listen.** In [Janet Jackson’s track study](../reference/classic-songs.md#janet-jackson--when-i-think-of-you-1986), identify the dry upper strike against the lower moving notes.
+**Listen.** Hear three low notes and one dry high strike. Place the high strike where it is easy to follow without making the low line less clear.
 
 **Reconstruct.** Use 081 for bass and 073 for mallet. At 112 BPM put three bass notes in one bar and one mallet answer in a gap. Start with bass MIDI 36 and mallet MIDI 72. Shorten the mallet if it touches the next bass note.
 
@@ -22,9 +24,11 @@
 
 **Apply.** Write a two-bar figure and introduce the mallet on only the second repeat.
 
+**Optional references.** [Janet Jackson’s track study](../reference/classic-songs.md#janet-jackson--when-i-think-of-you-1986)
+
 ## 123 — Make a sparse electric-key bed behind a lead
 
-**Listen.** Find the steady harmony and short replies in the [Level 42 analysis](../reference/classic-songs.md#level-42--running-in-the-family-1987).
+**Listen.** Follow two jobs in the loop, a steady chord and a short reply. The chord should stay intelligible through the silences in the reply.
 
 **Reconstruct.** Use 066 for held chords and 069 for the clipped line. At 96 BPM keep the chord part around MIDI 48–64 and the response around 65–74. Start with the response absent for the first two beats.
 
@@ -32,9 +36,11 @@
 
 **Apply.** Put a one-bar space in the answer so the harmony has a moment of its own.
 
+**Optional references.** [Level 42 analysis](../reference/classic-songs.md#level-42--running-in-the-family-1987)
+
 ## 124 — Make an original house bass motif
 
-**Listen.** Use the [club recording notes](../reference/fm-history-and-patches.md#pop-film-and-club-music) and [Yamaha’s Solid Bass history](https://europe.yamaha.com/en/musical-instruments/keyboards/explore/fmgo/) to distinguish repeating weight from a short opening detail. Check attribution before assigning a synth name.
+**Listen.** Listen for a repeating low pulse with a short bright opening. Keep the pulse steady when you change the attack.
 
 **Reconstruct.** Start with 083 on FM Tone and 201 on FM Drum. At 123 BPM give the kick quarter notes. Use a three-note bass idea on MIDI 36, 43 and 48, with space on the main drum onsets in the first take.
 
@@ -42,9 +48,11 @@
 
 **Apply.** Develop the motif over four bars. Reserve one overlapping hit for a phrase-ending accent.
 
+**Optional references.** [Yamaha’s Solid Bass history](https://europe.yamaha.com/en/musical-instruments/keyboards/explore/fmgo/)
+
 ## 125 — Layer bass weight and articulation
 
-**Listen.** In the [Soul II Soul recording notes](../reference/fm-history-and-patches.md#pop-film-and-club-music), follow the low weight and selected mallet-like detail. The producer’s account identifies a layered bass.
+**Listen.** Hear the low pitched body first, then add a short mallet layer. Listen for more lift at the opening of chosen notes.
 
 **Reconstruct.** Use 082 and 073 on separate tracks at MIDI 36 and 48. Record them with simultaneous trigs. Keep the mallet below the primary bass and set its AMP tail short enough to clear the next note.
 
@@ -52,9 +60,11 @@
 
 **Apply.** Play the bass alone for one bar, then add the small attack layer only on chosen notes.
 
+**Optional references.** [Soul II Soul recording notes](../reference/fm-history-and-patches.md#pop-film-and-club-music)
+
 ## 126 — Build a chip-style contrast with a separate noise lane
 
-**Listen.** In the [history of FM chips and hybrids](../reference/fm-history-and-patches.md#from-computer-music-to-instruments), note the coexistence of FM voices and PSG tones and noise on Sega’s Mega Drive. Use that division as a texture idea.
+**Listen.** Listen for one clear pitched lane and one noise lane with its own rhythm. Leave space to hear the two jobs separately.
 
 **Reconstruct.** Use 091 as a short pitched lead and 195 as the separate FM Drum noise voice. At 128 BPM make a two-bar figure around MIDI 60 with a longer pitched note and two short replies. Use the noise only between selected replies.
 
@@ -62,9 +72,11 @@
 
 **Apply.** Write a short cue with two deliberately distinct lanes. Describe the function each supplies without treating the original hardware as equivalent to the Digitone II.
 
+**Optional references.** [history of FM chips and hybrids](../reference/fm-history-and-patches.md#from-computer-music-to-instruments)
+
 ## 127 — Use one bass patch in two rhythmic contexts
 
-**Listen.** In the [Mixed Signals bass examples](https://www.youtube.com/watch?v=0S6NXIe_NyA&t=153s), hear the short modulation gesture in relation to the rhythm behind it.
+**Listen.** Hear the same brief bass accent in each rhythmic context. Listen for whether the accent reinforces the beat or answers it.
 
 **Reconstruct.** Use 083 with A DEC 20, END 0 and a short AMP release. Make a quieter offbeat pattern at 120 BPM and a faster syncopated pattern at 165 BPM. Keep the same pitch set and patch.
 
@@ -72,14 +84,18 @@
 
 **Apply.** Present both versions as two sections of a sketch. Keep one exposed dry note for each tempo.
 
+**Optional references.** [Mixed Signals bass examples](https://www.youtube.com/watch?v=0S6NXIe_NyA&t=153s)
+
 ## 128 — Arrange a new sketch from two reference roles
 
-**Listen.** Choose one documented track and one contrasting arrangement technique from the [listening guide](../reference/fm-history-and-patches.md#listening-guide). Write down two observable roles and the time or section in which each is clear.
+**Listen.** Choose a steady backing role and a short answer. Start with separate passes, then hear which part draws your attention at the handoff.
 
 **Reconstruct.** Pick one FM Tone recipe from Chapters 9–13 and one companion sound from Chapters 11 or 15. Compose an original eight-bar phrase with an entrance and a handoff. Set patch levels from dry comparisons before adding effects.
 
 **Experiment.** Remove the responding layer for one pass, then return it with an alternate attack or entrance time. Check whether a listener can identify the intended role change without seeing the track list.
 
-**Apply.** Keep the more legible version. Include the source cue, machine and OS, patch ID and the step or time of the handoff.
+**Apply.** Keep the more legible version. Include the machine and OS, patch IDs, the step or time of the handoff, and any optional source cue you used.
 
-**Chapter assignment.** Deliver the eight-bar arrangement with a short cue sheet distinguishing sourced history, audible observations and your original synthesis and arranging choices.
+**Optional references.** [listening guide](../reference/fm-history-and-patches.md#listening-guide)
+
+**Chapter assignment.** Deliver the eight-bar arrangement with a short cue sheet that names each sound’s role and explains your synthesis and arranging choices. Credit any optional sources you used.
