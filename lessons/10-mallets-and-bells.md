@@ -100,4 +100,10 @@ Use three different durations so the strike, body and ring each have a role. Arr
 
 **Apply.** Turn your preferred pass into a four-bar round with a distinct final ring and a full bar of captured tail.
 
+### Check your result
+
+**At the instrument.** Tap along with the strikes, then try humming the pitches through the rings. If the ring hides the next hit, shorten it or leave a bigger gap.
+
+**In the music.** Put one brief sound before a longer one in your round. The two should still be identifiable after the other voices enter.
+
 **Chapter assignment.** Deliver the three-voice study and three exposed hits. Annotate which layer controls initial color, which preserves pitch and which controls the last sound in the room.

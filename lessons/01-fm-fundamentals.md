@@ -41,9 +41,14 @@ The carrier is the oscillator you hear directly. Double its ratio to hear an oct
 
 **Experiment.** Leave C at **1.00** and set **SYN 1 · C · RATIO A** to **1.00**, **2.00**, then **3.00**. Replay the same note at each stop with **A LEV 0**. The same pitch and tone across all three passes tells you that A has no audible effect at zero level.
 
-**Apply.** Set a two-bar pattern at **110 BPM**. On bar 1, put **A3** on step **1** and **C4** on step **7**. Repeat the idea on bar 2 and leave the last beat empty.
+**Apply.** Make a two-bar bassline so you can hear the octave in music.
 
-In grid recording, hold the bar 2 step **7** trig and turn **SYN 1 · B** to lock **RATIO C 2.00**. The finished pattern should have one clear octave lift while the other trigs keep their original pitch.
+1. On a spare pattern, press **[TEMPO]** and set **110 BPM**. Open **[FUNC] + [PAGE]**, choose **PER PATTERN**, then set **LENGTH 32** and **SPEED 1X**. Each 16-step page is one bar here. Count the four beats on trigs **1, 5, 9 and 13**.
+2. Press **[RECORD]** for grid recording. On each page, add a note trig at **1** and **7**. On **TRIG 1**, hold each trig to set **NOTE A3** on 1 and **NOTE C4** on 7. Use **VEL 80** and **LEN 1/8** for all four notes. Press **[PAGE]** to reach the second bar and leave the other trigs empty.
+3. Play the plain loop. On page 2, open **SYN 1** and hold trig **7** while you turn knob **B** to **RATIO C 2.00**. Replay. The C on page 2 should jump an octave, then the loop should return to the original low pitch.
+
+If every note jumps, return the track’s **RATIO C** to **1.00** without holding a trig. Then repeat the lock while holding only page 2’s trig **7**. [Optional sequencer reference, §§10.3, 10.11–10.12](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=43)
+
 
 ## 002 — Hear the modulation depth
 
@@ -192,6 +197,12 @@ Compare this subtractive approach with the previous version, where the operator 
 **Apply.** Adapt the phrase in 004 for two octaves of performance. Add the lowest useful amount of key tracking, then remove any redundant cutoff locks. Put the low version and one upper answer in the same pattern, using the same note lengths and velocity.
 
 **Optional references.** [ChrisLody’s scaling demonstration](https://www.youtube.com/watch?v=dA1bphMfIDs&t=172s)
+
+### Check your result
+
+**At the instrument.** Replay the octave version and the brighter version at the same listening level. Hum the low pitch through both. If both changes sound like a pitch jump, return A LEV to 0 for your carrier comparison.
+
+**In the music.** Play the bass and answer together. The octave accent should be audible, and the later brightening should still have a place to emerge. Shorten a competing note before raising either track.
 
 **Chapter assignment.** Render the bassline from 001 and the phrase from 004 together. Preserve enough space to hear the bass octave and the phrase's long attack.
 

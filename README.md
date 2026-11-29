@@ -12,6 +12,8 @@ A hands-on FM synthesis course for the Elektron Digitone II. Start with a sine w
 
 The [20-exercise pilot](CURRICULUM.md#pilot-v01) is available as a shorter path through the four volumes. The [curriculum](CURRICULUM.md) links all four volumes and 256 exercises, from basic operators and recorded listening studies to cinematic sound and the FM Drum orchestra. All Digitone II recipes target OS 1.12 and are **awaiting hardware testing**. The listening lab uses an idealized two-sine phase-modulation model.
 
+Use the [practice sequence](CURRICULUM.md#how-to-practice) when you want to turn a patch recipe into an ear-training and arrangement session. Each chapter has a **Check your result** section.
+
 ## Contributing a hardware check
 
 Start with a spare pattern. Record the exercise ID, machine, OS, input note and length, synth settings, any filter or AMP changes, and what you heard against the expected result. For comparisons, use the same note, velocity, and recording gain in both takes. Include an original dry recording or a patch export you have permission to share. A second reader should be able to recreate the result from the written settings.

@@ -122,4 +122,10 @@ Build a cue with an identifiable entrance, a shift in perspective and a clear ex
 
 **Apply.** Export the 36-second cue and document the three dramatic events, source references and exact trigs or timing edits. Include mono playback in the comparison.
 
+### Check your result
+
+**At the instrument.** Compare a pan-only take with a second take that adds level and reverb changes. Mark the time at which the cue seems closest. If it only moves sideways, adjust one distance cue.
+
+**In the music.** Play the full scene and point to the entrance, transition and exit. Use a recurring sound to link them even when the space around it changes.
+
 **Chapter assignment.** Deliver the three-part cue and annotated timings. Include a dry or pan-only comparison and explain which change affected the intended viewpoint.

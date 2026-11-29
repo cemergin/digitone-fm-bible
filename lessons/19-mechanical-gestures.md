@@ -96,4 +96,10 @@ Combine a start, a sustained action and a stop into one machine cycle. Leave gap
 
 **Apply.** Make a second cycle with one misfire from 149 and an altered reaction from 151. Use reverb only where it helps identify which actions share a space.
 
+### Check your result
+
+**At the instrument.** Play the machine cue twice. Change only the gaps between hits. If you cannot tell which sounds form one action, cluster their onsets before changing their pitches.
+
+**In the music.** Listen for a clear start, movement and stop. Remove a detail if you cannot follow all three stages.
+
 **Chapter assignment.** Deliver the two machine cycles with a cue sheet identifying each layer and its onset. Explain which timing edit most changed the implied action.

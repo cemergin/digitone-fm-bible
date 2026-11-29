@@ -104,4 +104,10 @@ Use repeated pitched hits to build a nearly continuous bed. Adjust the spacing a
 
 **Apply.** Bring this pitched bed in under a short, clearly articulated melody. Fade one voice as the melody moves into its register.
 
+### Check your result
+
+**At the instrument.** Tune the stable tail against a clean sine. If the attack makes the note hard to judge, lengthen the decay temporarily and return it afterward.
+
+**In the music.** Play the melody, bass and background together. Shorten one layer if it hides another part’s pitch or clutters the next onset.
+
 **Chapter assignment.** Deliver an eight-bar melody, bass and pitched background, all made in FM Drum. Include dry tuning checks, the notes and gate lengths, and a short explanation of what gives each voice its role.

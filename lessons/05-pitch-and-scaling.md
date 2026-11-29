@@ -126,4 +126,10 @@ If the treble answer still needs a different role, use a documented parameter lo
 
 **Apply.** Combine the bass and treble phrase in eight bars. Leave two unaccompanied beats where the listener can hear the exact transition between registers.
 
+### Check your result
+
+**At the instrument.** Play the same pitch in both takes before comparing how the high notes behave. If you cannot separate brightness from loudness, lower the louder playback take and listen again.
+
+**In the music.** Move the patch from bass to treble in one phrase. Keep enough character to recognize it in both places. Adjust key tracking only if the upper notes are getting in the way.
+
 **Chapter assignment.** Save the patch, the two dry phrases and the arranged version. Include a table with the note ranges, carrier and modulator ratios, any fine offsets and both kinds of key tracking used. Describe one A/B observation about the measured or heard pitch focus.

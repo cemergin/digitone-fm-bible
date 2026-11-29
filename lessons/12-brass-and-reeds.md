@@ -104,4 +104,10 @@ Give one wind phrase a fast attack and another a slower bloom. Arrange them so e
 
 **Apply.** Write eight bars with a clear front-to-back handoff. Save one exposed note per voice at the same level and pitch.
 
+### Check your result
+
+**At the instrument.** Hold a wind note long enough for both loudness and tone to settle. Describe which changed first. If the bloom disappears on short notes, lengthen one gate to find it.
+
+**In the music.** Put a fast stab next to a slower wind phrase. Leave a gap or lower the backing part where the slow rise needs room.
+
 **Chapter assignment.** Submit the two phrases and note which events come from AMP, modulation depth, routing or filtering. Identify the reference cues that shaped each original patch.

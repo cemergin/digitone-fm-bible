@@ -104,4 +104,10 @@ Give three FM Tone drum voices different jobs in one pattern. Check that you can
 
 **Apply.** Write four bars with a fill and one exposed drum hit for each of the three voices. Capture a dry recording.
 
+### Check your result
+
+**At the instrument.** Mute the body or strike layer in turn and listen for the role that disappears. Recombine them at similar playback level to check that the difference was audible on its own.
+
+**In the music.** Play all three sounds in a groove. Leave one gap in which the shortest or quietest sound can be heard clearly.
+
 **Chapter assignment.** Deliver the FM Tone kit and a matched comparison with one FM Drum version. Record the machines, algorithm, note, body and attack settings, and name one behavior that was easier to control on each machine.

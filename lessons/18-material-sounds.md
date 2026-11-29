@@ -92,4 +92,10 @@ Use three distinct material cues in one short scene. Give each one enough space 
 
 **Apply.** Arrange a four-bar scene in which a performer strikes, drags and releases a surface. Make two recognizably different materials audible with effects bypassed.
 
+### Check your result
+
+**At the instrument.** Record two versions of the same strike with different rings. Describe the suggested material from the sound alone. If both versions suggest the same thing, change the decay before adding another layer.
+
+**In the music.** Arrange the gestures with enough room for their contrasting tails. Check whether the change of material still reads without a label.
+
 **Chapter assignment.** Deliver three isolated material gestures and the scene. Log the controls for strike strength, decay and resonance, plus the most important cue from your listening comparison.

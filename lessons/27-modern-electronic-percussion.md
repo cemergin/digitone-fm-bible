@@ -106,4 +106,10 @@ Use rate reduction to break the surface of a cymbal sound. Compare the original 
 
 **Optional references.** [Gordon Reid’s cymbal synthesis](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
 
+### Check your result
+
+**At the instrument.** Compare the processed hit and its dry version at similar loudness. Identify the part of its onset or tail that changed. Save a dry copy before adjusting a second effect.
+
+**In the music.** Keep the same groove in both passes. If the treated hit no longer marks its intended position, shorten the effect tail or make room on the next step.
+
 **Chapter assignment.** Record an eight-bar groove around one treated hit and a matched version with that treatment bypassed. Provide the dry patch settings, control values and routing that distinguish them.

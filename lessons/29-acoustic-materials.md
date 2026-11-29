@@ -110,4 +110,10 @@ Let several chime notes ring into one another. Shorten or stagger them if the ne
 
 **Apply.** Arrange a chime ending with one exposed decay and no new sound over the last beat.
 
+### Check your result
+
+**At the instrument.** Hold each hit long enough to hear its last stable tone. If two materials sound alike, shorten one ring or alter its pitch relationship before increasing brightness.
+
+**In the music.** Layer two chosen materials, then bring in the third where its onset is exposed. Check that the melody or pulse remains legible.
+
 **Chapter assignment.** Record three pitched materials and an eight-bar passage that uses distinct attack and resonance cues. Log the ratios, envelopes and any extra layers.

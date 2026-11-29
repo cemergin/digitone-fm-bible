@@ -86,4 +86,10 @@ Add a repeated onset using the first track’s retrig function on that step. Sta
 
 **Optional references.** [Roland TR-707 examples](https://www.roland.com/us/products/rc_tr-707/)
 
+### Check your result
+
+**At the instrument.** Solo the kick and snare to check their tails, then add the hats. If the backbeat gets lost, reduce the hat’s ring or noise before changing the snare.
+
+**In the music.** Play the eight sounds in one pattern. Leave at least one place where the listener can hear a supporting voice without the kick or snare on top.
+
 **Chapter assignment.** Build an eight-sound kit using 201–208 and play one eight-bar pattern. Export two bars of the kit with one voice at a time. Name the reference voices, note where you made an original adaptation, and record the selected carrier waveform or TRAN where used.

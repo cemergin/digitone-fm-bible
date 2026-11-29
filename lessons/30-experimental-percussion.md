@@ -98,4 +98,10 @@ Begin with a recognizable cymbal strike, then let the tail come apart. Leave spa
 
 **Apply.** Use the most convincing version as the last strike of a phrase, leaving a full bar to hear the change in texture.
 
+### Check your result
+
+**At the instrument.** Make two matched passes and change only the grain or the timing of the ring. Mark where the texture breaks into particles. If they vanish, leave more space after the strike.
+
+**In the music.** Use a clear ring near one end of the arrangement and a fragmented version near the other. Leave one transition exposed so you can hear the space between them.
+
 **Chapter assignment.** Arrange an eight-bar study that moves from clear ring to exposed grains. Deliver a dry pass and one altered pass, marking the time and settings of each transition.

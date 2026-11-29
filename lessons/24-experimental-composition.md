@@ -88,6 +88,12 @@ Chain the closing pattern after four loops of your generative pattern, or switch
 
 **Apply.** Choose a closing cue, then record two takes with different optional events in the opening. Verify that the ending still reads in both.
 
+### Check your result
+
+**At the instrument.** Mark the first moment you can recognize a new section in each take. If it is unclear, thin out one layer before adding another effect.
+
+**In the music.** Compare the two endings. Keep one final cue that still reads as an ending when the generative motif varies.
+
 **Chapter assignment.** Complete [192, the final scene study](iii-experimental-pilot.md#192--score-an-entrance-a-scene-and-an-ending). Submit the scene and two takes of a generative motif inside it.
 
 Include timings, pattern settings, source links and the audible event that ends the piece.

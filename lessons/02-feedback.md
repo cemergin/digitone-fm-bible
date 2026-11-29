@@ -136,4 +136,10 @@ Keep pitch and AMP as consistent as possible. Use the negative side of HARM only
 
 **Apply.** Write an eight-bar hook with the same notes in bars 1–2 and 7–8. In the middle four bars, introduce the three colors one at a time. Return to the original clean version at the end.
 
+### Check your result
+
+**At the instrument.** Compare HARM and FDBK at roughly equal loudness. Mark the first instant or sustained part where each change is easiest to recognize. If the FDBK difference disappears, recheck which operator receives feedback and which MIX tap you are hearing.
+
+**In the music.** Listen to your hook from beginning to end. The three versions should share an identity, while the roughest version enters at a clear point in the phrase.
+
 **Chapter assignment.** Submit the hook and three short dry comparisons at equal gain. Identify the oscillator receiving feedback, say which operator HARM changed in your routing, and mark where the envelope changed the attack without requiring a filter sweep.

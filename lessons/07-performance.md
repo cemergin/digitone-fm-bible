@@ -12,9 +12,15 @@ In grid recording, hold a trig while turning the control to give that step its o
 
 A parameter lock stores a setting on an individual step. Give one note extra modulation and hear how it marks the beat.
 
-**Listen.** Set four equal notes at steps 1, 5, 9 and 13. Play one loop and identify the note that would benefit from an accent.
+**Listen.** Count **one, two, three, four** against a one-bar, 16-step pattern at **100 BPM** and **1X** speed. Steps **1, 5, 9 and 13** fall on those four beats. The goal is for beat three to stand out while you keep tapping the same pulse.
 
-**Reconstruct.** Lock A LEV to 49 at step 9. Match velocities so the level of the input remains constant. Hold step 9 and confirm the control shows the locked setting. Briefly mute the other tracks when judging the contrast.
+**Reconstruct.** Build the plain loop first.
+
+1. Press **[RECORD]** for grid recording. On a spare 16-step pattern, use **TRIG 1** to set **NOTE A3**, **VEL 80** and **LEN 1/8** as your track defaults. Add note trigs at **1, 5, 9 and 13**. Play one pass with **SYN 2 · D · A LEV 32** on the track.
+2. Stay in grid recording. Open **SYN 2**. Hold trig **9**, turn knob **D** to **49**, then release the trig.
+3. Press **[PLAY]**. Hold trig **9** briefly to check it shows **49** with the locked parameter highlighted. Release the trig to see the track value **32**.
+
+**Listen for.** Step 9 should sound brighter than its neighbors at the same pitch and velocity. If every step changes, restore the track value to **32** and set **49** again while holding only trig **9**. If the difference is hard to hear, mute the backing parts and compare the four notes alone.
 
 **Experiment.** Turn the track value of A LEV to 20 without holding a trig. Compare step 9 with the others. Hold step 9 and press the A LEV encoder to remove only that lock, then restore the original track value.
 
@@ -113,5 +119,11 @@ Combine a repeatable programmed accent with a change you make live. The listener
 **Experiment.** Record the pattern once with the knob untouched and once with the live move. Compare the section boundary with and without that added gesture. Reduce the number of competing locks if the difference is hard to hear.
 
 **Apply.** Give a second performer only the pattern and a short cue sheet. Ask them to repeat the piece, including where to start the live move and where to return to the saved sound.
+
+### Check your result
+
+**At the instrument.** Stop and restart the pattern. The locked accent should repeat in the same place. A hand movement should only recur if you perform or record it again. If a lock is missing, hold that trig and check the stored value.
+
+**In the music.** Play a take with one planned live move. Keep the fixed pulse easy to follow while the live accent marks the phrase.
 
 **Chapter assignment.** Submit the two takes and a marked step grid. Identify the parameters stored on the pattern, the preset assigned to a single step and the control that was changed by hand.

@@ -126,4 +126,10 @@ Introduce the roles across the first section. Let two tracks vary using 250 or 2
 
 **Apply.** Deliver the full piece with four isolated role recordings, the exact pattern and patch settings, and a cue sheet for entrances, variation and ending.
 
+### Check your result
+
+**At the instrument.** Mute and restore each layer to hear what it contributes. Watch the point where two cycles meet. If chance hides that moment, keep a dependable anchor there.
+
+**In the music.** Play the whole piece without stopping. The listener should be able to follow the pulse, notice a change of section and hear the ending without looking at the pattern.
+
 **Chapter assignment.** Finish the drum orchestra in 256 and deliver the mix, dry comparison and settings. Attach one timing study from 251, 252 or 253 and explain the rhythmic relationship you used. Credit any optional recordings you consulted.

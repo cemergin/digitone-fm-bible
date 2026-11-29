@@ -150,4 +150,10 @@ Duplicate a dry track and use the [electric-key octave recipe](09-electric-keys.
 
 The first pass gives a quick pitched accent. The second gives the octave time to arrive and fade. Blend back toward X until a low body is audible from the start. Use the quick version for impact and the slow version for a later harmonic layer.
 
+### Check your result
+
+**At the instrument.** Hold one note for two seconds. Mark when it becomes audible, when it brightens and what continues after release. If you cannot hear a late event, lengthen the gate before changing its depth.
+
+**In the music.** Keep all trigs where they are and replay your pattern. A listener should be able to point to an accent that moved or became clearer solely because you changed its envelope.
+
 **Chapter assignment.** Submit a dry take and a short timeline showing note-on, note-off and the most audible envelope changes. Identify which shifts come from the operator envelopes and which come from AMP.

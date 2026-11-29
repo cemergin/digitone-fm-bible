@@ -98,4 +98,10 @@ Sequence three kinds of bass attack against the same pulse. Keep the musical phr
 
 **Apply.** Build an eight-bar arrangement with three distinct bass attacks and a return to the clean first sound. Document the preset or parameter lock used at every change.
 
+### Check your result
+
+**At the instrument.** Listen to the kick and bass together and tap the kick pulse. If the two attacks merge, shorten a low tail before increasing the kick or bass level.
+
+**In the music.** Use the same bass notes with two attack shapes. Keep the shape that supports the groove while making any planned accents stand out.
+
 **Chapter assignment.** Submit three short loops at the same tempo and one combined arrangement. Give each bass the same starting note, isolated reference take and patch settings. Explain where the modulation attack, Amp gate or slide made the biggest audible difference.

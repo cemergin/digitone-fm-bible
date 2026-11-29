@@ -120,4 +120,10 @@ Keep the two takes available for comparison.
 
 **Apply.** Use the patch in an original eight-bar performance. Keep a clear occurrence of the reproduced gesture and write where it begins.
 
+### Check your result
+
+**At the instrument.** Rebuild one gesture from your notes on a spare track. Play both at the same level and say which part of the attack, pitch or tail you can still distinguish.
+
+**In the music.** Drop both versions into the same musical space. Keep the one that serves the role you described, and write one change you made after hearing it with the other part.
+
 **Chapter assignment.** Submit the original cue or credited listening URL, the patch sheet, a dry comparison and your arrangement. Mark which control or source claim would still need confirmation on another instrument or on a different firmware version.

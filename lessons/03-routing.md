@@ -122,6 +122,12 @@ Set up a patch that can put one timbre forward and another behind it. Use MIX du
 
 **Apply.** Use the pattern as an introduction, then bring in the bassline from Chapter 1. Choose a single point where the timbral handoff can be heard before the bass appears.
 
+### Check your result
+
+**At the instrument.** Before touching MIX, point to the path each modulator takes to X or Y. Test one control at both ends and check your prediction. If both ends change unexpectedly, verify the algorithm and listen at the limits of MIX.
+
+**In the music.** Pause halfway through your arrangement and name the foreground sound. At the exchange point, the other timbre should take over without needing new notes.
+
 **Chapter assignment.** Turn the introduction into an eight-bar motif. Hand in one dry take, an annotated routing sketch, and the settings for X, Y and the intermediate blend.
 
 Mark which audible taps respond to which envelope and name one control change whose effect depended on the algorithm.

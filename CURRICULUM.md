@@ -2,6 +2,23 @@
 
 The course contains 256 exercises and 32 chapter assignments. Each chapter has eight exercise slots and one assignment. The four-volume structure, the pilot release size and Volume IV's named topics come from the Digitone FM Study Guide discussion. The ordering below gives the recovered plan a working chapter map.
 
+## How to practice
+
+1. **Build one version.** Use the named Digitone II patch and play the written notes. Check the expected sound before moving farther into the exercise.
+2. **Compare one edit.** Keep the notes, gate and velocity the same where possible. Switch between A and B at a similar listening level. Name the audible difference before looking at the settings.
+3. **Use it in a pattern.** Give the sound a job, such as marking the beat, answering a lead or clearing room for a kick. The chapter’s **Check your result** prompts give you something to verify on the instrument and in the music.
+
+When you return after a break, rebuild one small change from memory. Predict what it will do, then check the recipe and replay your comparison. At the end of a volume, reuse one earlier patch in a new role so you can tell which skill carries over.
+
+| After this volume | Try this with the material you already made |
+| --- | --- |
+| **I · Foundations** | Give one copy of your Chapter 1 bass an octave accent and another a later brightening. Keep the note pattern the same and identify which controls did each job. |
+| **II · Instruments** | Swap the keys, mallet or bass in a previous groove. Adjust one thing for the new role and compare what it does for the whole pattern. |
+| **III · Experiments** | Use the same cue in a new position in your scene. Compare which entrance or transition it makes easier to hear. |
+| **IV · Rhythm laboratory** | Move one FM Drum patch between percussion and melody. Check its settled pitch and make the pattern leave space for the tail. |
+
+The practice sequence adapts guidance on worked examples and active recall, and uses musical criteria to guide a second take. The checks are part of the guide and are designed to work on the instrument. [IES practice guide](https://ies.ed.gov/ncee/wwc/PracticeGuide/1) · [Music composition and theory standards](https://www.nationalartsstandards.org/sites/default/files/2021-11/Music%20Composition%20and%20Theory%20at%20a%20Glance%203-4-15.pdf)
+
 ## Pilot v0.1
 
 | Volume | Pilot IDs and subjects | Current material |
@@ -47,7 +64,7 @@ The course contains 256 exercises and 32 chapter assignments. Each chapter has e
 | 13. [Plucked and bowed sounds](lessons/13-plucked-and-bowed.md) | 097–104 | Contrast a pluck and a swell on the same four notes. |
 | 14. [Yamaha and classic FM architecture](lessons/14-classic-fm-architecture.md) | 105–112 | Translate the audible structure of a sourced six-operator example to FM Tone. |
 | 15. [Percussion with FM Tone](lessons/15-fm-tone-percussion.md) | 113–120 | Build a three-voice FM Tone kit for later comparison with FM Drum. |
-| 16. [Genre and arrangement studies](lessons/16-genre-studies.md) | 121–128 | Make an eight-bar sketch guided by a credited listening reference. |
+| 16. [Genre and arrangement studies](lessons/16-genre-studies.md) | 121–128 | Make an eight-bar sketch with a clear handoff between musical roles. |
 
 ## Volume III — Experimental sound design
 
@@ -69,7 +86,7 @@ The course contains 256 exercises and 32 chapter assignments. Each chapter has e
 | 25. [Percussion fundamentals](lessons/25-percussion-foundations.md) | 193–200 | Sine kick, click and body, noise burst, metallic strike, hollow membrane, repeatable drum, humanized drum, wavefolded percussion | Build a kit that contrasts body, noise and transient. |
 | 26. [Iconic drum machines](lessons/26-iconic-drum-machines.md) | 201–208 | Deep sub kick, punchy techno kick, electronic snare, noise and body snare, metallic hi-hat, electronic cowbell, synthetic tom, digital clap | Construct an eight-voice electronic kit. |
 | 27. [Modern electronic percussion](lessons/27-modern-electronic-percussion.md) | 209–216 | Industrial techno kick, tuned 808 bass, hard techno kick, electro zap, dub techno rimshot, minimal click, metallic IDM snare, broken digital cymbal | Compose a groove around one highly processed hit. |
-| 28. [Percussion around the world](lessons/28-percussion-traditions.md) | 217–224 | Darbuka, davul, bendir or def, conga, timbales, güiro, maracas, cumbia tambora | Build synthetic cumbia and Anatolian 9/8 studies with credited listening references. |
+| 28. [Percussion around the world](lessons/28-percussion-traditions.md) | 217–224 | Darbuka, davul, bendir or def, conga, timbales, güiro, maracas, cumbia tambora | Build synthetic cumbia and Anatolian 9/8 studies with distinct step groupings and articulations. |
 | 29. [Acoustic materials and tuned percussion](lessons/29-acoustic-materials.md) | 225–232 | Wooden claves, temple block, slit drum, steel pan, gamelan gong, kalimba, ceramic percussion, glass chimes | Build a trio of pitched percussion sounds with distinct material cues. |
 | 30. [Experimental percussion](lessons/30-experimental-percussion.md) | 233–240 | Crushed circuits, falling machinery, alien hand drum, exploding crystal, mechanical insect, hydraulic impact, particle snare, impossible cymbal | Arrange an eight-bar study around changes in grain and resonance. |
 | 31. [Percussion as melody](lessons/31-percussion-as-melody.md) | 241–248 | Percussive electric piano, metallic bass, synthetic marimba, drum-machine acid, hollow pluck, singing percussion, harmonic drum chords, percussive drone | Write a melodic section with FM Drum voices. |

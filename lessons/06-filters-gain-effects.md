@@ -126,4 +126,10 @@ Mute the source at the end by leaving an empty segment or by ending the played n
 
 **Apply.** Build an eight-bar form with a dry opening, a filtered middle and a brief spatial ending. Use one lock or performance move for the transition. Include a clearly audible return to dry or enough silence to let the final send decay.
 
+### Check your result
+
+**At the instrument.** Compare dry and processed versions at similar perceived loudness. Name one change you hear in the held tone and one you hear in the tail. Turn off one send or effect at a time if the cause is unclear.
+
+**In the music.** Play the phrase under a second part. Keep the version that creates space while preserving the original rhythm or tone you want the listener to follow.
+
 **Chapter assignment.** Deliver the phrase in dry, filtered and spatial versions at comparable playback level. Annotate the selected filter machine, BASE and WDTH, effect routing and sends. Explain one change that occurred at the source and one that occurred downstream.

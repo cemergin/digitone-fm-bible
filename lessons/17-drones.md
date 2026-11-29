@@ -100,4 +100,10 @@ Use a continuous held MIDI gate or record long parts separately for assembly.
 
 **Optional references.** [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
 
+### Check your result
+
+**At the instrument.** Hum the steady pitch through the busiest part of the drone. If you lose it, turn down the moving layer or narrow its range before changing the anchor.
+
+**In the music.** Listen through the minute and mark two changes in attention. Keep the changes you can hear even at a quiet level.
+
 **Chapter assignment.** Deliver the one-minute drone and an annotated timeline. Include one matched comparison showing how you preserved a steady pitch through a change in sound.

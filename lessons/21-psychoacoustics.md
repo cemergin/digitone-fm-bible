@@ -106,4 +106,10 @@ Keep playback level and settings consistent while you vary one audible feature. 
 
 **Apply.** Make one arrangement decision using the result. Record the before and after and give the listener the same question again.
 
+### Check your result
+
+**At the instrument.** Choose what you intend to hear before switching versions. Match their playback levels, repeat the comparison in a different order, and note any uncertainty.
+
+**In the music.** Use the clearer version in a phrase. State what changed in the listening test and what it solved in the music.
+
 **Chapter assignment.** Deliver the pair, fixed playback conditions, trial order and observations. State which change made a practical difference in the arrangement.

@@ -130,4 +130,10 @@ Use the course patch you chose as your source. Record it and your new patch at t
 
 **Optional references.** [classic patch studies](../reference/fm-history-and-patches.md#six-patch-studies)
 
+### Check your result
+
+**At the instrument.** Solo each Digitone branch and name its job. If the attack and body cannot be heard separately, return to X and Y in isolation before blending.
+
+**In the music.** Use the translation in a short phrase. Write which musical cue survived the translation and which one you chose to simplify.
+
 **Chapter assignment.** Submit the route sketch, recordings, target cues and audible trade-offs for your translation. Identify the course patch or six-operator source you used and the original changes you made.

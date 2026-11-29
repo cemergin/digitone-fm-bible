@@ -96,4 +96,10 @@ Move the listener’s attention from a foreground sound to the background and ba
 
 **Apply.** Record the arrangement and a mono fold-down. Identify one transition carried by lateral position and one heard in both versions.
 
+### Check your result
+
+**At the instrument.** Compare the same foreground cue in stereo and mono. Name the movement that survives mono. If distance depends entirely on pan, rebuild one pass with level or reverb changes.
+
+**In the music.** Let the background move while one foreground sound stays easy to follow. Bring the background forward once without obscuring the entrance of the lead sound.
+
 **Chapter assignment.** Deliver the atmosphere in stereo and mono with a timeline of foreground and background cues. Include one matched comparison that separates a position cue from an apparent-distance cue.

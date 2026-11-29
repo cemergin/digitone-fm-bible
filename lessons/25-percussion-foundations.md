@@ -14,7 +14,20 @@ Tune a kick by the steady part of its tail after the pitch sweep. Listen there t
 
 **Listen.** In the FM Drum pilot’s [deep kick](iv-fm-drum-pilot.md#201--deep-sub-kick), listen for the point where the pitch stops moving and the low tone becomes clear.
 
-**Reconstruct.** Keep A MOD, B MOD, FOLD, FDBK, NLEV and TLEV at zero. Use C3, C sine, PH.C 0, HOLD 0, body LEV 90 and DEC 52. With SDEP 0, record the tail. Keep the pitch fixed and compare STIM 13 with SDEP 18, then with SDEP 36. Check the last portion against the zero-depth take.
+**Reconstruct.** Play **C3** with the FM Drum starting patch. Keep the filter open and the effects off so the comparison exposes the body.
+
+| Screen | Starting values |
+| --- | --- |
+| **SYN 1** | **TUNE** centered · **OP.C** sine · **FOLD 0** · **FDBK 0** · **STIM 13** · **SDEP 0** |
+| **SYN 2** | **A MOD 0** · **B MOD 0** |
+| **SYN 3** | **PH.C 0** · **HOLD 0** · **DEC 52** · **LEV 90** |
+| **SYN 4** | **NLEV 0** · **TLEV 0** |
+
+1. Listen to the tail with **SDEP 0**. If it is too brief to tune, lengthen **SYN 3 · DEC** temporarily.
+2. Compare **SYN 1 · SDEP 18** and **36** at **STIM 13**. Use the same note, velocity and recording gain in each pass.
+3. Compare the last portion of each hit with the first take, or hold a clean **C3** sine on a spare track and compare them in turn. Restore **DEC 52** if you extended it.
+
+**Listen for.** A stronger sweep should change the opening more than the settled note. If you hear a pitch disagreement only at the start, wait for the tail before adjusting **TUNE**. Use the stronger sweep when the kick needs a clearer attack and the gentler one when its pitched body should blend with the bass.
 
 **Experiment.** Keep the chosen SDEP and change STIM from 13 to 28. Note whether you hear a longer slide and whether the final pitch remains the same. Shorten body DEC first if the tail overlaps the next hit.
 
@@ -111,5 +124,11 @@ Restore FOLD 0, set body LEV 0, and add noise at NLEV 55, NDEC 24. Repeat both F
 **Experiment.** Blend the branches and match level between the zero-fold and folded takes. Compare adding body tones with FOLD and raising the noise level instead. Keep all downstream effects off.
 
 **Apply.** Use one folded body as a contrasting hit in a three-sound drum pattern. Leave the two other voices dry and simple so the difference is audible.
+
+### Check your result
+
+**At the instrument.** Solo the pitched body, noise and transient. Name what disappears when you turn off each part. If the click masks the body, lower TLEV and compare again.
+
+**In the music.** Play the three sounds in four bars. A dark body, a noise-led hit and a short transient-led hit should remain distinguishable at similar playback levels.
 
 **Chapter assignment.** Build a short three-voice kit with a pitched body, a noise-dominant sound and a transient-led hit. Submit a four-bar pattern and exposed takes of each branch. Include the reset settings and one clear comparison at matched playback level.

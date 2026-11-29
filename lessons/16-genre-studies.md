@@ -118,4 +118,10 @@ Use one sound as a steady part and another as an answer. Make the handoff clear 
 
 **Optional references.** [listening guide](../reference/fm-history-and-patches.md#listening-guide)
 
+### Check your result
+
+**At the instrument.** Mute one part and say what the loop loses, such as pulse, harmony or reply. If two parts do the same job at the same time, try separating their entrances.
+
+**In the music.** Mark the moment in your eight-bar sketch where attention moves between parts. The change should make sense when the screen is out of view.
+
 **Chapter assignment.** Deliver the eight-bar arrangement with a short cue sheet that names each sound’s role and explains your synthesis and arranging choices. Credit any optional sources you used.

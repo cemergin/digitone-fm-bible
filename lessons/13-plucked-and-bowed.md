@@ -112,4 +112,10 @@ Play the same four pitches as a pluck and a swell. Use their different timing to
 
 **Apply.** Use the pluck in the foreground for two bars, then hand the same notes to the swell. Leave the last sustained note exposed.
 
+### Check your result
+
+**At the instrument.** Play the pluck and bow on the same pitch at the same level. You should hear a brief bright start in one and a growing tone in the other.
+
+**In the music.** Alternate the two articulations using the same four notes. If the phrase feels crowded, shorten the pluck’s tail or move its entrance away from the swelling note.
+
 **Chapter assignment.** Deliver the same four-note phrase as a pluck and a swell, plus an arrangement that uses both. Annotate the attack, decay, sustain and motion controls that distinguish them.

@@ -106,4 +106,10 @@ Record two runs of the same generative pattern. List the events that recur relia
 
 **Apply.** Mark the moment when you would transition to a new section in each take. Arrange the performance so that the transition still works if every optional event is absent.
 
+### Check your result
+
+**At the instrument.** Restart and count the cycles until your two anchors meet again. If the point changes from take to take, check which conditions are deterministic and which use chance.
+
+**In the music.** Compare two performances by ear. There should be one predictable point you can identify in both and one reply that differs.
+
 **Chapter assignment.** Deliver two recordings and the settings table. Identify the fixed anchor, cycle realignment, optional event and manual cue.

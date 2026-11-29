@@ -28,9 +28,14 @@ Velocity can make the patch louder, brighter or both. Try each destination by it
 
 **Listen.** Play the same note softly and firmly. In one take the stronger note should get louder. In another it should grow brighter. Compare the two at matched playback level.
 
-**Reconstruct.** Set A LEV 28, DEC 25, END 6 and ATRG ON. On one preset copy assign velocity to A LEV with a small positive depth. On a second copy assign velocity to AMP VOL instead, leaving A LEV unchanged. Test C5 at velocities 50, 78 and 110.
+**Reconstruct.** Start with one patch and two copies. Keep **C5**, the gate, AMP settings and recording gain the same.
 
-Check the velocity response already present before adding the assignments.
+1. On **SYN 2**, set **A LEV 28 / DEC 25 / END 6**. On **SYN 3**, set **ATRG ON**.
+2. Open **[FUNC] + [FLTR] → TRACK**. Set **VELOCITY TO VOL OFF** and clear other velocity assignments on the practice copies. Open **VELOCITY MOD** with **[YES]**.
+3. On the first copy, select **SYN 2 · A LEV** with encoder **A** and confirm with **[YES]**. Set its depth with **E** to **+24**. Repeat on the second copy with **AMP VOL** as the sole destination, also at **+24**.
+4. Make three equal **C5** trigs and set **TRIG 1 · VEL** on them to **50**, **78** and **110**. Use the sequencer to repeat the same playing strengths on both copies.
+
+**Listen for.** On the A LEV copy, the stronger note should change color in its attack. On the AMP VOL copy, listen for a level change with a similar contour. Match the playback levels before comparing color. If both copies mostly get louder, check **VELOCITY TO VOL** and make sure each copy has only its intended assignment.
 
 **Experiment.** Compare the softer and harder takes at matched playback level. Then restore their natural level differences and decide which response would make a chord playable across its full dynamic range.
 
@@ -109,5 +114,11 @@ Use one patch for both a soft chord and a brighter reply. The two roles should b
 **Experiment.** Record one pass with velocity-to-volume and one with velocity-to-A-LEV on the answer. Keep the notes and gates fixed. Ask which performance makes the answer easier to follow without increasing level first.
 
 **Apply.** Arrange eight bars with one rest before the response, a single octave attack from 070, and a clear final release. Capture both a dry mix and an exposed pair of notes.
+
+### Check your result
+
+**At the instrument.** Play one pitch softly and firmly, then compare the tails. If you are judging velocity-to-color, match the playback levels before deciding whether the stronger hit also got brighter.
+
+**In the music.** Keep a chord low enough to support a short answer. The answer should come forward from its attack or register even when you leave the track levels alone.
 
 **Chapter assignment.** Deliver the chord-and-answer sketch with two velocity passes. List the roles of SYN A DEC, AMP decay, velocity assignment and key scaling, and identify one register where a small change made the part easier to play.

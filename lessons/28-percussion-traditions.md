@@ -104,4 +104,10 @@ At 96 BPM try low hits on steps 1 and 9 and the short answer on steps 7 and 15. 
 
 **Optional references.** [Folkways album and credits](https://folkways.si.edu/los-gaiteros-de-san-jacinto/un-fuego-de-sangre-pura-from-colombia/latin-world/music/album/smithsonian)
 
+### Check your result
+
+**At the instrument.** Play the low and high strikes at similar levels and say which sounds like a center hit or a sharper answer. Count the experiment’s subdivisions aloud to check the grouping.
+
+**In the music.** Play the two sketches back to back. The grouping and articulations should make the two patterns identifiable even when you use a sparse mix.
+
 **Chapter assignment.** Record two distinct sketches, one over the 2+2+2+3 grouping of 217 using the strokes from 218, and one using 224. Include a cue sheet showing your steps and articulations. Credit any optional recordings you used.
