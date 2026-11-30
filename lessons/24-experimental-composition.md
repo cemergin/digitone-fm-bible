@@ -4,7 +4,12 @@ Turn related FM sounds into a scene with a beginning, a change of direction and 
 
 ## Make one impact change jobs across a scene
 
-Load the [stone knock from 139](18-material-sounds.md#139--put-weight-into-a-stone-knock) on two tracks. Leave the first dry. On the second choose **FLTR 1 · COMB−**, use a low feedback setting and keep the same **A3** note. Play the dry hit, then the ringing hit, leaving space after the second.
+Load the [stone knock from exercise 139](18-material-sounds.md#139--put-weight-into-a-stone-knock) onto two tracks.
+
+- **Dry track.** Leave the patch unchanged.
+- **Ringing track.** Choose **COMB−** on **FLTR 1**. Start with low filter feedback.
+
+Play **A3** on the dry track and then on the ringing track. Leave room after the second hit to hear it fade.
 
 **Where it fits.** A shared attack makes the two hits feel like one family. Use the dry version to mark an entrance and the ringing version to carry a transition.
 
@@ -36,13 +41,13 @@ Bring three sounds into the same family by giving them a shared contour or textu
 
 **Listen.** Pick a common trait in two patches from the experimental chapters, such as the same attack or steady pitch.
 
-**Reconstruct.** Copy the stone patch from [139](18-material-sounds.md#139--put-weight-into-a-stone-knock) onto three tracks. Leave the first dry, give the second COMB− with modest feedback as in 140, and give the third the brighter source of 139 with a moderate REV send.
+**Set up.** Copy the stone patch from [139](18-material-sounds.md#139--put-weight-into-a-stone-knock) onto three tracks. Leave the first dry, give the second COMB− with modest feedback as in 140, and give the third the brighter source of 139 with a moderate REV send.
 
 Make a take of each on the same MIDI note.
 
 **Experiment.** Match the initial loudness and hear where the common trait ends. Put the most altered version first in one sequence and last in the other.
 
-**Apply.** Introduce the family across four bars. Keep a timing or pitch cue common to all three sounds.
+**Use it.** Introduce the family across four bars. Keep a timing or pitch cue common to all three sounds.
 
 ## 187 — Use register as a formal change
 
@@ -50,11 +55,11 @@ Bring a low or high layer in to mark a new section. Let the register shift annou
 
 **Listen.** Play the high layer first and bring the low sine in afterward. Mark the first moment when the texture seems to expand downward.
 
-**Reconstruct.** Use the two layers from [132](17-drones.md#132--place-motion-above-a-low-anchor). At 80 BPM play a four-bar section with no low anchor, then enter on E3 for four bars. Keep the upper layer’s motion and nominal level continuous.
+**Set up.** Use the two layers from [132](17-drones.md#132--place-motion-above-a-low-anchor). At 80 BPM play a four-bar section with no low anchor, then enter on E3 for four bars. Keep the upper layer’s motion and nominal level continuous.
 
 **Experiment.** Compare the entry of the deep sine with a copy that simply raises the upper layer’s level by a similar amount. Match overall playback level and describe the apparent scale change.
 
-**Apply.** Choose one register shift as a section boundary. Establish the upper register for long enough that the arrival is easy to hear.
+**Use it.** Choose one register shift as a section boundary. Establish the upper register for long enough that the arrival is easy to hear.
 
 **Optional references.** [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
 
@@ -64,13 +69,13 @@ Move a familiar sound between foreground and backing roles. Keep the sound recog
 
 **Listen.** Identify one crisp transient that can be heard as either a beat or an answer.
 
-**Reconstruct.** Put the industrial latch from [147](19-mechanical-gestures.md#147--put-weight-behind-a-mechanical-latch) on quarter notes for four bars.
+**Set up.** Put the industrial latch from [147](19-mechanical-gestures.md#147--put-weight-behind-a-mechanical-latch) on quarter notes for four bars.
 
 Duplicate the pattern and place only two latches, on the second beat of bar 2 and the fourth beat of bar 4. Hold a quiet background tone across both patterns.
 
 **Experiment.** Match the hit level across takes. Choose whether to keep the same register at the handover or move the latch up three semitones. Hear which makes the change of job clearer.
 
-**Apply.** Join the beat and answer sections and leave an empty beat at their boundary.
+**Use it.** Join the beat and answer sections and leave an empty beat at their boundary.
 
 ## 189 — Stage an accumulation without raising all levels
 
@@ -78,25 +83,25 @@ Build intensity by adding more events as the section progresses. Keep the level 
 
 **Listen.** Compare an isolated hit and a short dense sequence. Mark the point at which you begin to hear a texture.
 
-**Reconstruct.** Use the damped glass patch from [175](22-cinematic-sound.md#175--let-a-short-particle-trail-signal-a-transition). Create three bars at 96 BPM with two, four and eight hits on one pitch. Start dry and use the same AMP settings.
+**Set up.** Use the damped glass patch from [175](22-cinematic-sound.md#175--let-a-short-particle-trail-signal-a-transition). Create three bars at 96 BPM with two, four and eight hits on one pitch. Start dry and use the same AMP settings.
 
 Trim the recorded bars so they sound comparably loud.
 
 **Experiment.** Let the loudness build instead in a second take. Compare which version makes increasing density clearest and which has the more abrupt ending.
 
-**Apply.** Follow the denser passage with a single isolated note. Retain silence long enough to hear the change in scale.
+**Use it.** Follow the denser passage with a single isolated note. Retain silence long enough to hear the change in scale.
 
 ## 190 — Anchor a shift in processing to an event
 
 Put a change in processing at a moment the listener can recognize. Tie the new texture to that event so the section change feels deliberate.
 
-**Listen.** Compare the clean and processed states from [174](22-cinematic-sound.md#174--make-a-processed-state-for-a-recurring-sound). Identify the first part of the gesture that reveals a state change.
+**Listen.** Play the clean and processed versions at the same pitch. Identify the first clue that the sound has changed, such as a rougher strike or a longer tail. [Processed recurring sound](22-cinematic-sound.md#174--make-a-processed-state-for-a-recurring-sound)
 
-**Reconstruct.** At 80 BPM borrow the motif from 185. Record it against one clean sustain, then against a copy with modest FX OVER in POST. Preserve the motif and keep its playback level fixed across versions.
+**Set up.** At 80 BPM borrow the motif from 185. Record it against one clean sustain, then against a copy with modest FX OVER in POST. Preserve the motif and keep its playback level fixed across versions.
 
 **Experiment.** Move the processed entry one beat earlier in a copy of the arrangement. Check whether it changes the interpretation of the motif’s arrival.
 
-**Apply.** Place the processing change where the listener should notice a turning point. Return briefly to the clean patch before the end.
+**Use it.** Place the processing change where the listener should notice a turning point. Return briefly to the clean patch before the end.
 
 ## 191 — Make an ending that survives chance
 
@@ -104,13 +109,13 @@ Make the closing gesture reliable even when earlier replies happen by chance. Co
 
 **Listen.** Play multiple takes from [184](23-generative-synthesis.md#184--document-a-generative-performance) and identify the last event they share.
 
-**Reconstruct.** Build a separate four-bar closing pattern. In bar 1 retain the steady anchor and one deterministic reply. Thin the reply in bars 2 and 3 and preserve one dry hit in bar 4. Leave the last beat empty.
+**Set up.** Build a separate four-bar closing pattern. In bar 1 retain the steady anchor and one deterministic reply. Thin the reply in bars 2 and 3 and preserve one dry hit in bar 4. Leave the last beat empty.
 
 Chain the closing pattern after four loops of your generative pattern, or switch on a documented boundary.
 
 **Experiment.** Compare by omitting the last dry hit while leaving the timing and any effect tail unchanged. Ask which version has a more definite finish.
 
-**Apply.** Choose a closing cue, then record two takes with different optional events in the opening. Verify that the ending still reads in both.
+**Use it.** Choose a closing cue, then record two takes with different optional events in the opening. Verify that the ending still reads in both.
 
 ## Make a scene whose ending survives chance
 

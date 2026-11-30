@@ -10,7 +10,7 @@ Electric keys often have a bright strike and a softer tone underneath. Use the o
 
 **Listen.** The target is a brief tine-like strike over a softer held tone. Keep a note down and listen for a crisp front and a rounder middle.
 
-**Reconstruct.** Use A4 and set RATIO A to 2.00. Set ATRG ON, ATK 0, LEV 46, DEC 31 and END 7. Give AMP a fast attack, a decay that is longer than the bright strike, medium sustain and short release.
+**Set up.** Use A4 and set RATIO A to 2.00. Set ATRG ON, ATK 0, LEV 46, DEC 31 and END 7. Give AMP a fast attack, a decay that is longer than the bright strike, medium sustain and short release.
 
 Hold the note for two beats. A's triggered envelope supplies the changing tine color and the AMP envelope supplies the longer decay.
 
@@ -18,7 +18,7 @@ Hold the note for two beats. A's triggered envelope supplies the changing tine c
 
 Compare input velocities 55, 85 and 110. Adjust the modulation depth until soft notes stay smooth and hard notes speak clearly.
 
-**Apply.** At 90 BPM, alternate two held chords with short upper-register answers. Use the hardest velocity on a single answer note. If the chord becomes too strident, reduce the velocity depth before changing the whole patch.
+**Use it.** At 90 BPM, alternate two held chords with short upper-register answers. Use the hardest velocity on a single answer note. If the chord becomes too strident, reduce the velocity depth before changing the whole patch.
 
 **Optional references.** [Yamaha on Sakamoto's FM instruments](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/anecdotes/011.html)
 
@@ -28,13 +28,13 @@ Give a dry mallet a clear strike followed by a short pitched ring. The tail shou
 
 **Listen.** Aim for a hard mallet strike with just enough pitched resonance to identify the note before it stops.
 
-**Reconstruct.** Use C5. Set RATIO A to 3.00, ATRG ON, ATK 0, LEV 24, DEC 15 and END 0. On AMP use a fast attack, zero sustain, and a short decay that remains audible after the A envelope settles. Use a longer gate than the AMP decay.
+**Set up.** Use C5. Set RATIO A to 3.00, ATRG ON, ATK 0, LEV 24, DEC 15 and END 0. On AMP use a fast attack, zero sustain, and a short decay that remains audible after the A envelope settles. Use a longer gate than the AMP decay.
 
 The higher modulator ratio provides the momentary strike around the simpler pitched tail.
 
 **Experiment.** Compare A ratios 2.00 and 3.00 while leaving the AMP envelope fixed. Then double AMP decay and repeat. Note which pair of settings still suggests a small bar rather than a bell. Listen in two octaves before saving.
 
-**Apply.** Sequence a one-bar ostinato with six notes and turn it into a two-voice round by delaying a copy by two eighth notes. Shorten the two voices independently until their attacks remain distinct.
+**Use it.** Sequence a one-bar ostinato with six notes and turn it into a two-voice round by delaying a copy by two eighth notes. Shorten the two voices independently until their attacks remain distinct.
 
 **Optional references.** [Yamaha DX7 sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
 
@@ -44,11 +44,11 @@ Keep the low note simple once the attack passes. The goal is a bass that speaks 
 
 **Listen.** Aim for a bass with enough upper edge to mark the start and a lower tone that remains clear after the edge fades.
 
-**Reconstruct.** Start at C3. Set RATIO A to 1.00, ATK 0, ATRG ON, LEV 43, DEC 20 and END 5. Use full AMP sustain and a short release. Start with one-quarter-note gates at 108 BPM. The short A envelope adds a buzz over a carrier that anchors the low note.
+**Set up.** Start at C3. Set RATIO A to 1.00, ATK 0, ATRG ON, LEV 43, DEC 20 and END 5. Use full AMP sustain and a short release. Start with one-quarter-note gates at 108 BPM. The short A envelope adds a buzz over a carrier that anchors the low note.
 
 **Experiment.** Compare A LEV 25 and 55. Then set END to 20 for a second take at each level. Make one recording for headphones and check the same recording on a small speaker. Keep the amount of tail brightness that preserves the rhythm on both.
 
-**Apply.** Program a syncopated two-bar riff on C3, G3 and A♯3. Leave a gap after the longest note. Lock one larger LEV accent per bar and use the same DEC for both accents.
+**Use it.** Program a syncopated two-bar riff on C3, G3 and A♯3. Leave a gap after the longest note. Lock one larger LEV accent per bar and use the same DEC for both accents.
 
 **Optional references.** [Yamaha on the FM bass in “G.T.”](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-50th/anecdotes/011.html)
 
@@ -58,11 +58,11 @@ Let a held note start plainly and open into a brighter brass tone. Listen for th
 
 **Listen.** Aim for a note that starts plainly and opens into a brass-like tone. The rise should be audible during the held note.
 
-**Reconstruct.** At E5, use RATIO A 1.00, ATRG OFF, A ATK 35, LEV 46, DEC 30 and END 0. Use an AMP attack faster than A's attack and a short release. Hold for two seconds. The note should get brighter after it becomes audible because the operator attack is slower than the AMP attack.
+**Set up.** At E5, use RATIO A 1.00, ATRG OFF, A ATK 35, LEV 46, DEC 30 and END 0. Use an AMP attack faster than A's attack and a short release. Hold for two seconds. The note should get brighter after it becomes audible because the operator attack is slower than the AMP attack.
 
 **Experiment.** Set A ATK to 0 while keeping AMP unchanged. Compare the onset, then restore A ATK 35 and lengthen the AMP attack until both move together. Record both versions at the same level once they settle.
 
-**Apply.** Alternate a sustained brass-like answer with two short notes. Pick note lengths that let the held notes reach the bright stage while the short notes stay softer.
+**Use it.** Alternate a sustained brass-like answer with two short notes. Pick note lengths that let the held notes reach the bright stage while the short notes stay softer.
 
 **Optional references.** [Chowning, 1973, brass example](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
 
@@ -72,12 +72,12 @@ Build a kick around a short, bright first instant and a low body. Follow the smo
 
 **Listen.** Compare the attack and low tail in [exercise 201](iv-fm-drum-pilot.md#201--deep-sub-kick). For the first test, mute its noise and transient levels. Listen for the pitch sweep and note which part of the hit it affects most.
 
-**Reconstruct.** Use A2 and a gate longer than the hit. Set RATIO A 2.00, A ATK 0, ATRG ON, LEV 50, DEC 11 and END 0. Set AMP to a fast attack, zero sustain and a decay long enough to leave an audible tail. Start at AMP DEC 42.
+**Set up.** Use A2 and a gate longer than the hit. Set RATIO A 2.00, A ATK 0, ATRG ON, LEV 50, DEC 11 and END 0. Set AMP to a fast attack, zero sustain and a decay long enough to leave an audible tail. Start at AMP DEC 42.
 
 The opening partials provide impact and the C oscillator keeps the tail centered near 55 Hz.
 
 **Experiment.** Turn A LEV to zero, then back to 50. Compare this brightness change with the audible pitch movement produced by the dedicated sweep in 201. Try the FM Tone patch with two AMP decay settings to tune its length without changing the opening color.
 
-**Apply.** Put the FM Tone kick and the FM Drum kick on separate tracks with identical trigs. Solo one track at a time and match the apparent strength of the hits. Choose a version for the main pattern and bring the other in on the last beat of every fourth bar.
+**Use it.** Put the FM Tone kick and the FM Drum kick on separate tracks with identical trigs. Solo one track at a time and match the apparent strength of the hits. Choose a version for the main pattern and bring the other in on the last beat of every fourth bar.
 
 **Volume assignment.** Build an eight-bar arrangement with the electric piano, bass and one kick. Make the kick and bass clear enough to hear separately before introducing the mallet or brass voice for a two-bar answer.

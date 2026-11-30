@@ -4,7 +4,13 @@ Give pitched percussion the feel of wood, metal, ceramic or glass. Build the str
 
 ## Make a dry wooden timekeeper
 
-Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Play **C♯6** with **SYN 3 · DEC 13 / LEV 80** and **SYN 2 · A RATIO 3.00 / MOD 22 / DEC 10 / END 0**. Leave sweep and noise at zero. Tap it over an existing drum pulse.
+Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
+
+- **SYN 2.** Set operator A to **RATIO 3.00 · MOD 22 · DEC 10 · END 0**.
+- **SYN 3.** Set the body to **DEC 13 · LEV 80**.
+- Leave **SYN 1 · SDEP 0** and **SYN 4 · NLEV 0**.
+
+Tap **C♯6** over a drum pulse. Listen for a short wooden knock.
 
 **Where it fits.** The short body keeps the hit distinct even next to another attack. Use the wood sound as a timekeeper where a long metal ring would fill too much space.
 
@@ -35,23 +41,23 @@ Build two dry wooden clicks that mark time clearly. Keep the tail short enough f
 
 **Listen.** Tap two wood objects and pick out the hard onset and the brief pitch after it.
 
-**Reconstruct.** At C♯6 set SDEP 0, body LEV 80 and DEC 13. Use A ratio 3.00, MOD 22, DEC 10 and END 0. Leave noise off. Add a short TRAN at TLEV 14 if the onset needs emphasis.
+**Set up.** At C♯6 set SDEP 0, body LEV 80 and DEC 13. Use A ratio 3.00, MOD 22, DEC 10 and END 0. Leave noise off. Add a short TRAN at TLEV 14 if the onset needs emphasis.
 
 **Experiment.** Lower MIDI pitch by five semitones and compare at the same decay. Restore pitch and extend only body DEC to 22.
 
-**Apply.** Use the drier hit for a timekeeping pulse and leave two exposed gaps where its role is clear.
+**Use it.** Use the drier hit for a timekeeping pulse and leave two exposed gaps where its role is clear.
 
 ## 226 — Give a temple-block-like hit a distinct cavity
 
 Add a brief cavity-like resonance after a block strike. Listen for a rounded body emerging underneath the hard onset.
 
-**Listen.** Compare 225 with [the hollow wood recipe](18-material-sounds.md#140--give-wood-a-short-hollow-resonance). Hear how the ring changes the apparent size of the object.
+**Listen.** Play a dry knock and a version with a short hollow ring. Decide which one suggests a larger cavity. Listen after the first click so you can judge the ring itself. [Hollow wood recipe](18-material-sounds.md#140--give-wood-a-short-hollow-resonance)
 
-**Reconstruct.** Copy 225 to D♯5 and set body DEC 24. Select FLTR 1 COMB−, ENV 0 and low filter FDBK. Raise FREQ until you find a short hollow resonance that remains near the pitch range of the source. Log FREQ and FDBK.
+**Set up.** Copy 225 to D♯5 and set body DEC 24. Select FLTR 1 COMB−, ENV 0 and low filter FDBK. Raise FREQ until you find a short hollow resonance that remains near the pitch range of the source. Log FREQ and FDBK.
 
 **Experiment.** Compare COMB− with the dry hit at matched level, then check a higher note with the filter unchanged. Shorten the filter ring if it obscures the hit you wanted.
 
-**Apply.** Play a short exchange between 225 and 226 with their pitches kept about an octave apart.
+**Use it.** Play a short exchange between 225 and 226 with their pitches kept about an octave apart.
 
 ## 227 — Give a wooden slit drum two related pitches
 
@@ -59,11 +65,11 @@ Tune two related pitches as if they came from the same wood. Let their shared at
 
 **Listen.** Compare two strikes from the wood patch below. Listen for the same sense of material as the pitch changes.
 
-**Reconstruct.** Use B3 and E4 with SDEP 0, body DEC 32 and LEV 84. Set A ratio 2.00, MOD 21, DEC 14 and END 2. Keep the noise branch muted and strike the two pitches with the same gate.
+**Set up.** Use B3 and E4 with SDEP 0, body DEC 32 and LEV 84. Set A ratio 2.00, MOD 21, DEC 14 and END 2. Keep the noise branch muted and strike the two pitches with the same gate.
 
 **Experiment.** Shorten the higher note’s body DEC to 23. Compare with unchanged decay and a reduction in A MOD. Keep a clear pair without making one hit sound like a different material.
 
-**Apply.** Put the two pitches in a dry call-and-response with an intentional empty beat.
+**Use it.** Put the two pitches in a dry call-and-response with an intentional empty beat.
 
 **Optional references.** [Metropolitan Museum Journal](https://resources.metmuseum.org/resources/metpublications/pdf/The_Metropolitan_Museum_Journal_v_48_2013.pdf)
 
@@ -73,11 +79,11 @@ Use an early metallic ring to suggest a struck pan. Keep the note easy to identi
 
 **Listen.** Listen for a clear melodic pitch under the bright metal strike. The bright layer should recede before it competes with the next note.
 
-**Reconstruct.** At G5 set body DEC 42, LEV 84 and SDEP 0. Use A ratio 2.00, MOD 34, DEC 18 and END 6. Use a second FM Drum track at G6 with body DEC 21 and LEV 29, no sweep or modulation. Align the attacks and keep noise muted.
+**Set up.** At G5 set body DEC 42, LEV 84 and SDEP 0. Use A ratio 2.00, MOD 34, DEC 18 and END 6. Use a second FM Drum track at G6 with body DEC 21 and LEV 29, no sweep or modulation. Align the attacks and keep noise muted.
 
 **Experiment.** Compare single and layered hits, then raise the second voice by a semitone. Decide where the attack becomes too detached from the main pitch.
 
-**Apply.** Write an original four-note melody. Transpose the upper attack layer with it and lower its level for the quieter notes.
+**Use it.** Write an original four-note melody. Transpose the upper attack layer with it and lower its level for the quieter notes.
 
 **Optional references.** [Met object record](https://www.metmuseum.org/art/collection/search/503798) · [Folkways recordings](https://folkways.si.edu/new-york-city-global-beat-of-the-boroughs/world/music/album/smithsonian)
 
@@ -87,11 +93,11 @@ Give a gong-like hit a long decay that settles into pitch. Use its tail to mark 
 
 **Listen.** Listen to the gong-like ring by itself. Then place it at the end of a short loop. Check whether the long decay marks the end even without a new rhythm.
 
-**Reconstruct.** At F♯3 set body DEC 82, LEV 88 and SDEP 5 with STIM 16. Use A ratio near 1.62, MOD 46, DEC 50 and END 9. Add low NLEV 12 and NDEC 15. Print the dry ringing sound before adding reverb.
+**Set up.** At F♯3 set body DEC 82, LEV 88 and SDEP 5 with STIM 16. Use A ratio near 1.62, MOD 46, DEC 50 and END 9. Add low NLEV 12 and NDEC 15. Print the dry ringing sound before adding reverb.
 
 **Experiment.** Compare low A END and A END 20 across two full decays. Record which tail keeps a clearer pitch. Repeat at a lower level to see whether that remains the case in a mix.
 
-**Apply.** Place two strikes at different structural boundaries and leave enough room for one whole decay.
+**Use it.** Place two strikes at different structural boundaries and leave enough room for one whole decay.
 
 **Optional references.** [Indonesian Institute of the Arts performance, Smithsonian](https://asia.si.edu/explore-art-culture/audio/javanese-gamelan-music/)
 
@@ -101,11 +107,11 @@ Give a tiny release click and a pitched ring separate jobs. Their balance should
 
 **Listen.** Listen for a small click at release of the imagined tine and a longer, clean pitched ring. Compare how much each part contributes to the pluck.
 
-**Reconstruct.** At D5 set body DEC 36 and LEV 77, STIM 8 and SDEP 3. Use A ratio 3.00, MOD 29, DEC 9 and END 1. Add a tiny short transient at TLEV 12 and leave NLEV zero.
+**Set up.** At D5 set body DEC 36 and LEV 77, STIM 8 and SDEP 3. Use A ratio 3.00, MOD 29, DEC 9 and END 1. Add a tiny short transient at TLEV 12 and leave NLEV zero.
 
 **Experiment.** Bypass the transient and contrast A DEC 9 and 20. Listen for the smallest gesture that still makes the note feel plucked.
 
-**Apply.** Make an interlocking pair of melodies in the same register and vary only the release click on one track.
+**Use it.** Make an interlocking pair of melodies in the same register and vary only the release click on one track.
 
 **Optional references.** [Metropolitan Museum lamellaphone overview](https://www.metmuseum.org/de/perspectives/kalimba)
 
@@ -115,11 +121,11 @@ Build a hard ceramic-like strike with a brief, contained ring. Compare its decay
 
 **Listen.** Tap a sturdy ceramic cup gently and damp it with a hand. Describe the difference from glass and wood in your own recording.
 
-**Reconstruct.** At C5 use SDEP 0, body DEC 29 and LEV 75, A ratio near 1.41, MOD 32, DEC 23 and END 5. Use no noise. Copy to a second, quieter lane at A5 with A MOD 14 and shorter body DEC 16.
+**Set up.** At C5 use SDEP 0, body DEC 29 and LEV 75, A ratio near 1.41, MOD 32, DEC 23 and END 5. Use no noise. Copy to a second, quieter lane at A5 with A MOD 14 and shorter body DEC 16.
 
 **Experiment.** Compare the layers together against the lower lane alone. On a copy of the pair shorten both body decays while keeping A DEC fixed to simulate damping.
 
-**Apply.** Use the damped version in a steady pulse and the resonant version to mark a single opening in the rhythm.
+**Use it.** Use the damped version in a steady pulse and the resonant version to mark a single opening in the rhythm.
 
 ## 232 — Let glass chimes overlap without losing shape
 
@@ -127,11 +133,11 @@ Let several chime notes ring into one another. Shorten or stagger them if the ne
 
 **Listen.** Return to [137](iii-experimental-pilot.md#137--glass-strike-and-glass-haze). Hear which of its bright partials can keep ringing under a second hit.
 
-**Reconstruct.** Use C6, SDEP 0, body DEC 54 and LEV 70. Set A ratio near 1.41, MOD 36, DEC 32 and END 10. Program C6, D6 and A6 on three lanes with staggered entrances so the gates overlap. Use quieter levels on the upper voices.
+**Set up.** Use C6, SDEP 0, body DEC 54 and LEV 70. Set A ratio near 1.41, MOD 36, DEC 32 and END 10. Program C6, D6 and A6 on three lanes with staggered entrances so the gates overlap. Use quieter levels on the upper voices.
 
 **Experiment.** Compare the overlap with a take using body DEC 22 and the same timing. Reduce MOD on the highest voice if its brightness obscures the first hit.
 
-**Apply.** Arrange a chime ending with one exposed decay and no new sound over the last beat.
+**Use it.** Arrange a chime ending with one exposed decay and no new sound over the last beat.
 
 ## Arrange a trio of materials around one melody
 

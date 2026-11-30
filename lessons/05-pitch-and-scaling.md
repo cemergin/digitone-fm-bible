@@ -1,10 +1,15 @@
 # Chapter 5 — Pitch, ratios and key tracking
 
-Hear the difference between transposing the whole note and changing one operator’s ratio. Use fine offsets and key tracking to keep a patch clear at low and high pitches, then arrange a phrase that uses both registers.
+Play the same phrase as bass and lead. First move all the notes up an octave. Then change only one operator’s ratio and hear what happens to the tone. Use fine offsets and key tracking, which adjusts modulation with note pitch, to keep the patch usable in both registers.
 
 ## Make a bass and lead from one patch
 
-Start with the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set **RATIO C 1.00 / A 2.00** on **SYN 1** and **A LEV 32** on **SYN 2**. Play **A3–C4** as a bass answer, then **A4–C5**. Repeat the lower answer with **RATIO A 4.00**.
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
+
+- **SYN 1.** Set **RATIO C 1.00 · RATIO A 2.00**.
+- **SYN 2.** Set **A LEV 32**.
+
+Play **A3–C4**, then the same phrase an octave up at **A4–C5**. Replay the low pair with **RATIO A 4.00**.
 
 **Where it fits.** The octave change moves the whole patch up, so it can serve as a lead. Changing A alone gives you a different bass color without moving the carrier’s pitch.
 
@@ -40,13 +45,13 @@ Transposing the note moves both oscillators together. Changing only A’s ratio 
 
 **Listen.** In the [spectrum lab](../demos/fm-listening-lab.html), compare different modulator ratios above a fixed carrier. Listen for the difference between changing the brightness pattern and transposing a whole patch.
 
-**Reconstruct.** Set RATIO C 1.00, A 2.00 and A LEV 32. Record A4 and A5. Return to A4, change only A to 4.00 and record again. Transposing the input doubles both oscillator frequencies, while changing only A doubles its frequency and changes its relationship to C.
+**Set up.** Set RATIO C 1.00, A 2.00 and A LEV 32. Record A4 and A5. Return to A4, change only A to 4.00 and record again. Transposing the input doubles both oscillator frequencies, while changing only A doubles its frequency and changes its relationship to C.
 
 **Experiment.** On A4, set C to 2.00 and A to 4.00. Compare this with the A5 take taken at C=1.00 and A=2.00. They have the same nominal oscillator frequencies. Keep key tracking, velocity modulation and offsets at zero.
 
 Describe any measured or audible difference without attributing a cause until you can isolate it.
 
-**Apply.** Write a three-note answer. Play the reference note first, transpose the second note up an octave, then return to the reference note for the third and change only A. Compare the pitch jump with the timbral accent.
+**Use it.** Write a three-note answer. Play the reference note first, transpose the second note up an octave, then return to the reference note for the third and change only A. Compare the pitch jump with the timbral accent.
 
 ## 034 — Find a shared harmonic grid
 
@@ -54,13 +59,13 @@ Some fractional ratios still place partials at regular intervals. Listen for how
 
 **Listen.** Compare the lab at modulator/carrier values 1.000, 1.500 and 1.414. Ask which tones give the impression of a stable pitch and which create a less settled color.
 
-**Reconstruct.** Set C 1.00, A LEV 34, and play A4. Take dry recordings at A RATIO 1.00 and 1.50, then reach a setting near 1.41 with SYN 4 ratio offset if necessary. Write the actual ratio shown on the screen.
+**Set up.** Set C 1.00, A LEV 34, and play A4. Take dry recordings at A RATIO 1.00 and 1.50, then reach a setting near 1.41 with SYN 4 ratio offset if necessary. Write the actual ratio shown on the screen.
 
 At 1.50 the carrier and modulator are near 220 and 330 Hz, which lie on a 110 Hz grid. The nearest suggested pitch is a perceptual result of the components that are actually strong.
 
 **Experiment.** Repeat at A LEV 18 and 54. Check when the tone feels easier to tune by ear. Leave the same AMP sustain and midpoint recording window in each take. [Chowning’s treatment of complex spectra](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
 
-**Apply.** Use a grid-based ratio for a unison bass answer and the more brittle setting for punctuation. Keep the same gate and pitch and compare where each one fits around a chord.
+**Use it.** Use a grid-based ratio for a unison bass answer and the more brittle setting for punctuation. Keep the same gate and pitch and compare where each one fits around a chord.
 
 ## 035 — Move off an integer by degrees
 
@@ -68,13 +73,13 @@ A small offset moves partials away from simple integer relationships. Listen for
 
 **Listen.** Keep a sustained tone at C:A 1:2, then introduce a small offset. Listen for wavering or roughness before the tone sounds like a different pitch class.
 
-**Reconstruct.** Set C 1.00, A 2.00 and A LEV 40. Play A4. Make takes with SYN 4 A ratio offset 0, one positive display increment and then five positive increments. Record the actual displayed offsets. Keep DTUN zero.
+**Set up.** Set C 1.00, A 2.00 and A LEV 40. Play A4. Make takes with SYN 4 A ratio offset 0, one positive display increment and then five positive increments. Record the actual displayed offsets. Keep DTUN zero.
 
 At zero offset, reflected and unreflected terms can coincide exactly. Offsetting one oscillator can separate them.
 
 **Experiment.** Repeat the three takes at A5. Because the same ratio difference corresponds to a larger absolute frequency difference at the higher note, compare whether the same offsets still sound like slow beating. Then perform the comparison at lower A LEV.
 
-**Apply.** Use the lowest clearly audible offset on the final held note of a simple chord sequence. Record the unchanged version and confirm that the movement comes from the ratio edit.
+**Use it.** Use the lowest clearly audible offset on the final held note of a simple chord sequence. Record the unchanged version and confirm that the movement comes from the ratio edit.
 
 ## 036 — Keep two carriers in tune while detuning their modulation
 
@@ -82,13 +87,17 @@ Detune a modulator while leaving both carriers on the same pitch. The color can 
 
 **Listen.** Listen for even transposition when both operators move together. When only the modulator moves, listen for a new edge or beating around a familiar pitch.
 
-**Reconstruct.** Use ALGO 2 with C and B1 at 1.00, A and B2 at 2.00, A LEV 32, B LEV 68, and MIX 0. Play A4. Record DTUN 0 and 32. On the Digitone II this control offsets A and B2, so both branch modulators can move while their audible carriers retain the same base ratio.
+**Set up.** Use ALGO 2 and play A4. Record the same note twice.
+
+1. Set C and B1 to 1.00 and A and B2 to 2.00.
+2. Set A LEV 32 · B LEV 68 · MIX 0.
+3. Record at DTUN 0, then at 32. DTUN offsets A and B2, so both modulators can move while the carriers keep their base ratios.
 
 **Experiment.** Return DTUN to 0. Apply a small offset separately to both A and C on the X branch. To preserve a carrier-to-modulator ratio of 1:2 at the new tuning, the change to A must be twice the change to C in ratio units.
 
 Record the nearest available pair. Compare that result with the modulator-only change and return all offsets to zero.
 
-**Apply.** Use a small DTUN value for a held sound and a tighter version for its short rhythmic reply. Pick a setting that keeps the line recognizable when both tracks play.
+**Use it.** Use a small DTUN value for a held sound and a tighter version for its short rhythmic reply. Pick a setting that keeps the line recognizable when both tracks play.
 
 **Optional references.** [ChrisLody’s parallel-stack demonstration](https://www.youtube.com/watch?v=gwkkqzth59Y&t=395s)
 
@@ -98,13 +107,13 @@ A patch can sound balanced down low and sharp up high. Use key tracking to softe
 
 **Listen.** Play the low and high notes with key tracking at zero. After raising tracking, compare the high note with its earlier take. Listen especially to its brightness.
 
-**Reconstruct.** Use ALGO 2 at X with C 1.00, A 2.00, A LEV 45, and ATRG OFF. Set all SYN 4 key tracking controls to zero. Record C3, C4, C5, C6 and C7 with equal gates and velocity.
+**Set up.** Use ALGO 2 at X with C 1.00, A 2.00, A LEV 45, and ATRG OFF. Set all SYN 4 key tracking controls to zero. Record C3, C4, C5, C6 and C7 with equal gates and velocity.
 
 Set SYN 4 KEY TRACK A to a modest positive setting and repeat the same five notes. Increase the value if the upper-register change is difficult to hear.
 
 **Experiment.** Choose the lowest and highest notes that will actually appear in your music. Compare them at equal apparent level before choosing the final A tracking value. Check one additional octave to see where the patch stops behaving as you intend.
 
-**Apply.** Write a phrase that jumps between bass and treble. Use one preset for all of it. Save the numeric tracking setting and a dry before-and-after take.
+**Use it.** Write a phrase that jumps between bass and treble. Use one preset for all of it. Save the numeric tracking setting and a dry before-and-after take.
 
 **Optional references.** [scaling demonstration](https://www.youtube.com/watch?v=dA1bphMfIDs&t=172s)
 
@@ -112,15 +121,15 @@ Set SYN 4 KEY TRACK A to a modest positive setting and repeat the same five note
 
 Operator key tracking changes how strongly an oscillator modulates across the keyboard. Filter tracking changes how much of the resulting tone passes through.
 
-**Listen.** At the same note, a source with fewer upper partials can sound different from a bright source heard through a moving low-pass cutoff. Use your recordings from 037 as a reference.
+**Listen.** Play a low note and a high note at the same velocity. In each register, compare a softer FM source with a brighter source heard through a partly closed filter. Listen for which one keeps more of its bite at the start.
 
-**Reconstruct.** On a copy of 037, set SYN 4 KEY TRACK A to 0. Select a low-pass mode and lower cutoff enough to soften the highest notes cleanly, with resonance and filter envelope depth zero.
+**Set up.** On a copy of 037, set SYN 4 KEY TRACK A to 0. Select a low-pass mode and lower cutoff enough to soften the highest notes cleanly, with resonance and filter envelope depth zero.
 
 In the preset's KEY TRACKING menu assign filter frequency as one destination, with DEP initially +8. Compare C4, C5 and C6. Around the hardware’s middle C reference, a positive assignment moves cutoff in opposite directions below and above the center. [Elektron settings, pp. 38–39](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=38)
 
 **Experiment.** Repeat with negative depth. Compare either filter-controlled version with positive SYN 4 KEY TRACK A and open cutoff. Write down which operation changed the source modulation and which changed the filter. Keep velocity assignments off.
 
-**Apply.** Develop a bass and treble version of one ensemble patch. Use operator scaling for one version and a preset tracking assignment for the other. Document the reason for each choice in terms of the part it has to play.
+**Use it.** Develop a bass and treble version of one ensemble patch. Use operator scaling for one version and a preset tracking assignment for the other. Document the reason for each choice in terms of the part it has to play.
 
 ## 039 — Separate note range from playing strength
 
@@ -128,13 +137,13 @@ Register and playing strength can both affect brightness. Compare one pitch at t
 
 **Listen.** Repeat one note at soft and strong velocity. Listen for a change in color at the same pitch. Then replay your low and high takes from 037 at the same velocity.
 
-**Reconstruct.** Use the X patch from 037 with A LEV 34 and choose one moderate SYN 4 A tracking setting. In the preset VELOCITY MOD menu assign SYN 2 A LEV with modest positive depth.
+**Set up.** Use the X patch from 037 with A LEV 34 and choose one moderate SYN 4 A tracking setting. In the preset VELOCITY MOD menu assign SYN 2 A LEV with modest positive depth.
 
 In the sequencer, test C4 and C6 at velocities 55 and 110, for four comparisons. Leave note length and AMP settings identical. [Elektron settings, p. 39](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=39)
 
 **Experiment.** Remove the velocity assignment and repeat. Then restore it and remove SYN 4 tracking. Compare the four conditions as a two-by-two grid. Pick a depth that makes force audible without erasing the differences you wanted between registers.
 
-**Apply.** Program a hard low note and a soft high reply, then invert the velocities. Choose the version that serves the phrase best, and name which part of its contour came from key tracking.
+**Use it.** Program a hard low note and a soft high reply, then invert the velocities. Choose the version that serves the phrase best, and name which part of its contour came from key tracking.
 
 **Optional references.** [ChrisLody’s velocity comparison](https://www.youtube.com/watch?v=dA1bphMfIDs&t=388s)
 
@@ -144,13 +153,13 @@ Make a map of the settings that keep your patch playable in two registers. Test 
 
 **Listen.** Play a two-bar bass phrase an octave higher on the same preset. Identify the exact notes where its role becomes unclear because the color or pitch focus changes.
 
-**Reconstruct.** Begin with C 1.00, A 2.00 and A LEV 38 from 037. Record one phrase at C3–C4 and a separate treble answer at C5–C6. Adjust SYN 4 KEY TRACK A to keep the treble within the desired tone range. Keep AMP and filter fixed for this first pass.
+**Set up.** Begin with C 1.00, A 2.00 and A LEV 38 from 037. Record one phrase at C3–C4 and a separate treble answer at C5–C6. Adjust SYN 4 KEY TRACK A to keep the treble within the desired tone range. Keep AMP and filter fixed for this first pass.
 
 **Experiment.** On a copy change the A ratio to 1.00 while keeping the chosen tracking value. Compare all four registrations at matched levels and then in a full pattern.
 
 If the treble answer still needs a different role, use a documented parameter lock at the first phrase boundary rather than changing all its notes.
 
-**Apply.** Combine the bass and treble phrase in eight bars. Leave two unaccompanied beats where the listener can hear the exact transition between registers.
+**Use it.** Combine the bass and treble phrase in eight bars. Leave two unaccompanied beats where the listener can hear the exact transition between registers.
 
 ## Build a bass patch that can take a lead break
 

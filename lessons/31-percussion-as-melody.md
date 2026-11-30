@@ -4,7 +4,13 @@ Tune FM Drum for bass, melody and chords. Listen past the attack to check the st
 
 ## Make a melody from a drum voice
 
-Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Set **SDEP 0**, **body DEC 62 / LEV 80**, and **A RATIO 2.00 / MOD 41 / DEC 16 / END 0**. Play **C5, G5, E5, D5** at one beat per note.
+Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
+
+- **SYN 1.** Set **SDEP 0** for a steady pitch.
+- **SYN 2.** Set operator A to **RATIO 2.00 · MOD 41 · DEC 16 · END 0**.
+- **SYN 3.** Set the body to **DEC 62 · LEV 80**.
+
+Play **C5, G5, E5, D5** at one beat per note. Listen for the pitch after each strike.
 
 **Where it fits.** The short modulation burst sounds like a strike, but the body keeps a stable pitch. Use it as a melody over a kit with shorter tails.
 
@@ -38,11 +44,11 @@ Give an FM Drum key sound a bright first instant and a stable note afterward. Fo
 
 **Listen.** In the [electric keys study](09-electric-keys.md), hear how bright the tines are at onset compared with the pitch that follows.
 
-**Reconstruct.** On C5 set SDEP 0, body DEC 62 and LEV 80. Set A ratio 2.00, MOD 41, DEC 16 and END 0. Add no noise. Sequence C5, G5, E5 and D5 with one beat per note.
+**Set up.** On C5 set SDEP 0, body DEC 62 and LEV 80. Set A ratio 2.00, MOD 41, DEC 16 and END 0. Add no noise. Sequence C5, G5, E5 and D5 with one beat per note.
 
 **Experiment.** Increase A DEC to 32 and compare at matched level. Give the highest note a shallow A MOD lock and hear how it changes the phrase’s accent.
 
-**Apply.** Write a dry melody and answer it with the same rhythm one octave down. Adjust the high-voice bright edge by ear.
+**Use it.** Write a dry melody and answer it with the same rhythm one octave down. Adjust the high-voice bright edge by ear.
 
 ## 242 — Make a metallic bass that tracks the notes
 
@@ -50,23 +56,23 @@ Use a metallic attack over a bass that tracks the notes you play. Make sure the 
 
 **Listen.** In [210](27-modern-electronic-percussion.md#210--turn-a-long-sub-kick-into-a-tuned-bass), find the point when the bass line sounds pitched even without a separate bass part.
 
-**Reconstruct.** Set body DEC 57 and LEV 89 at C3. Use SDEP 4, STIM 9, and A ratio near 1.41 with MOD 33, DEC 22 and END 4. Check that the tail still identifies the note. Compare C3, D♯3 and G3 against the sine reference.
+**Set up.** Set body DEC 57 and LEV 89 at C3. Use SDEP 4, STIM 9, and A ratio near 1.41 with MOD 33, DEC 22 and END 4. Check that the tail still identifies the note. Compare C3, D♯3 and G3 against the sine reference.
 
 **Experiment.** Double A END. Check whether the melody is still clear against a higher track. If necessary, lower A MOD without changing the carrier.
 
-**Apply.** Put the bass on two syncopated figures and give the longer note the cleanest tail.
+**Use it.** Put the bass on two syncopated figures and give the longer note the cleanest tail.
 
 ## 243 — Play a moving line on an FM Drum marimba
 
 Play a short melody on an FM Drum mallet patch. Balance the dry strike with enough ring for each note to carry its pitch.
 
-**Listen.** Compare the dry pitch of the [mallet study](10-mallets-and-bells.md) and the hollow material in [226](29-acoustic-materials.md#226--give-a-temple-block-like-hit-a-distinct-cavity).
+**Listen.** Tap the same pitch with a dry mallet and a hollow hit. Listen just after each strike and choose the one whose tail gives you the clearer note. [Mallets](10-mallets-and-bells.md) · [Hollow block](29-acoustic-materials.md#226--give-a-temple-block-like-hit-a-distinct-cavity)
 
-**Reconstruct.** At G4 set body DEC 40, LEV 84, SDEP 0, A ratio 4.00, MOD 27, DEC 12 and END 2. Sequence G4, D5, E5 and B4. Lock a shorter body DEC on the highest note and check pitch with the dry reference.
+**Set up.** At G4 set body DEC 40, LEV 84, SDEP 0, A ratio 4.00, MOD 27, DEC 12 and END 2. Sequence G4, D5, E5 and B4. Lock a shorter body DEC on the highest note and check pitch with the dry reference.
 
 **Experiment.** Try ratio 3.00 with all envelopes fixed. Compare how the attack balances against the main pitch at both ends of the melody.
 
-**Apply.** Use a bright high answer after a lower motif. Keep a decay short enough for quick notes to remain distinct.
+**Use it.** Use a bright high answer after a lower motif. Keep a decay short enough for quick notes to remain distinct.
 
 ## 244 — Put an acid-like motion on an articulated line
 
@@ -74,11 +80,11 @@ Give a repeated pitched line a moving filter accent. Listen for extra edge on se
 
 **Listen.** Play a repeated note with one brighter cutoff setting. Listen for an accent that changes color at the same pitch.
 
-**Reconstruct.** Use G3 with a brighter OP.C waveform, body DEC 42, LEV 75 and SDEP 0. Add MULTI-MODE low-pass with FREQ near 54, RESO 35, ENV +20, ATK 0, short DEC and SUS 0. Keep FLT.T enabled on note trigs. Sequence four MIDI notes and keep A/B MOD at zero.
+**Set up.** Use G3 with a brighter OP.C waveform, body DEC 42, LEV 75 and SDEP 0. Add MULTI-MODE low-pass with FREQ near 54, RESO 35, ENV +20, ATK 0, short DEC and SUS 0. Keep FLT.T enabled on note trigs. Sequence four MIDI notes and keep A/B MOD at zero.
 
 **Experiment.** Lock FLTR FREQ higher on one trig and change A MOD alone on a copy using an A ratio of 2.00. Record the differences at similar loudness.
 
-**Apply.** Set two accent types against a plain pulse. Leave the sustained note on a lower, less resonant setting.
+**Use it.** Set two accent types against a plain pulse. Leave the sustained note on a lower, less resonant setting.
 
 **Optional references.** [FM acid comparison](https://www.youtube.com/watch?v=uYVsS_X17bM&t=322s)
 
@@ -88,11 +94,11 @@ Use a resonant pluck as a melodic voice. Keep its hollow ring short enough to le
 
 **Listen.** Compare plain and hollow bodies in 226 while focusing on how reliably each carries pitch.
 
-**Reconstruct.** Copy 226, use C5, E5 and G5 and extend body DEC to 31. Lower COMB− feedback until the recognizable note survives at each played pitch. Record the filter’s FREQ and feedback. Keep SDEP zero.
+**Set up.** Copy 226, use C5, E5 and G5 and extend body DEC to 31. Lower COMB− feedback until the recognizable note survives at each played pitch. Record the filter’s FREQ and feedback. Keep SDEP zero.
 
 **Experiment.** Extend the motif an octave with FREQ fixed. Compare a second pass with a FREQ lock adjusted by ear on the highest trig. If the resonance competes with the melody, lower feedback and retain more of the dry attack.
 
-**Apply.** Assign the pluck one note in an answering position or move it through the whole motif. Choose the clearer arrangement.
+**Use it.** Assign the pluck one note in an answering position or move it through the whole motif. Choose the clearer arrangement.
 
 ## 246 — Make percussion sing after the attack
 
@@ -100,11 +106,11 @@ Let a percussion hit sing after its first instant. Extend the stable part of the
 
 **Listen.** In a longer struck sound, find the time when the ear switches from hearing a strike to following pitch.
 
-**Reconstruct.** At A4 use body DEC 76, LEV 82, A ratio 2.00, MOD 24, DEC 15, END 5 and SDEP 0. Keep a long gate, no sends, and add a gentle sine LFO to A MOD in FREE mode with slow SPD and depth +7.
+**Set up.** At A4 use body DEC 76, LEV 82, A ratio 2.00, MOD 24, DEC 15, END 5 and SDEP 0. Keep a long gate, no sends, and add a gentle sine LFO to A MOD in FREE mode with slow SPD and depth +7.
 
 **Experiment.** Compare with the LFO routed to AMP PAN at the same measured cycle length. Keep the sequence and the brightness at onset comparable.
 
-**Apply.** Let one note remain as a quiet singing trail when a shorter patch takes over the melody.
+**Use it.** Let one note remain as a quiet singing trail when a shorter patch takes over the melody.
 
 ## 247 — Voice a chord with three percussive lanes
 
@@ -112,11 +118,11 @@ Give three percussive tracks different notes of a chord. Balance their attacks a
 
 **Listen.** Audition the three notes of a chord separately and together. Identify which attack draws attention first.
 
-**Reconstruct.** Load 241 on three lanes at C4, G4 and E5. Set body DEC 62, 45 and 35 respectively. Trigger simultaneously and use lower A MOD and playback gain on the top lane. Keep all gates long enough for the decays.
+**Set up.** Load 241 on three lanes at C4, G4 and E5. Set body DEC 62, 45 and 35 respectively. Trigger simultaneously and use lower A MOD and playback gain on the top lane. Keep all gates long enough for the decays.
 
 **Experiment.** Microtime the top note later and compare with the simultaneous version. Ask whether the same harmony reads as a chord, an arpeggio or a chord plus reply.
 
-**Apply.** Alternate aligned and staggered entrances to let percussion carry chord changes without another instrument.
+**Use it.** Alternate aligned and staggered entrances to let percussion carry chord changes without another instrument.
 
 ## 248 — Turn repeated hits into a pitched bed
 
@@ -124,11 +130,11 @@ Use repeated pitched hits to build a nearly continuous bed. Adjust the spacing a
 
 **Listen.** Compare the individual strokes of a drum and the held pitch from 246. Listen for the point where repeated attacks begin to feel continuous.
 
-**Reconstruct.** Use two copies of 246 with no LFO at A3 and E4 and body DEC 81. Stagger their trigs on alternating eighths at 90 BPM, use long gates and keep each track quiet. Compare with a version at quarter-note spacing.
+**Set up.** Use two copies of 246 with no LFO at A3 and E4 and body DEC 81. Stagger their trigs on alternating eighths at 90 BPM, use long gates and keep each track quiet. Compare with a version at quarter-note spacing.
 
 **Experiment.** Raise A MOD on one lane and repeat. If the bed starts to sound like foreground strikes, reduce A MOD or lengthen the repeat spacing and compare.
 
-**Apply.** Bring this pitched bed in under a short, clearly articulated melody. Fade one voice as the melody moves into its register.
+**Use it.** Bring this pitched bed in under a short, clearly articulated melody. Fade one voice as the melody moves into its register.
 
 ## Write a melodic section entirely with drum voices
 

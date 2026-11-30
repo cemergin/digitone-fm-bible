@@ -4,7 +4,12 @@ Use waveshaping, delay and sample-rate reduction to push percussion into rougher
 
 ## Make a rough kick for a phrase ending
 
-Copy the [short kick from 202](26-iconic-drum-machines.md#202--give-a-short-kick-a-hard-leading-edge). Set **TLEV 0**. Play **C3** at **SYN 1 · FOLD 0**, then bring **FOLD** up slowly until its edge is distinct. Match the playback levels before comparing.
+Copy the [short kick from exercise 202](26-iconic-drum-machines.md#202--give-a-short-kick-a-hard-leading-edge).
+
+- **SYN 4.** Set **TLEV 0** to take out the separate click.
+- **SYN 1.** Start at **FOLD 0**. Raise FOLD until you hear a distinct rough edge.
+
+Tap **C3** before and after the change. Bring the two versions to a similar listening level, then use **FOLD 0** as the starting point for the dry track in the loop.
 
 **Where it fits.** FOLD roughens the pitched body. Use the rough copy on the last hit of a phrase and the dry one for the main beat, so the change reads as an accent.
 
@@ -36,11 +41,11 @@ Give an industrial kick a rougher surface without losing its low weight. Compare
 
 **Listen.** Compare a low kick with a version that has an audible midrange edge after the click.
 
-**Reconstruct.** Use [202](26-iconic-drum-machines.md#202--give-a-short-kick-a-hard-leading-edge) with TLEV 0. Increase SYN 1 FOLD from zero until the body brightens. Save the exact value. Add MULTI-MODE low-pass, RESO 0 and ENV 0, and lower FREQ until the sharpest edge recedes.
+**Set up.** Use [202](26-iconic-drum-machines.md#202--give-a-short-kick-a-hard-leading-edge) with TLEV 0. Increase SYN 1 FOLD from zero until the body brightens. Save the exact value. Add MULTI-MODE low-pass, RESO 0 and ENV 0, and lower FREQ until the sharpest edge recedes.
 
 **Experiment.** Restore FOLD 0 and use moderate FX OVER in PRE at the same cutoff. Match the two output recordings and compare the sound immediately after onset.
 
-**Apply.** Put the rough kick on the last downbeat of an otherwise dry four-bar pattern.
+**Use it.** Put the rough kick on the last downbeat of an otherwise dry four-bar pattern.
 
 ## 210 — Turn a long sub kick into a tuned bass
 
@@ -48,11 +53,11 @@ Stretch a sub kick until its tail can carry a bass note. Tune the settled part t
 
 **Listen.** Listen past the pitch drop until the low tail settles. Use that part to compare your programmed notes with a tuner or a matching sine.
 
-**Reconstruct.** Begin with [201](iv-fm-drum-pilot.md#201--deep-sub-kick) at C3. Use SDEP 14, STIM 10, DEC 70 and no noise. Check the steady tail against the source MIDI note, then program C3, G3, D♯3 and C3 over four bars.
+**Set up.** Begin with [201](iv-fm-drum-pilot.md#201--deep-sub-kick) at C3. Use SDEP 14, STIM 10, DEC 70 and no noise. Check the steady tail against the source MIDI note, then program C3, G3, D♯3 and C3 over four bars.
 
 **Experiment.** Shorten DEC on a note that overlaps the next entrance. Compare the original and edited bass against a quiet short kick. Keep the long tail’s pitch fixed as you change its duration.
 
-**Apply.** Use a long anchor at the phrase start and a short pitched answer under a syncopated drum.
+**Use it.** Use a long anchor at the phrase start and a short pitched answer under a syncopated drum.
 
 **Optional references.** [Roland’s discussion of the 808 in hip-hop](https://articles.roland.com/retracing-the-roland-sound-in-hip-hop/)
 
@@ -62,35 +67,35 @@ Shorten a kick until it fits a fast beat. Listen for when the next hit regains a
 
 **Listen.** At a fast tempo, follow the gap between a kick’s body and the next attack rather than judging the kick in isolation.
 
-**Reconstruct.** Use 202 with SDEP 33 at 150 BPM. Program quarter notes and add an eighth-note pickup before beat 4. Set body DEC 30, add FX OVER in POST until the midrange is audible, and copy the pattern with body DEC 18 on the pickup.
+**Set up.** Use 202 with SDEP 33 at 150 BPM. Program quarter notes and add an eighth-note pickup before beat 4. Set body DEC 30, add FX OVER in POST until the midrange is audible, and copy the pattern with body DEC 18 on the pickup.
 
 **Experiment.** Compare the shortened pickup with lower drive on that trig and the original decay. Match playback levels of the two loops.
 
-**Apply.** Save a long and short kick variant. Use the short one in the fastest part of a break.
+**Use it.** Save a long and short kick variant. Use the short one in the fastest part of a break.
 
 ## 212 — Turn a pitch sweep into an electro zap
 
 Use a quick pitch sweep to turn a hit into a zap. Shape the tail so the sweep reads as a distinct gesture.
 
-**Listen.** Hear the difference between the brief sweep in 202 and a pitch descent that reads as its own gesture.
+**Listen.** Listen to how quickly the 202 kick settles. Then hear the longer version as one descending gesture. Try to follow where its pitch starts and where it lands.
 
-**Reconstruct.** Set C5, STIM 38, SDEP 57, body DEC 41 and LEV 74. Use A ratio 2.00 with MOD 28, DEC 17 and END 0. Keep NLEV and TLEV zero.
+**Set up.** Set C5, STIM 38, SDEP 57, body DEC 41 and LEV 74. Use A ratio 2.00 with MOD 28, DEC 17 and END 0. Keep NLEV and TLEV zero.
 
 **Experiment.** Halve STIM, and separately halve SDEP. Check which adjustment better retains the sharp attack while shortening the audible fall.
 
-**Apply.** Use the long sweep as a staggered response to a bass note, then use its short variant as a pickup.
+**Use it.** Use the long sweep as a staggered response to a bass note, then use its short variant as a pickup.
 
 ## 213 — Leave a rimshot echo in a sparse groove
 
 Give a rimshot room for a few audible echoes. Set the delay so the repeats answer the dry hit without swallowing the pulse.
 
-**Listen.** Revisit [158’s delay study](20-moving-atmospheres.md#158--let-a-delay-repeat-a-change-in-tone). Hear how repeats extend a small source without giving each repeat its own accent.
+**Listen.** Play the source by itself, then with repeats. Follow the original accent and check whether the repeats sound like a continuation of it. [Delay study](20-moving-atmospheres.md#158--let-a-delay-repeat-a-change-in-tone)
 
-**Reconstruct.** Set G5, body DEC 14, LEV 48, A ratio 2.00, MOD 37, DEC 8 and END 0. Select a short hard transient at TLEV 20. At 110 BPM program one offbeat and set a synced delay near three sixteenths, with low feedback and moderate DEL send.
+**Set up.** Set G5, body DEC 14, LEV 48, A ratio 2.00, MOD 37, DEC 8 and END 0. Select a short hard transient at TLEV 20. At 110 BPM program one offbeat and set a synced delay near three sixteenths, with low feedback and moderate DEL send.
 
 **Experiment.** Record the dry hit and the repeats. Change the delay filtering so successive hits become less prominent. Keep the time and source pitch fixed.
 
-**Apply.** Use the echoes across an empty beat. Leave one later rim hit dry to reset the sense of distance.
+**Use it.** Use the echoes across an empty beat. Leave one later rim hit dry to reset the sense of distance.
 
 ## 214 — Make the briefest useful click
 
@@ -98,23 +103,23 @@ Reduce a hit to the smallest attack that still reads in a groove. Let the surrou
 
 **Listen.** In a sparse pattern, find the quietest short sound that still marks the subdivision.
 
-**Reconstruct.** Set body LEV and NLEV to 0. On SYN 4 audition three short TRAN options at TLEV 28 with BASE 0 and WDTH open. Keep the least pitched one. Set BASE near 50 and compare.
+**Set up.** Set body LEV and NLEV to 0. On SYN 4 audition three short TRAN options at TLEV 28 with BASE 0 and WDTH open. Keep the least pitched one. Set BASE near 50 and compare.
 
 **Experiment.** Add a low body on a copy at C4 with LEV 18 and DEC 8. Match the level and compare whether the click survives under a separate bass.
 
-**Apply.** Place four quiet clicks at offbeat positions and increase TLEV on one without adding a new layer.
+**Use it.** Place four quiet clicks at offbeat positions and increase TLEV on one without adding a new layer.
 
 ## 215 — Turn a snare into a metallic offbeat
 
 Place a ringing metallic snare off the beat. Balance its ring so the accent catches your ear and leaves room for the next pulse.
 
-**Listen.** Compare [204](26-iconic-drum-machines.md#204--balance-the-noise-against-the-snare-body) with [196’s metal study](25-percussion-foundations.md#196--make-metallic-resonance-with-an-operator-pair). Hear where a ringing component starts to dominate.
+**Listen.** Listen for the point where the new metal ring covers the snare’s pitched body or its burst of noise. Compare the parts separately if the combined hit is hard to read. [Snare](26-iconic-drum-machines.md#204--balance-the-noise-against-the-snare-body) · [Metal resonance](25-percussion-foundations.md#196--make-metallic-resonance-with-an-operator-pair)
 
-**Reconstruct.** Start with 204 on B4, change A ratio to the nearest value to 1.41, set MOD 48 and END 12, and use body DEC 29. Set NLEV 46 and NDEC 18. Start with NRST ON.
+**Set up.** Start with 204 on B4, change A ratio to the nearest value to 1.41, set MOD 48 and END 12, and use body DEC 29. Set NLEV 46 and NDEC 18. Start with NRST ON.
 
 **Experiment.** Raise GRAN gradually and record where you first hear distinct grains. Compare that setting to smooth noise at the same NLEV and play the hits against a dry kick.
 
-**Apply.** Place the metallic snare on the first offbeat of one bar. Repeat the normal snare on the next, keeping their midpoint levels close.
+**Use it.** Place the metallic snare on the first offbeat of one bar. Repeat the normal snare on the next, keeping their midpoint levels close.
 
 ## 216 — Fracture a cymbal with rate reduction
 
@@ -122,11 +127,11 @@ Use rate reduction to break the surface of a cymbal sound. Compare the original 
 
 **Listen.** Listen past the first strike to the continuing cymbal ring. Compare that tail again when you add rate reduction.
 
-**Reconstruct.** Begin with [205](iv-fm-drum-pilot.md#205--metallic-hi-hat), set NDEC 48 and body DEC 24, and record the longer version. On a copy set FX SRR to a moderate amount and use SR.RT POST. Keep FX OVER zero.
+**Set up.** Begin with [205](iv-fm-drum-pilot.md#205--metallic-hi-hat), set NDEC 48 and body DEC 24, and record the longer version. On a copy set FX SRR to a moderate amount and use SR.RT POST. Keep FX OVER zero.
 
 **Experiment.** Compare SR.RT PRE and POST with a narrow low-pass setting and the same FX value. Note which creates the more conspicuous pitched artifacts and where they appear in the tail.
 
-**Apply.** Use the broken cymbal as the final beat of a groove with mostly clean hits.
+**Use it.** Use the broken cymbal as the final beat of a groove with mostly clean hits.
 
 **Optional references.** [Gordon Reid’s cymbal synthesis](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
 

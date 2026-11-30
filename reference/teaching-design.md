@@ -13,3 +13,11 @@ The course starts each chapter with a sound you can use in music. This review ex
 | A sound made successfully while following a recipe can still be hard to rebuild later. | On returning to a chapter, recall one control and its intended effect, try it, then check the recipe. | In experiments with written study material, recalling information helped on later tests that asked participants to apply it to new questions. Recalling and then testing a synth setting is the guide’s adaptation of that idea. [Butler, retrieval and transfer](https://pubmed.ncbi.nlm.nih.gov/20804289/) |
 
 These studies cover different learners and tasks. The revisions apply their findings to FM synthesis as design choices. Learning outcomes for this course still need to be measured with learners. A practical evaluation would track whether a learner can identify an audible change, choose a control to fix a patch, and use it again in a new musical context after a break.
+
+## Writing and page layout
+
+The editorial pass found three points where readers had to pause to decode the page. Some opening recipes switched screens several times in one paragraph. Some listening prompts named an earlier exercise before describing the sound. The loop tables gave exact positions, but heavily spaced phrases and asymmetric rhythms were hard to see at a glance.
+
+The opening recipes now group settings by Digitone screen and put the first note or play instruction on its own line. Longer comparisons separate setup, playback and judgment. The **Listen** prompts describe something you can locate in the sound. For instance, the machine-impact exercise asks you to listen for three thuds getting closer together and a final hit that feels heavier than the first.
+
+The silent timing preview shows where each note lands while you replay the phrase on the instrument. The table gives the exact note lengths and identifies which track or sound to use. [Machine-impact exercise](../lessons/30-experimental-percussion.md#234--suggest-a-heavy-mechanism-falling-in-stages) · [9/8 timing preview](../lessons/28-percussion-traditions.md#loop-while-you-tweak)

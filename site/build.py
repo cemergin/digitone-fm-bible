@@ -234,11 +234,16 @@ def render_markdown(source, total, neighbors=None):
     if neighbors is not None:
         heading, _, paragraphs = html.partition("\n<p>")
         intro, _, body = paragraphs.partition("</p>")
+        before_loop, loop, practice_body = body.partition('<h3 id="loop-while-you-tweak">')
+        if loop:
+            body = ('<section class="chapter-starter">' + before_loop + '</section>'
+                    + loop + practice_body)
         html = (f'{heading}\n<p class="chapter-intro">{intro}</p>'
                 + chapter_navigation(neighbors, "Chapter navigation")
                 + body + chapter_navigation(neighbors, "Continue through the course"))
     progress = f'<p class="mono" data-progress data-total="{total}"></p>' if source.parent.name == "lessons" else ""
-    return shell(title, f'<article class="wrap prose">{progress}{html}</article>', base=base)
+    chapter_class = " chapter-page" if neighbors is not None else ""
+    return shell(title, f'<article class="wrap prose{chapter_class}">{progress}{html}</article>', base=base)
 
 
 def practice_controls(number, base):

@@ -4,7 +4,14 @@ Turn familiar drum ingredients into electrical bursts, machine impacts and falli
 
 ## Make a clean hit break into digital fragments
 
-Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Play **A♯4** with **body DEC 30 / LEV 78**, **A RATIO 2.00 / MOD 55 / DEC 18 / END 0** and **NLEV 24 / NDEC 15**. Set **FX · SR.RT POST** and raise **SRR** slowly from zero.
+Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
+
+- **SYN 2.** Set operator A to **RATIO 2.00 · MOD 55 · DEC 18 · END 0**.
+- **SYN 3.** Set the body to **DEC 30 · LEV 78**.
+- **SYN 4.** Set **NLEV 24 · NDEC 15**.
+- **FX.** Set **SR.RT POST**. Start with **SRR 0**.
+
+Repeat **A♯4** as you raise **SRR**. Leave a gap between hits to hear the tail break up.
 
 **Where it fits.** Rate reduction breaks up the tail while the hit still has a recognizable start. Use it as an industrial reply, and leave one step empty afterward so the fragments are exposed.
 
@@ -33,37 +40,37 @@ Complete [239, Particle snare](iv-fm-drum-pilot.md#239--particle-snare) to hear 
 
 Use digital processing to break up a previously steady strike. Leave enough of the onset to hear what the fragments came from.
 
-**Listen.** Compare the dry and reduced tails in [216](27-modern-electronic-percussion.md#216--fracture-a-cymbal-with-rate-reduction). Decide whether the breakup is audible right at onset.
+**Listen.** Play the same strike first at full sample rate, then with SRR raised. Listen separately to the first click and the tail to find where the digital breakup becomes obvious. [Rate-reduction comparison](27-modern-electronic-percussion.md#216--fracture-a-cymbal-with-rate-reduction)
 
-**Reconstruct.** At A♯4 set body DEC 30 and LEV 78, A ratio 2.00, MOD 55, DEC 18 and END 0. Add NLEV 24 and NDEC 15. Set FX SR.RT POST. Increase SRR gradually until fragments stand out and record the value.
+**Set up.** At A♯4 set body DEC 30 and LEV 78, A ratio 2.00, MOD 55, DEC 18 and END 0. Add NLEV 24 and NDEC 15. Set FX SR.RT POST. Increase SRR gradually until fragments stand out and record the value.
 
 **Experiment.** Restore SRR to its full-rate setting and lower FX BR instead. Compare both at matched output level, then try moving only SRR to PRE with FLTR 1 low-pass partly closed.
 
-**Apply.** Alternate the smooth and broken version, preserving the pitch and timing of the original accents.
+**Use it.** Alternate the smooth and broken version, preserving the pitch and timing of the original accents.
 
 ## 234 — Suggest a heavy mechanism falling in stages
 
 Build a falling machine gesture from several distinct impacts. Let their timing and pitch suggest one heavy action.
 
-**Listen.** Recall the beginning, middle and end of the [machine cycle](19-mechanical-gestures.md#152--compose-a-single-machine-cycle).
+**Listen.** Listen for three separate thuds getting closer together. The target is one falling mechanism whose final hit sounds heavier than the first. [Machine-cycle study](19-mechanical-gestures.md#152--compose-a-single-machine-cycle)
 
-**Reconstruct.** Use [212](27-modern-electronic-percussion.md#212--turn-a-pitch-sweep-into-an-electro-zap) on F5, G4 and G3 at steps 1, 3 and 4. Use SDEP 24 on all trigs and lock body DEC 21, 28 and 46 respectively. Put the last hit about 3 dB louder in the recording.
+**Set up.** Use [212](27-modern-electronic-percussion.md#212--turn-a-pitch-sweep-into-an-electro-zap) on F5, G4 and G3 at steps 1, 3 and 4. Use SDEP 24 on all trigs and lock body DEC 21, 28 and 46 respectively. Put the last hit about 3 dB louder in the recording.
 
 **Experiment.** Equalize the spacing in another run. Compare the impression of acceleration and identify where the falling pitch reads most clearly.
 
-**Apply.** Use the gesture once and follow it with one quiet resonance that survives past the last impact.
+**Use it.** Use the gesture once and follow it with one quiet resonance that survives past the last impact.
 
 ## 235 — Give an imagined hand drum an unfamiliar skin
 
 Give an imagined drum a familiar pitched body and an unfamiliar surface. Compare changes to the skin-like buzz while the main strike stays intact.
 
-**Listen.** Compare the stable membrane of [197](25-percussion-foundations.md#197--suggest-a-hollow-membrane) with the grain in 239.
+**Listen.** Listen for a pitched thud followed by a brief rough buzz. Hear the thud as the drum’s body and the buzz as the texture on its surface. [Membrane patch](25-percussion-foundations.md#197--suggest-a-hollow-membrane)
 
-**Reconstruct.** Use 197 at A♯3. Set A ratio near 1.62, MOD 31, END 6. Set NLEV 32, BASE 43 and NDEC 28. Raise GRAN until you can just hear a coarse tail and record that value. Keep body DEC 42.
+**Set up.** Use 197 at A♯3. Set A ratio near 1.62, MOD 31, END 6. Set NLEV 32, BASE 43 and NDEC 28. Raise GRAN until you can just hear a coarse tail and record that value. Keep body DEC 42.
 
 **Experiment.** Switch NRM ON, then compare A♯3 and A♯4 without changing any decay. Repeat with NRM OFF to separate what comes from the pitch-rooted noise.
 
-**Apply.** Make a pitch and duration contrast while preserving the same imagined material.
+**Use it.** Make a pitch and duration contrast while preserving the same imagined material.
 
 ## 236 — Scatter a crystal hit into a widening tail
 
@@ -71,13 +78,13 @@ Start with a solid glassy hit, then let fragments spread away from it. The tail 
 
 **Listen.** Compare the exposed strike in 232 with the layered version below. Listen for one solid impact followed by scattered fragments.
 
-**Reconstruct.** Use that patch for one dry E6 strike. On two extra tracks use body LEV 0, NLEV 43, NDEC 17 and 26, BASE 55 and GRAN just beyond the point where individual grains become audible. Pan the noise tracks gently to opposite sides.
+**Set up.** Use that patch for one dry E6 strike. On two extra tracks use body LEV 0, NLEV 43, NDEC 17 and 26, BASE 55 and GRAN just beyond the point where individual grains become audible. Pan the noise tracks gently to opposite sides.
 
 Place their onsets one and two sixteenths later than the strike at 112 BPM.
 
 **Experiment.** Set the tails to the center and align them with the strike. Compare against the staggered version in stereo and mono at similar level.
 
-**Apply.** Use the spread once as a transition and the dry strike as a recognizable echo of the idea.
+**Use it.** Use the spread once as a transition and the dry strike as a recognizable echo of the idea.
 
 **Optional references.** [Numbers release](https://nmbrs.bandcamp.com/track/bipp)
 
@@ -87,11 +94,11 @@ Pack small clicks together until you hear a flutter. Use their rate and spacing 
 
 **Listen.** Compare countable ticks with hits packed close enough to sound like a flutter. Listen for the point where the rhythm becomes texture.
 
-**Reconstruct.** Use [214](27-modern-electronic-percussion.md#214--make-the-briefest-useful-click) with TLEV 34 and add body LEV 22, DEC 10 and F6. At 106 BPM use brief retrigs on step 6 and again on step 12 with a faster rate. Keep the same hit level on both groups.
+**Set up.** Use [214](27-modern-electronic-percussion.md#214--make-the-briefest-useful-click) with TLEV 34 and add body LEV 22, DEC 10 and F6. At 106 BPM use brief retrigs on step 6 and again on step 12 with a faster rate. Keep the same hit level on both groups.
 
 **Experiment.** Increase GRAN on a separate weak noise layer instead of speeding up the retrig. Compare rhythmic jitter with timbral jitter.
 
-**Apply.** Place three chirps between steady drums, retaining one group as a repeated signature.
+**Use it.** Place three chirps between steady drums, retaining one group as a repeated signature.
 
 **Optional references.** [Warp release](https://aphextwin.bandcamp.com/track/bucephalus-bouncing-ball)
 
@@ -101,13 +108,13 @@ Put an audible rush just before a heavy impact. Compare the two timings so the l
 
 **Listen.** Hear a short rush and a low closure as separate cues in an imagined pressure release.
 
-**Reconstruct.** Sequence [195](25-percussion-foundations.md#195--shape-a-noise-burst) on step 3 with NDEC 37, BASE 38 and NLEV 52. Add [193](25-percussion-foundations.md#193--tune-a-sine-kick-by-its-tail) at step 5 with SDEP 11 and DEC 43.
+**Set up.** Sequence [195](25-percussion-foundations.md#195--shape-a-noise-burst) on step 3 with NDEC 37, BASE 38 and NLEV 52. Add [193](25-percussion-foundations.md#193--tune-a-sine-kick-by-its-tail) at step 5 with SDEP 11 and DEC 43.
 
 Start at 98 BPM with both tracks dry and centered.
 
 **Experiment.** Move the noise one step closer to the hit, then put it just after the hit. Compare which direction implies the pressure was released before or after contact.
 
-**Apply.** Use one short and one long lead-in across a mechanical four-bar phrase.
+**Use it.** Use one short and one long lead-in across a mechanical four-bar phrase.
 
 ## 240 — Design a cymbal whose tail seems to break apart
 
@@ -115,11 +122,11 @@ Begin with a recognizable cymbal strike, then let the tail come apart. Leave spa
 
 **Listen.** Compare a smooth cymbal tail with the separate grains in the particle snare. Focus on when the tail changes behavior.
 
-**Reconstruct.** Use [205](iv-fm-drum-pilot.md#205--metallic-hi-hat) with body DEC 29 and NDEC 53. Put a second layer on a later microtimed trig with body LEV 0, NLEV 50, NDEC 58, BASE 51 and GRAN strong enough to expose separate grains. Compare that layer alone before blending.
+**Set up.** Use [205](iv-fm-drum-pilot.md#205--metallic-hi-hat) with body DEC 29 and NDEC 53. Put a second layer on a later microtimed trig with body LEV 0, NLEV 50, NDEC 58, BASE 51 and GRAN strong enough to expose separate grains. Compare that layer alone before blending.
 
 **Experiment.** Align the two trigs, then repeat the staggered take. Match initial strike levels and check whether a single continuous tail or an overt second event is heard.
 
-**Apply.** Use the most convincing version as the last strike of a phrase, leaving a full bar to hear the change in texture.
+**Use it.** Use the most convincing version as the last strike of a phrase, leaving a full bar to hear the change in texture.
 
 ## Make an impact that turns into a texture
 

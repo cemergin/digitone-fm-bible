@@ -27,9 +27,18 @@ Use a spare Digitone II pattern and load the chapter’s opening sound on a trac
 2. Press **[RECORD]** to enter grid recording. Select **TRIG PARAMETERS** page 1 and press the listed trig keys. Hold each lit trig and set **NOTE**, **LEN** and **VEL**. Use **VEL 80** unless the chapter gives an accent. Leave the unlisted steps empty. For steps 17–32, press **[PAGE]** to reach page two, where keys 1–16 correspond to steps 17–32.
 3. Press **[RECORD]** again to leave grid recording, then press **[PLAY]**. Let the pattern repeat. Turn the chapter’s knobs with no trig held so your tweaks apply to the whole track while playback continues.
 
+**Preview timing** silently highlights each step on the chapter page. Slide **Preview step** to inspect an individual hit or rest. Use the Digitone’s **[PLAY]** button to hear your patch.
+
 **LEN** controls how long the note is held. Start with **1/16** for a short gate, **1/8** for an eighth note, or **1/4** for a quarter note. The patch’s decay and release shape the audible tail.
 
 For the button map, see sections 10.3, 10.11 and 11.2. [Elektron Digitone II manual](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+
+## Read a recipe
+
+- **SYN 2** means page two of the SYN group. Press **[SYN]** repeatedly to reach it. The page matters because controls such as **DEC** appear in several places.
+- A **trig** is a sequencer step set to do something. In the loop tables, each listed trig plays a note or a drum hit.
+- An **envelope** changes something over the life of a note. **AMP** shapes the volume of the whole note. On the common FM Tone starting patch, the operator A envelope changes how much A colors the carrier.
+- The **attack** is the beginning of the sound. The **tail** is what you hear as it fades. Listen to them separately when comparing two versions.
 
 ## Pilot v0.1
 

@@ -4,7 +4,14 @@ Turn FM Tone into a percussion kit. Separate the pitched body, hard onset and me
 
 ## Make a pitched electronic tom
 
-Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). Set **RATIO A** near **1.41**, **SYN 2 · A ATK 0 / DEC 15 / END 0 / LEV 30**, and **ATRG ON**. Use **AMP ATK 2 / DEC 45 / SUS 0**. Tap **A3**, then **E4**.
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
+
+- **SYN 1.** Set **RATIO A** near **1.41**.
+- **SYN 2.** Set operator A to **ATK 0 · DEC 15 · END 0 · LEV 30**.
+- **SYN 3.** Set **ATRG ON**.
+- **AMP.** Set **ATK 2 · DEC 45 · SUS 0**.
+
+Tap **A3**, then **E4**. Hum the pitch left after the rough edge fades.
 
 **Where it fits.** The modulation makes the first part of the hit rougher. The cleaner tail lets you tune the tom and play a two-note fill.
 
@@ -36,11 +43,11 @@ Give a synthetic tom an attack that falls away into a clear pitch. The ringing p
 
 **Listen.** Hear the short attack of the FM Tone kick, then follow the pitch that remains. Keep the new drum ringing long enough to hear a clearer note.
 
-**Reconstruct.** At A3 use ALGO 2 X, C 1.00, A near 1.41, LEV 30, A DEC 15, END 0 and ATRG ON. Set AMP DEC 45. Record an exposed note and compare the same settings at E4.
+**Set up.** At A3 use ALGO 2 X, C 1.00, A near 1.41, LEV 30, A DEC 15, END 0 and ATRG ON. Set AMP DEC 45. Record an exposed note and compare the same settings at E4.
 
 **Experiment.** Raise A END to 15 for a separate take. Compare which is easier to tune by ear from its tail. Shorten AMP DEC before changing the input note if adjacent hits overlap.
 
-**Apply.** Use A3 and E4 as low and high answers to the kick in 113. Alter decay on only the lower hit.
+**Use it.** Use A3 and E4 as low and high answers to the kick in 113. Alter decay on only the lower hit.
 
 **Optional references.** [Reid’s pitched percussion study](https://www.soundonsound.com/techniques/synthesizing-percussion)
 
@@ -50,13 +57,13 @@ Make a closed hat from a short metallic edge. Trim the tail so the hit marks tim
 
 **Listen.** Listen for a pitched ring and a wider metallic edge. Change the decay so you can tell which part lingers after the hit.
 
-**Reconstruct.** On ALGO 2 at Y use B1 around 2.00, B2 around 5.00 and B LEV 85. Set B DEC 15, END 0 and BTRG ON. Play E6 with AMP DEC 16. Keep FDBK at zero first, then increase it slightly to change the B2 modulation source.
+**Set up.** On ALGO 2 at Y use B1 around 2.00, B2 around 5.00 and B LEV 85. Set B DEC 15, END 0 and BTRG ON. Play E6 with AMP DEC 16. Keep FDBK at zero first, then increase it slightly to change the B2 modulation source.
 
 Remove excess low energy with the base-width filter if needed.
 
 **Experiment.** Hold the same note and compare two neighboring B2 ratios. Then compare with a longer AMP decay, leaving the ratio unchanged. Check whether the sound still reads as percussion at the longer tail.
 
-**Apply.** Add one open accent by extending only AMP decay on an offbeat. Keep the other trigs short.
+**Use it.** Add one open accent by extending only AMP decay on an offbeat. Keep the other trigs short.
 
 **Optional references.** [cymbal work](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
 
@@ -66,13 +73,13 @@ Use feedback to add a rough layer around the pitched part of a snare. Hear the t
 
 **Listen.** Listen for the low pitched body first. Then bring in the rough attack and check whether both parts remain distinguishable.
 
-**Reconstruct.** On track one use ALGO 2 X at C4, A 1.00, LEV 18, DEC 12, END 0, ATRG ON and AMP DEC 28. On track two use ALGO 1 X at C6 with A 3.00, LEV 40, DEC 11 and ATRG ON. Keep its B LEV zero.
+**Set up.** On track one use ALGO 2 X at C4, A 1.00, LEV 18, DEC 12, END 0, ATRG ON and AMP DEC 28. On track two use ALGO 1 X at C6 with A 3.00, LEV 40, DEC 11 and ATRG ON. Keep its B LEV zero.
 
 Increase SYN 1 FDBK cautiously to roughen the A branch, and shorten the second track’s AMP DEC to about 15.
 
 **Experiment.** Audition the two tracks separately. Bring the upper track in at a low level and compare a version with zero feedback at the same overall level. This patch uses a rough oscillator branch to fill an attack role.
 
-**Apply.** Align both tracks on one backbeat. Move the upper sound slightly later on a second backbeat and compare the resulting articulation.
+**Use it.** Align both tracks on one backbeat. Move the upper sound slightly later on a second backbeat and compare the resulting articulation.
 
 **Optional references.** [snare synthesis reading](https://www.soundonsound.com/techniques/practical-snare-drum-synthesis)
 
@@ -80,13 +87,13 @@ Increase SYN 1 FDBK cautiously to roughen the A branch, and shorten the second t
 
 A very short upper component can make a hit sound like it was struck with a stick. Keep the body audible once that edge fades.
 
-**Listen.** Compare the pitched wood impression in [073](ii-instruments-pilot.md#073--wooden-mallet) with a short, harder tap where the tail barely registers.
+**Listen.** Compare a dry wooden knock with a harder, shorter tap. Listen after the click to find which one leaves enough tone to suggest wood. [Wooden mallet](ii-instruments-pilot.md#073--wooden-mallet)
 
-**Reconstruct.** Play G5 with ALGO 2 X, C 1.00, A 4.00, LEV 38, A DEC 10, END 0 and ATRG ON. Start AMP DEC 13. On a copy use COMB− with low feedback for a brief secondary ring.
+**Set up.** Play G5 with ALGO 2 X, C 1.00, A 4.00, LEV 38, A DEC 10, END 0 and ATRG ON. Start AMP DEC 13. On a copy use COMB− with low feedback for a brief secondary ring.
 
 **Experiment.** Remove the comb and raise HARM slightly on the negative side to brighten C. Compare at similar apparent loudness. Use the cleaner attack if the ring obscures adjacent notes.
 
-**Apply.** Add three stick hits to a sparse phrase and give just the last one the comb tail.
+**Use it.** Add three stick hits to a sparse phrase and give just the last one the comb tail.
 
 ## 118 — Hear two pitches as one metallic hit
 
@@ -94,13 +101,13 @@ Blend two pitches into one bell-like hit. Choose a balance that keeps the sound 
 
 **Listen.** Hear the individual pitches, then the combined bright accent. Aim for a single cowbell-like strike with a recognizable interval inside it.
 
-**Reconstruct.** Use ALGO 2 with one carrier at C 1.00 and the other at a nearby independent B1 ratio, such as 1.50. Play E5. Keep A LEV and B LEV at zero for the first comparison so each direct carrier tap is plain.
+**Set up.** Use ALGO 2 with one carrier at C 1.00 and the other at a nearby independent B1 ratio, such as 1.50. Play E5. Keep A LEV and B LEV at zero for the first comparison so each direct carrier tap is plain.
 
 Set AMP DEC 20 and compare X, Y and center. Add A 2.00 and A LEV 18 on a second take.
 
 **Experiment.** Change B1 to the closest available ratio just above or below 1.50. Match output level and compare the blend for pitch stability and beating.
 
-**Apply.** Use the dry accent on the longest gap in a kick-and-hat pattern. Move it off the grid once and keep the comparison.
+**Use it.** Use the dry accent on the longest gap in a kick-and-hat pattern. Move it off the grid once and keep the comparison.
 
 **Optional references.** [TR-808 sound guide](https://www.roland.com/global/promos/roland_tr-808/)
 
@@ -110,11 +117,11 @@ Build a sound for the same rhythmic role on both FM Tone and FM Drum. Compare ho
 
 **Listen.** Use the closed hat in 115 and the [FM Drum hat](iv-fm-drum-pilot.md#205--metallic-hi-hat). Hear how the tails differ in pitch focus and texture.
 
-**Reconstruct.** Program identical eighth notes on two spare tracks. Use the 115 patch on FM Tone and 205 on FM Drum. Solo one at a time and match perceived output strength. For FM Drum, compare a version with the noise branch muted, then restore its original level.
+**Set up.** Program identical eighth notes on two spare tracks. Use the 115 patch on FM Tone and 205 on FM Drum. Solo one at a time and match perceived output strength. For FM Drum, compare a version with the noise branch muted, then restore its original level.
 
 **Experiment.** Shorten only FM Tone AMP DEC and only FM Drum NDEC in separate passes. Find which parts of each sound can be shortened independently.
 
-**Apply.** Use both machines in one pattern. Give the cleaner short hit the regular pulse and the rougher sound an occasional answer.
+**Use it.** Use both machines in one pattern. Give the cleaner short hit the regular pulse and the rougher sound an occasional answer.
 
 ## 120 — Assemble a three-voice FM Tone kit
 
@@ -122,11 +129,11 @@ Give three FM Tone drum voices different jobs in one pattern. Check that you can
 
 **Listen.** Solo the low kick, paired snare and short hat from this chapter. Judge each against the brief role it needs inside a beat.
 
-**Reconstruct.** Set one kick voice from 113, the two-layer snare from 116 and the hat from 115. At 108 BPM start with kick on 1 and 9, snare on 5 and 13 and hat on alternate sixteenths. Treat the two snare tracks as a single audible voice.
+**Set up.** Set one kick voice from 113, the two-layer snare from 116 and the hat from 115. At 108 BPM start with kick on 1 and 9, snare on 5 and 13 and hat on alternate sixteenths. Treat the two snare tracks as a single audible voice.
 
 **Experiment.** Record a dry loop, then shorten one tail that masks the next hit. Make a separate comparison with one FM Drum replacement at matched level.
 
-**Apply.** Write four bars with a fill and one exposed drum hit for each of the three voices. Capture a dry recording.
+**Use it.** Write four bars with a fill and one exposed drum hit for each of the three voices. Capture a dry recording.
 
 ## Build a three-voice FM Tone kit
 

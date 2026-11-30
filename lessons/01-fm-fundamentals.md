@@ -4,7 +4,13 @@ Start with one audible oscillator, the carrier, and hear what changes when you a
 
 ## Make a hollow bass pluck
 
-Start with the [shared FM Tone patch](#shared-starting-patch). On **SYN 1**, set **RATIO A 2.00**. On **SYN 2**, set **A ATK 0 / DEC 16 / END 0 / LEV 40**. On **SYN 3**, turn **ATRG ON**. Play **A3, A3, C4** as short notes, leaving a little space after the last one.
+Load the [shared FM Tone patch](#shared-starting-patch).
+
+- **SYN 1.** Set **RATIO A 2.00**.
+- **SYN 2.** Set operator A to **ATK 0 · DEC 16 · END 0 · LEV 40**.
+- **SYN 3.** Turn **ATRG ON** so the brightness envelope starts with each note.
+
+Play **A3, A3, C4** as short notes. Leave space after the last one.
 
 **Where it fits.** The 1:2 carrier-to-modulator ratio gives the bass a hollow edge. The A envelope lets that edge drop away, so the low note is still clear. Use the last note as a short reply after a kick.
 
@@ -45,9 +51,7 @@ On **[AMP]**, set **MODE ADSR**, **ATK 2**, **DEC 40**, **SUS 127**, **REL 24**,
 
 Save this patch so each exercise can start from it. The values are display settings. The guide uses [Digitone II note names](../reference/digitone-ii.md#note-names-in-this-guide), where middle C is **C5**.
 
-For comparisons, press **[KEYBOARD]** and hold the same lit trig for about two seconds on each pass, or send MIDI note 57 (**A4** on the Digitone II) from a controller. An A near **220 Hz** lets you compare directly with the browser lab.
-
-Use **[+] / [−]** in Keyboard mode if you need to switch octaves.
+For comparisons, press **[KEYBOARD]** and hold **A4** for about two seconds on each pass. Use **[+] / [−]** in Keyboard mode to switch octaves. This A is near **220 Hz**, the pitch used in the browser lab.
 
 At **MIX −64**, you hear **A → C → X**. Operator C supplies the audible tone, and **LEV (A)** controls how much A reshapes it. The B pair reaches the other end of MIX. [Digitone II manual, Appendices A.2.1 and B](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=89)
 
@@ -55,7 +59,7 @@ At **MIX −64**, you hear **A → C → X**. Operator C supplies the audible to
 
 The carrier is the oscillator you hear directly. Double its ratio to hear an octave jump from the same key.
 
-**Reconstruct.** Use the starting patch and hold A4.
+**Set up.** Use the starting patch and hold A4.
 
 1. Confirm **SYN 2 · D · LEV (A) = 0**. Play the note once.
 2. On **SYN 1**, turn knob **B** from **RATIO C 1.00** to **2.00**.
@@ -67,7 +71,7 @@ The carrier is the oscillator you hear directly. Double its ratio to hear an oct
 
 **Experiment.** Leave C at **1.00** and set **SYN 1 · C · RATIO A** to **1.00**, **2.00**, then **3.00**. Replay the same note at each stop with **A LEV 0**. The same pitch and tone across all three passes tells you that A has no audible effect at zero level.
 
-**Apply.** Make a two-bar bassline so you can hear the octave in music.
+**Use it.** Make a two-bar bassline so you can hear the octave in music.
 
 1. On a spare pattern, press **[TEMPO]** and set **110 BPM**. Open **[FUNC] + [PAGE]**, choose **PER PATTERN**, then set **LENGTH 32** and **SPEED 1X**. Each 16-step page is one bar here. Count the four beats on trigs **1, 5, 9 and 13**.
 2. Press **[RECORD]** for grid recording. On each page, add a note trig at **1** and **7**. On **TRIG 1**, hold each trig to set **NOTE A3** on 1 and **NOTE C4** on 7. Use **VEL 80** and **LEN 1/8** for all four notes. Press **[PAGE]** to reach the second bar and leave the other trigs empty.
@@ -80,7 +84,7 @@ If every note jumps, return the track’s **RATIO C** to **1.00** without holdin
 
 Modulation depth sets how strongly A reshapes the carrier. Raise A LEV in steps and listen for a smooth note to acquire an edge.
 
-**Reconstruct.** Restore the starting patch. On **SYN 2 · D · LEV (A)**, enter **0**, **24**, then **48**. Replay the same two-second note after each change. Leave **SYN 3 · B · ATRG OFF** so each color stays audible while the key is held.
+**Set up.** Restore the starting patch. On **SYN 2 · D · LEV (A)**, enter **0**, **24**, then **48**. Replay the same two-second note after each change. Leave **SYN 3 · B · ATRG OFF** so each color stays audible while the key is held.
 
 **Listen for.** Start with a smooth tone at **0**. At **24**, listen for an edge that sits on top of the note. At **48**, listen for a denser buzz. Focus on that edge at similar playback levels.
 
@@ -90,7 +94,11 @@ If all three sound like a sine, make sure you changed the top-row **LEV (A)** an
 
 **Experiment.** Try the same three steps an octave up. Write down where the sound crosses from a gentle change to an overly bright one. List the device setting you used separately from the lab index. FM Tone LEV has its own scale.
 
-**Apply.** Use **A LEV 24** as the track sound. In a 16-step loop, place the same short **A3** at **1, 5, 9 and 13**. On **5** and **13**, hold each trig while you set **SYN 2 · D · A LEV 48**. Now the bass itself gives beats two and four extra bite. Try the loop with a snare, then reduce the locked value until both parts have room.
+**Use it.** Program the brighter accents on beats two and four.
+
+1. Set the track’s A LEV to 24. In a 16-step loop, place short A3 notes on trigs 1, 5, 9 and 13.
+2. Hold trigs 5 and 13 one at a time and set SYN 2 · knob D · A LEV to 48.
+3. Play the loop with a snare. Reduce the locked value until you can hear both parts.
 
 The ideal sine pair is described by `sin(2π f_c t + I sin(2π f_m t))`. Before negative-frequency reflection, components occur at `f_c + n f_m` for integer `n`, and their signed coefficients depend on `I` through Bessel functions. [Chowning, 1973, equations 1–2 and reflected side frequencies](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
 
@@ -98,7 +106,7 @@ The ideal sine pair is described by `sin(2π f_c t + I sin(2π f_m t))`. Before 
 
 The ratio is the speed of the modulator relative to the carrier. Change that relationship and listen for a hollow pitched tone to turn more bell-like.
 
-**Reconstruct.** Set **SYN 2 · D · LEV (A) = 32** and leave **RATIO C 1.00**. On **SYN 1 · C**, play once at **RATIO A 1.00** and once at **2.00**. For the third take, return A to **1.00** and use **SYN 4 · B · A RATIO OFFSET ≈ +0.414**.
+**Set up.** Set **SYN 2 · D · LEV (A) = 32** and leave **RATIO C 1.00**. On **SYN 1 · C**, play once at **RATIO A 1.00** and once at **2.00**. For the third take, return A to **1.00** and use **SYN 4 · B · A RATIO OFFSET ≈ +0.414**.
 
 If your starting ratio runs out of offset travel, choose the closest larger or smaller **RATIO A** first, then fine-tune with the offset. Write down both displayed values.
 
@@ -112,13 +120,13 @@ Reflection maps the negative component to 220 Hz with a phase change. The other 
 
 Fractional ratios can still lie on a common harmonic grid. At 220 and 330 Hz that grid is 110 Hz, and its perceived fundamental depends on the partials that are actually present.
 
-**Apply.** Make a question-and-answer pattern. Use the 1:2 sound for the question and the near-1:1.41 sound for the reply. Match the strength of the two phrases by ear before listening to the full loop. [Chowning, 1973, carrier-to-modulator ratios and reflected side frequencies](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
+**Use it.** Make a question-and-answer pattern. Use the 1:2 sound for the question and the near-1:1.41 sound for the reply. Match the strength of the two phrases by ear before listening to the full loop. [Chowning, 1973, carrier-to-modulator ratios and reflected side frequencies](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
 
 ## 004 — Put brightness on an envelope
 
 A sound can stay audible after its bright attack fades. Shape brightness with the A envelope and keep AMP in charge of the note’s overall level.
 
-**Reconstruct.** Restore the starting patch and keep AMP unchanged. Compare these two passes on the same held note.
+**Set up.** Restore the starting patch and keep AMP unchanged. Compare these two passes on the same held note.
 
 | Pass | SYN 2 top row · ATK / DEC / END / LEV | SYN 3 · B · ATRG |
 | --- | --- | --- |
@@ -133,7 +141,7 @@ A sound can stay audible after its bright attack fades. Shape brightness with th
 
 If the comparison is hard to hear, temporarily lengthen the AMP gate and release.
 
-**Apply.** Try one **A4** trig at the start of each of four bars, at **110 BPM** with **LEN 1/2**. Hold each trig in grid recording as you set its envelope values. Keep **ATRG ON** and make bar 1 a strike with **A ATK 0 / DEC 16 / END 0**.
+**Use it.** Try one **A4** trig at the start of each of four bars, at **110 BPM** with **LEN 1/2**. Hold each trig in grid recording as you set its envelope values. Keep **ATRG ON** and make bar 1 a strike with **A ATK 0 / DEC 16 / END 0**.
 
 In bar 2, raise **END** to **20** for a brighter tail. In bar 3, try **ATK 36 / DEC 54 / END 8** to let brightness arrive after the note starts. Return to bar 1 settings in bar 4.
 
@@ -144,11 +152,16 @@ This gives you a key-like strike, a brighter sustain, and a swell from one patch
 
 In the FM calculation, a sideband can fall below zero. It contributes to the corresponding positive frequency and can reinforce or weaken a component already there.
 
-**Listen.** In the [listening lab](../demos/fm-listening-lab.html), set ratio to 2.000 and index to 0.20. Before pressing play, write the first-order signed frequencies for a 220 Hz carrier and 440 Hz modulator. They are −220 and 660 Hz.
+**Listen.** In the [listening lab](../demos/fm-listening-lab.html), set ratio to 2.000 and index to 0.20. The carrier is 220 Hz and the modulator is 440 Hz. Before playing, work out carrier minus modulator and carrier plus modulator, then unfold the calculation below.
 
 When you inspect the result, find the components at 220 and 660 Hz. For the lab’s initial phase convention, the negative-frequency sine reflects with a sign change. Its contribution combines with the carrier at 220 Hz.
 
-**Reconstruct.** Use the starting patch at A4. Set A RATIO 2.00. Play held notes with A LEV 0, 20 and 45. Record them dry. If your recorder has a spectrum display, inspect the middle of each held note to minimize effects from its opening or release.
+<details>
+<summary>Check the first pair</summary>
+<p>220 − 440 = −220 Hz and 220 + 440 = 660 Hz. The next step explains why a negative frequency can affect the sound at a positive frequency.</p>
+</details>
+
+**Set up.** Use the starting patch at A4. Set A RATIO 2.00. Play held notes with A LEV 0, 20 and 45. Record them dry. If your recorder has a spectrum display, inspect the middle of each held note to minimize effects from its opening or release.
 
 Mark the nearest peaks to 220, 440, 660 and 1100 Hz. Use the notation convention in [002](#002--hear-the-modulation-depth) for the mathematical prediction. [Chowning, reflected side frequencies](https://web.uvic.ca/~aschloss/course_mat/MU307/MUS307_MATERIALS/Chowning_FM.pdf)
 
@@ -160,17 +173,17 @@ If you have no analyzer, compare the smooth baseline with the new hollow buzz.
 
 Listen for beating or a change in how sharply the note seems to sit on pitch. Report the observed peaks separately from the ideal model.
 
-**Apply.** Write an answer to the bassline in 001. Hold a single note at the clean ratio first. Change only the A ratio on the last answer, and leave enough space to hear the new beating before the bass returns.
+**Use it.** Write an answer to the bassline in 001. Hold a single note at the clean ratio first. Change only the A ratio on the last answer, and leave enough space to hear the new beating before the bass returns.
 
 ## 006 — Find an implied pitch
 
 A group of high tones can suggest a low note even when the low component is weak. Listen for the difference between the highest obvious tone and the note you would hum.
 
-**Listen.** Compare the lab at ratios 1.000 and 0.400 with index 0.20, then increase index toward 1.0. In the 0.400 example, a 220 Hz carrier and an 88 Hz modulator both divide into multiples of 44 Hz.
+**Listen.** Play ratio 1.000 and then 0.400 in the lab at index 0.20. Try humming the lowest pitch you think you hear. Raise the index toward 1.0 and check whether that hummed pitch changes. At ratio 0.400, the carrier and modulator are 220 Hz and 88 Hz, both multiples of 44 Hz.
 
 That lowest frequency can be much weaker than the nearest sidebands at shallow modulation. Hum the pitch the tone suggests and check your answer against a sine. A low pitch can be implied by the pattern of upper partials.
 
-**Reconstruct.** Restore the shared patch. Set RATIO C 5.00 and RATIO A 2.00. Play A4 to scale the example up by five. With A LEV at zero you should hear the high carrier, approximately 1100 Hz. Raise A LEV gradually.
+**Set up.** Restore the shared patch. Set RATIO C 5.00 and RATIO A 2.00. Play A4 to scale the example up by five. With A LEV at zero you should hear the high carrier, approximately 1100 Hz. Raise A LEV gradually.
 
 The first predicted sideband pair is 660 and 1540 Hz, with a candidate at 220 Hz two orders below the carrier. If using a spectrum analyzer, compare the level of the lower peak with those of the first pair. [Chowning and Bristow reading path, Chapter 5](../reference/core-books.md#john-chowning-and-david-bristow--fm-theory-and-applications)
 
@@ -180,7 +193,7 @@ The first predicted sideband pair is 660 and 1540 Hz, with a candidate at 220 Hz
 
 Note whether the bass reference clarifies pitch or simply adds another useful layer.
 
-**Apply.** Build a four-note line that can carry the melody for the first bar, then introduce the low sine on the next bar as a separate register. Leave the lead notes and their durations identical in both bars. Decide where the lower note actually strengthens the phrase.
+**Use it.** Build a four-note line that can carry the melody for the first bar, then introduce the low sine on the next bar as a separate register. Leave the lead notes and their durations identical in both bars. Decide where the lower note actually strengthens the phrase.
 
 ## 007 — Compare the two outputs of an algorithm
 
@@ -188,7 +201,7 @@ X and Y are points where an FM Tone algorithm sends sound to the output. Solo ea
 
 **Listen.** Follow the two paths on the Digitone II screen. X carries C and Y carries B1. Hear each endpoint first, then listen for both colors in the middle.
 
-**Reconstruct.** Use ALGO 2 and A4. Keep the starting patch at X and set A RATIO 1.00 and A LEV 26. Set RATIO B so B1 is 1.00 and B2 is 2.00. Start B LEV at 70 with BTRG OFF. On a held note, audition X, Y, and the center of MIX.
+**Set up.** Use ALGO 2 and A4. Keep the starting patch at X and set A RATIO 1.00 and A LEV 26. Set RATIO B so B1 is 1.00 and B2 is 2.00. Start B LEV at 70 with BTRG OFF. On a held note, audition X, Y, and the center of MIX.
 
 At Y, check that changing B LEV alters the B path before adjusting filters. Save the two endpoints as separate reference takes.
 
@@ -198,7 +211,7 @@ At Y, check that changing B LEV alters the B path before adjusting filters. Save
 
 Listen for changes in level as well as color when you combine them.
 
-**Apply.** Sequence the same three notes twice. Use X in the first phrase, Y in the response, and a value near the center on the final note. Lock the settings to the trigs so the performance repeats exactly. Compare the result with a take that uses the center position throughout.
+**Use it.** Sequence the same three notes twice. Use X in the first phrase, Y in the response, and a value near the center on the final note. Lock the settings to the trigs so the performance repeats exactly. Compare the result with a take that uses the center position throughout.
 
 **Optional references.** [Elektron FM Tone walkthrough, 3:33](https://www.youtube.com/watch?v=Tzsi-p_Inag&t=213s)
 
@@ -208,7 +221,7 @@ A bright patch can sound sharper up high. Use KEY TRACK A to ease modulation as 
 
 **Listen.** Compare the high note with its earlier take at the same pitch. As key tracking rises, listen for less edge in the high notes while the low notes keep more of their character.
 
-**Reconstruct.** Restore the shared patch, raise A LEV to 38 and set RATIO A 2.00. Play A3, A4, A5 and A6 at the same velocity, two beats each. Save a dry take with the SYN 4 key-tracking amounts at zero.
+**Set up.** Restore the shared patch, raise A LEV to 38 and set RATIO A 2.00. Play A3, A4, A5 and A6 at the same velocity, two beats each. Save a dry take with the SYN 4 key-tracking amounts at zero.
 
 Set **SYN 4 · F · KEY TRACK A = 24** and repeat the take. Compare with **48** if the difference is subtle. Record the setting you keep.
 
@@ -220,7 +233,7 @@ Keep track filter key tracking and preset velocity modulation at zero during thi
 
 Compare this subtractive approach with the previous version, where the operator generates fewer upper partials in the first place. Match levels and write down which version sounds more even to you across the four notes.
 
-**Apply.** Adapt the phrase in 004 for two octaves of performance. Add the lowest useful amount of key tracking, then remove any redundant cutoff locks. Put the low version and one upper answer in the same pattern, using the same note lengths and velocity.
+**Use it.** Adapt the phrase in 004 for two octaves of performance. Add the lowest useful amount of key tracking, then remove any redundant cutoff locks. Put the low version and one upper answer in the same pattern, using the same note lengths and velocity.
 
 **Optional references.** [ChrisLody’s scaling demonstration](https://www.youtube.com/watch?v=dA1bphMfIDs&t=172s)
 

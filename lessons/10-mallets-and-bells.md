@@ -4,7 +4,14 @@ Build mallets, bells and pitched metal by shaping the strike and the ring separa
 
 ## Make a dark wooden mallet
 
-Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). At **F5**, use **SYN 1 · A RATIO 3.00**, **SYN 2 · A ATK 0 / DEC 12 / END 0 / LEV 32**, and **SYN 3 · ATRG ON**. On **AMP**, set **ATK 1 / DEC 45 / SUS 0** and let the hit decay.
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
+
+- **SYN 1.** Set **RATIO A 3.00**.
+- **SYN 2.** Set operator A to **ATK 0 · DEC 12 · END 0 · LEV 32**.
+- **SYN 3.** Set **ATRG ON**.
+- **AMP.** Set **ATK 1 · DEC 45 · SUS 0**.
+
+Play **F5** and give it time to fade before you play it again.
 
 **Where it fits.** The color fades faster than the note’s level. Use that short strike to punctuate a chord without competing with the chord’s tail.
 
@@ -38,13 +45,13 @@ The audible color depends on ratio and depth together. [Chowning’s percussion 
 
 Start brightly and let the extra partials fade toward a darker body. Follow the change in brightness across one held note.
 
-**Listen.** Compare the wooden mallet from 073 with a longer decay. Listen for the point where a dry strike takes on a metallic ring.
+**Listen.** Tap a wooden mallet note, then try a version with a longer tail. Listen just after the click. Find the point where you start to hear a ring instead of a dry knock.
 
-**Reconstruct.** On F5 set A 3.00, LEV 32, ATK 0, DEC 12, END 0 and ATRG ON. Use AMP ADSR, ATK 1, DEC 45, SUS 0 and a gate long enough for the note to fade. Record before changing the ratio.
+**Set up.** On F5 set A 3.00, LEV 32, ATK 0, DEC 12, END 0 and ATRG ON. Use AMP ADSR, ATK 1, DEC 45, SUS 0 and a gate long enough for the note to fade. Record before changing the ratio.
 
 **Experiment.** Keep AMP fixed and record A DEC 12, 24 and 42. Match the overall strike strength and pick where the brief bright edge gives way to a ringing effect.
 
-**Apply.** Put the shortest bright attack on a sixteenth-note reply and the longer one in a phrase-ending gap.
+**Use it.** Put the shortest bright attack on a sixteenth-note reply and the longer one in a phrase-ending gap.
 
 **Optional references.** [DX7 MARIMBA and VIBE sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
 
@@ -54,11 +61,11 @@ A bell can have a busy strike and a simpler pitch underneath. Keep that low tone
 
 **Listen.** Follow the two parts of the bell you build below. The strike identifies the hit, then a more stable pitch keeps ringing.
 
-**Reconstruct.** In ALGO 2 set C/B1 1.00/2.00, A near 1.41, and B2 3.00. Use A LEV 42, DEC 22, END 0 and ATRG ON. Set B LEV around 74, B DEC 55, END 13 and BTRG ON. Use a sustained AMP gate with enough release for both branches, then audition X, Y and center.
+**Set up.** In ALGO 2 set C/B1 1.00/2.00, A near 1.41, and B2 3.00. Use A LEV 42, DEC 22, END 0 and ATRG ON. Set B LEV around 74, B DEC 55, END 13 and BTRG ON. Use a sustained AMP gate with enough release for both branches, then audition X, Y and center.
 
 **Experiment.** Compare the same blend at C4 and C6. Shorten B DEC if the high ring masks the return of the next note. Use the X-only take as your pitch reference.
 
-**Apply.** Give a low center note a traceable octave ring. Leave a full beat after it on the first pass and a shorter gap on the second.
+**Use it.** Give a low center note a traceable octave ring. Leave a full beat after it on the first pass and a shorter gap on the second.
 
 **Optional references.** [Dexed bell demonstration](https://www.youtube.com/watch?v=u9nuZvxukNI&t=616s)
 
@@ -68,11 +75,11 @@ An inharmonic ratio can give a bell its irregular ring. Find how far you can pus
 
 **Listen.** In the [spectrum lab](../demos/fm-listening-lab.html), compare 2.000 and 1.414 at the same index. Listen for where the second tone stops behaving like a straightforward pitched voice.
 
-**Reconstruct.** On A5 use A near 1.41, A LEV 45, ATK 0, DEC 32, END 5 and ATRG ON. Use a fast AMP attack, DEC 52 and SUS 0. Record one take, then compare A at 2.00 with all other settings fixed.
+**Set up.** On A5 use A near 1.41, A LEV 45, ATK 0, DEC 32, END 5 and ATRG ON. Use a fast AMP attack, DEC 52 and SUS 0. Record one take, then compare A at 2.00 with all other settings fixed.
 
 **Experiment.** Restore the fractional setting and lower A LEV progressively. Hear whether the carrier’s pitch comes forward without shortening the tail. Record the actual ratio available on the device.
 
-**Apply.** Play four repeated notes at steady pitch, with the less obvious pitch color on only the final one. Keep the whole figure recognizable as a single voice.
+**Use it.** Play four repeated notes at steady pitch, with the less obvious pitch color on only the final one. Keep the whole figure recognizable as a single voice.
 
 ## 077 — Make a pitched metal bar from two decay lengths
 
@@ -80,11 +87,11 @@ Layer a quick bright impact with a higher resonance that takes longer to fade. L
 
 **Listen.** Listen for a short bright strike and a higher ring that hangs over it. The strike should still feel like part of the note.
 
-**Reconstruct.** In ALGO 2 set C/B1 1.00/2.00 and A/B2 2.00/3.00. Set A LEV 32, DEC 18, END 0 and ATRG ON. Set B LEV 70, DEC 42, END 4 and BTRG ON. Hold D5 with a longer AMP decay that ends in zero sustain. Mix a small amount of Y into X.
+**Set up.** In ALGO 2 set C/B1 1.00/2.00 and A/B2 2.00/3.00. Set A LEV 32, DEC 18, END 0 and ATRG ON. Set B LEV 70, DEC 42, END 4 and BTRG ON. Hold D5 with a longer AMP decay that ends in zero sustain. Mix a small amount of Y into X.
 
 **Experiment.** Swap the approximate A and B decay times while leaving MIX and the carrier ratios fixed. Isolate the endpoints afterward to check which layer now reads as the strike and which one reads as the ringing tone.
 
-**Apply.** Write a three-note figure ending on a longer held note. Pick a balance that keeps the note recognizable after the upper response fades.
+**Use it.** Write a three-note figure ending on a longer held note. Pick a balance that keeps the note recognizable after the upper response fades.
 
 **Optional references.** [DX7 sound examples](https://usa.yamaha.com/musical-instruments/keyboards/explore/synth-chronology/modal/modal-dx7.html)
 
@@ -94,11 +101,11 @@ Keep the strike similar while you change the ring. Hear whether the same hit beg
 
 **Listen.** Keep the strike the same while you make two different rings. Decide which ring would make the sound feel wooden or metallic.
 
-**Reconstruct.** Set C5, ALGO 2 X, A near 1.41, LEV 38, DEC 14, END 0 and ATRG ON. Keep a short AMP attack and a longer silent-ending decay. Duplicate the patch and replace the open filter with COMB−. Start with low filter feedback and tune FREQ for an audible hollow ring.
+**Set up.** Set C5, ALGO 2 X, A near 1.41, LEV 38, DEC 14, END 0 and ATRG ON. Keep a short AMP attack and a longer silent-ending decay. Duplicate the patch and replace the open filter with COMB−. Start with low filter feedback and tune FREQ for an audible hollow ring.
 
 **Experiment.** Compare the open and comb-filtered sounds at matched level, then alter only the COMB FREQ. Record the filter machine and its display value. Keep the synth feedback at zero.
 
-**Apply.** Alternate a dry strike and a resonant answer on the same MIDI note. Use negative space to let the altered ring finish once.
+**Use it.** Alternate a dry strike and a resonant answer on the same MIDI note. Use negative space to let the altered ring finish once.
 
 **Optional references.** [Farnell’s sound-by-analysis approach](../reference/academic-and-cinematic.md#percussion-and-material-sound)
 
@@ -106,13 +113,13 @@ Keep the strike similar while you change the ring. Hear whether the same hit beg
 
 Spread two related mallet voices in stereo. Place the replies so each rhythm stays readable when they overlap.
 
-**Listen.** Find how long two short sounds can overlap before each becomes difficult to distinguish. Begin with the [wooden mallet](ii-instruments-pilot.md#073--wooden-mallet) and 075.
+**Listen.** Play each strike separately, then place them close together. Listen for the first spacing where the second hit covers the pitch of the first. [Wooden mallet](ii-instruments-pilot.md#073--wooden-mallet)
 
-**Reconstruct.** Use two tracks. Pan the wooden take about −20 and the bell about +20. Play the same original four-note motif on both, offsetting the second voice by two eighth notes. Set a short AMP release on the first and a deliberately longer release on the other.
+**Set up.** Use two tracks. Pan the wooden take about −20 and the bell about +20. Play the same original four-note motif on both, offsetting the second voice by two eighth notes. Set a short AMP release on the first and a deliberately longer release on the other.
 
 **Experiment.** Center both tracks and reduce the longer release until the figure is clear in mono. Restore the pan positions and compare whether stereo width changes the role of the second voice.
 
-**Apply.** Use the round for two bars, followed by a brief single-voice answer. Document the rhythmic offset and which voice supplies the ending resonance.
+**Use it.** Use the round for two bars, followed by a brief single-voice answer. Document the rhythmic offset and which voice supplies the ending resonance.
 
 ## 080 — Orchestrate strike, body and ring
 
@@ -120,11 +127,15 @@ Use three different durations so the strike, body and ring each have a role. Arr
 
 **Listen.** Compare your shortest strike, strongest pitched body and longest ring. Choose three jobs for the sounds before deciding their levels.
 
-**Reconstruct.** Set three tracks from 074, 073 and 076. At 105 BPM use A4 for the pitched body, A5 for a strike and E5 for the ring. Use a one-bar pattern with the body on steps 1 and 9, the strike on 5 and the ring on 13. Save a dry pass with no sends.
+**Set up.** Use one bar at 105 BPM. Put each sound on its own track.
+
+1. Use the patch from 074 for the body. Place A4 on trigs 1 and 9.
+2. Use 073 for the strike. Place A5 on trig 5.
+3. Use 076 for the ring. Place E5 on trig 13. Save a dry take with the sends off.
 
 **Experiment.** Use the same notes but move the longest ring to step 1. Compare if the arrangement reads more clearly with space at its start or its end. Adjust one decay to reduce masking.
 
-**Apply.** Turn your preferred pass into a four-bar round with a distinct final ring and a full bar of captured tail.
+**Use it.** Turn your preferred pass into a four-bar round with a distinct final ring and a full bar of captured tail.
 
 ## Arrange a round from a strike, a body and a ring
 

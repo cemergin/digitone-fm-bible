@@ -1,10 +1,15 @@
 # Chapter 3 — Parallel and serial routing
 
-Follow the arrows in the FM Tone algorithm and listen to X and Y separately. You’ll hear when two operator pairs work independently and when a change travels through a chain. Use MIX to move two timbres between foreground and background.
+An FM Tone algorithm is a map of which operators affect one another and where you can hear the result. Listen at **X** and **Y**, the two places you can pick up sound in that map. Then use **MIX** to turn the same three notes into a call and answer.
 
 ## Make a lead that changes color mid-phrase
 
-Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). On **SYN 1**, leave C and A at **1.00** and set **RATIO B 1.00 / 2.00**. On **SYN 2**, set **A LEV 26** and **B LEV 70**. Play **A4, C5, E5** at **MIX −64**, then answer with the same notes at **+63**.
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
+
+- **SYN 1.** Leave **RATIO C** and **RATIO A** at **1.00**. Set **RATIO B 1.00 / 2.00**.
+- **SYN 2.** Set **A LEV 26 · B LEV 70**.
+
+Play **A4, C5, E5** at **SYN 1 · MIX −64**. Switch to **+63** and play the same notes as the reply.
 
 **Where it fits.** X and Y carry independent pairs in ALGO 2. Keep the notes the same and switch paths to make a reply that sounds like a different instrument.
 
@@ -41,11 +46,15 @@ Two independent operator pairs can create different timbres within one voice. Li
 
 **Listen.** Hear X and Y separately. At the middle setting, listen for the low body and upper layer together.
 
-**Reconstruct.** Use ALGO 2. Set C and B1 ratios to 1.00, A to 1.00, and B2 to 2.00. Set A LEV 26 and B LEV 70. Keep ATRG and BTRG OFF. Record a note with MIX at −64, then at +63. Write A → C beside X and B2 → B1 beside Y in your notes.
+**Set up.** Start with ALGO 2. You’ll record each output on its own.
+
+1. Set C, A and B1 to 1.00. Set B2 to 2.00.
+2. Set A LEV 26 and B LEV 70. Keep ATRG and BTRG OFF.
+3. Record a note at MIX −64 (X), then at +63 (Y). In your notes, write A → C beside X and B2 → B1 beside Y.
 
 **Experiment.** At X, raise A LEV to 50, then return it to 26. Repeat at Y. Test B LEV in the other direction. This tells you which control will affect each color after you blend them. If Y seems unchanged, compare B LEV 43 and 85, where the B2 level differs substantially.
 
-**Apply.** Program eight identical notes. Use X for the first four and Y for the second four. Change only MIX, then give the Y phrase a rest and see how the same patch starts to sound like two parts.
+**Use it.** Program eight identical notes. Use X for the first four and Y for the second four. Change only MIX, then give the Y phrase a rest and see how the same patch starts to sound like two parts.
 
 **Optional references.** [Exploring FM Tone, 3:33](https://www.youtube.com/watch?v=Tzsi-p_Inag&t=213s)
 
@@ -55,13 +64,13 @@ In some algorithms, an operator can reshape another oscillator and reach an outp
 
 **Listen.** At the Y endpoint of algorithm 1, hear B1 as a tone. At X, listen for the effect B1 has on C. Use the same notes and gain in each comparison.
 
-**Reconstruct.** Switch to ALGO 1. Keep C at 1.00, set B1 to 2.00, and leave A LEV at 0. Start B2 at 1.00 and B LEV at 43, where the manual’s graph shows B1 high and B2 near its minimum. At X, toggle B LEV between 0 and 43.
+**Set up.** Switch to ALGO 1. Keep C at 1.00, set B1 to 2.00, and leave A LEV at 0. Start B2 at 1.00 and B LEV at 43, where the manual’s graph shows B1 high and B2 near its minimum. At X, toggle B LEV between 0 and 43.
 
 At Y, repeat the toggle. The dotted B1-to-Y tap goes around the B1 envelope, while its modulation path into C goes through the envelope.
 
 **Experiment.** Keep A LEV at zero and raise B LEV from 43 toward 85. Listen at Y as B2 increasingly modulates B1, then return to X and listen to the resulting change in the modulated carrier. Note how the single knob shifts two linked paths at the same time.
 
-**Apply.** Put a low held note at X and a short answer at Y on the next trig. Use B1’s octave ratio as part of the answer. Keep the note itself unchanged so the apparent octave comes from routing and ratio.
+**Use it.** Put a low held note at X and a short answer at Y on the next trig. Use B1’s octave ratio as part of the answer. Keep the note itself unchanged so the apparent octave comes from routing and ratio.
 
 ## 019 — Add modulation to a modulator
 
@@ -69,13 +78,13 @@ A serial chain lets one modulator reshape the next before it reaches the carrier
 
 **Listen.** At X, listen for the stage where changing B2 begins to affect the sound. In the parallel pair it feeds only the Y side. In the chain it can reach X through B1 and A.
 
-**Reconstruct.** Use ALGO 4 and MIX at X. The path runs B2 → B1 → A → C, with an additional B1 tap at Y. Set C and A ratios to 1.00, B1 to 2.00, and B2 to 3.00. Keep A LEV 32, comparable AMP gates and B LEV 0 for the first recording.
+**Set up.** Use ALGO 4 and MIX at X. The path runs B2 → B1 → A → C, with an additional B1 tap at Y. Set C and A ratios to 1.00, B1 to 2.00, and B2 to 3.00. Keep A LEV 32, comparable AMP gates and B LEV 0 for the first recording.
 
 On later takes try B LEV 43, 85 and 112. Leave feedback off. These are positions on the B macro rather than independent operator levels.
 
 **Experiment.** Return B LEV to 43, keep A LEV the same, and switch to ALGO 2 at X. Compare it with the ALGO 4 take and listen for which part of the modulation disappears when the A-to-C pair loses its upstream branch. Report any loudness difference alongside the timbre change.
 
-**Apply.** Put a simple pair on the first two bars of a held-note phrase. Use the serial patch as a separate preset for the last two bars. Give the more complex sound fewer notes so the spectrum can be heard.
+**Use it.** Put a simple pair on the first two bars of a held-note phrase. Use the serial patch as a separate preset for the last two bars. Give the more complex sound fewer notes so the spectrum can be heard.
 
 **Optional references.** [Routing walkthrough, 4:30](https://www.youtube.com/watch?v=FilDXbQyhpg&t=270s)
 
@@ -85,11 +94,11 @@ The B LEV knob controls two operators together. At different positions it favors
 
 **Listen.** A B LEV near 43 emphasizes B1 while B2 is still low. As you approach 85, B2 rises and B1 falls. Above 85, B2 stays high and B1 comes back. Use those three landmarks to hear the balance change.
 
-**Reconstruct.** Set ALGO 4, MIX toward X, A LEV 34 and B1/B2 ratios 2.00/3.00. Use a slow, steady series of held notes. Take readings at B LEV 0, 43, 64, 85 and 127. Keep all other controls as in the starting patch. Write down which steps sound more sharply pitched or more diffuse.
+**Set up.** Set ALGO 4, MIX toward X, A LEV 34 and B1/B2 ratios 2.00/3.00. Use a slow, steady series of held notes. Take readings at B LEV 0, 43, 64, 85 and 127. Keep all other controls as in the starting patch. Write down which steps sound more sharply pitched or more diffuse.
 
 **Experiment.** Repeat at Y. This tap hears B1 directly, including any modulation of it by B2. Look for a region where the X color changes more than the Y color. Use the band you hear in the manual’s graph to explain why a larger macro number can reduce part of the modulation.
 
-**Apply.** Program three accents in one phrase using three of your readings. Order them by audible brightness in your own recordings. Write down the order, which may differ from the knob values.
+**Use it.** Program three accents in one phrase using three of your readings. Order them by audible brightness in your own recordings. Write down the order, which may differ from the knob values.
 
 **Optional references.** [Elektron manual, p. 109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=109)
 
@@ -99,11 +108,11 @@ One A envelope can reshape several operators at once. Use the MIX endpoints to h
 
 **Listen.** In algorithm 3, trace A to C, B2 and B1. C and B2 reach X and B1 reaches Y. Listen to how the same envelope changes the two taps.
 
-**Reconstruct.** Select ALGO 3. Set C to 1.00, A to 2.00, B1 to 1.00 and B2 to 2.00. Set A LEV 40, ATK 0, DEC 27, END 0 and ATRG ON. Keep feedback at zero and audition X and Y on the same held note. Expect the A envelope to affect both taps.
+**Set up.** Select ALGO 3. Set C to 1.00, A to 2.00, B1 to 1.00 and B2 to 2.00. Set A LEV 40, ATK 0, DEC 27, END 0 and ATRG ON. Keep feedback at zero and audition X and Y on the same held note. Expect the A envelope to affect both taps.
 
 **Experiment.** Change B2 from 2.00 to 3.00 and compare the two endpoints again. Check which tap gained or lost a direct tone. Then restore B2 and shorten A DEC. On both endpoints the shared modulation changes duration together.
 
-**Apply.** Use the patch for a question at X and an answer at Y. Give both the same pitch and envelope so the phrase is recognizable. Listen for the extra direct layer rather than treating the endpoints as two different notes.
+**Use it.** Use the patch for a question at X and an answer at Y. Give both the same pitch and envelope so the phrase is recognizable. Listen for the extra direct layer rather than treating the endpoints as two different notes.
 
 **Optional references.** [Elektron manual, p. 107](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
 
@@ -113,13 +122,13 @@ A solid tap uses the operator envelope to shape the level of that layer. Compare
 
 **Listen.** On algorithm 8, C’s dotted line goes straight to X and B1’s solid line uses the B envelope at Y. With AMP held open, hear whether the selected tap stays present or fades on its own.
 
-**Reconstruct.** Use ALGO 8, C ratio 1.00, B1 ratio 2.00 and B2 ratio 3.00. Keep HARM, FDBK and A LEV at zero. Set B LEV 43, B ATK 0, B DEC 20, B END 0 and BTRG ON. Hold the same note with full AMP sustain at X and then at Y.
+**Set up.** Use ALGO 8, C ratio 1.00, B1 ratio 2.00 and B2 ratio 3.00. Keep HARM, FDBK and A LEV at zero. Set B LEV 43, B ATK 0, B DEC 20, B END 0 and BTRG ON. Hold the same note with full AMP sustain at X and then at Y.
 
 Listen for the C tone that holds at X and the B1 voice that decays at Y.
 
 **Experiment.** Set B END to 18 and try again at Y. Then lengthen B DEC while keeping AMP fixed. If an additional tone appears at X, check the B2 path shown in the diagram and verify that the B macro is still near the B1-dominant region.
 
-**Apply.** Put the held color and short color on the same note sequence. Use note-level MIX locks to introduce the short octave as a syncopation rather than writing a second melodic line.
+**Use it.** Put the held color and short color on the same note sequence. Use note-level MIX locks to introduce the short octave as a syncopation rather than writing a second melodic line.
 
 **Optional references.** [Elektron manual, p. 107](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)
 
@@ -129,11 +138,11 @@ Give a sustained chord and a short reply different jobs. Choose the operator pat
 
 **Listen.** Hold a chord and place a short note in its first quiet gap. Listen for the chord to keep supporting the response while the short note gets the foreground.
 
-**Reconstruct.** Make a held pair and a bright pluck in ALGO 2. Follow 017 for the routing. Set A to a short triggered envelope at X, and leave B gated at Y with a softer modulation amount. Match the loudness at each endpoint by ear. This is an original two-color arrangement exercise.
+**Set up.** Make a held pair and a bright pluck in ALGO 2. Follow 017 for the routing. Set A to a short triggered envelope at X, and leave B gated at Y with a softer modulation amount. Match the loudness at each endpoint by ear. This is an original two-color arrangement exercise.
 
 **Experiment.** Try the same role split with ALGO 8. In that algorithm C has a direct X route and B1 has an enveloped Y route. Decide whether you now prefer the long color at X or at Y. Make the choice based on the tone each path can hold while the shorter sound decays.
 
-**Apply.** Make a two-bar chord and response. For a fair comparison, use the same pitches and rhythm with each algorithm. Record which routing made the short answer easiest to hear at a conservative level.
+**Use it.** Make a two-bar chord and response. For a fair comparison, use the same pitches and rhythm with each algorithm. Record which routing made the short answer easiest to hear at a conservative level.
 
 **Optional references.** [Level 42 recording and second-verse study](../reference/classic-songs.md#level-42--running-in-the-family-1987)
 
@@ -141,13 +150,13 @@ Give a sustained chord and a short reply different jobs. Choose the operator pat
 
 Set up a patch that can put one timbre forward and another behind it. Use MIX during a phrase to make the handoff audible.
 
-**Listen.** Play the endpoint takes from 017, 018 and 022. Choose two sounds that can be told apart at the same pitch and approximately the same loudness. Keep the recording dry so you can hear the difference that MIX makes.
+**Listen.** Replay the endpoint takes from 017, 018 and 022 at the same note and roughly the same loudness. Choose two you can identify by ear. Describe the clue for each, such as a short bite or a steady high tone.
 
-**Reconstruct.** Save your two-color patch and make a four-bar pattern. Set MIX at the mellow end for bar one, near the middle for bar two, and at the brighter end for bar three. Use the mellow end again for bar four. Keep note velocity fixed during the first pass.
+**Set up.** Save your two-color patch and make a four-bar pattern. Set MIX at the mellow end for bar one, near the middle for bar two, and at the brighter end for bar three. Use the mellow end again for bar four. Keep note velocity fixed during the first pass.
 
 **Experiment.** Record a second pass using a sparse set of MIDI-trigger or sequencer locks to punctuate one bar, then compare it with changing MIX by hand on a held note. Document which behavior you used and where the second color became a new foreground.
 
-**Apply.** Use the pattern as an introduction, then bring in the bassline from Chapter 1. Choose a single point where the timbral handoff can be heard before the bass appears.
+**Use it.** Use the pattern as an introduction, then bring in the bassline from Chapter 1. Choose a single point where the timbral handoff can be heard before the bass appears.
 
 ## Build a two-part lead with a routing change
 

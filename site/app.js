@@ -107,3 +107,97 @@ if (wave) {
   control.addEventListener('input', drawWave);
   drawWave();
 }
+
+const loopHeading = document.querySelector('#loop-while-you-tweak');
+if (loopHeading) {
+  const setup = loopHeading.nextElementSibling;
+  const grid = setup?.nextElementSibling;
+  const timing = setup?.textContent.match(/(\d+) BPM · LENGTH (\d+) · SPEED (1X|1\/2X)/);
+  if (timing && grid?.matches('table')) {
+    addTimingPreview(grid, Number(timing[1]), Number(timing[2]), timing[3] === '1/2X' ? 2 : 4);
+  }
+}
+
+function addTimingPreview(table, bpm, length, stepsPerBeat) {
+  const notes = Array.from({length}, () => new Set());
+  for (const row of table.tBodies[0].rows) {
+    const [trigs, note] = Array.from(row.cells, cell => cell.textContent).slice(-3);
+    for (const trig of trigs.split(',')) {
+      const step = Number(trig);
+      if (!Number.isInteger(step) || step < 1 || step > notes.length) return;
+      notes[step - 1].add(note);
+    }
+  }
+
+  const preview = document.createElement('div');
+  preview.className = 'timing-preview';
+  preview.innerHTML = `<div class="preview-controls">
+    <button type="button" class="button">Preview timing</button>
+    <label>Preview step <span class="preview-count" aria-hidden="true"></span><input type="range" min="1" value="1"></label>
+  </div><div class="preview-grid" aria-hidden="true"></div>`;
+  const button = preview.querySelector('button');
+  const slider = preview.querySelector('input');
+  const count = preview.querySelector('.preview-count');
+  const display = preview.querySelector('.preview-grid');
+  slider.max = length;
+  display.style.setProperty('--steps', Math.min(length, 16));
+  display.style.setProperty('--phone-steps', length > 9 ? 8 : length);
+  const tiles = notes.map((pitches, index) => {
+    const tile = document.createElement('div');
+    tile.className = 'preview-step';
+    tile.dataset.hit = pitches.size > 0;
+    const number = document.createElement('span');
+    number.textContent = index + 1;
+    const note = document.createElement('strong');
+    note.textContent = [...pitches].join(' · ');
+    tile.append(number, note);
+    return tile;
+  });
+  display.append(...tiles);
+  table.before(preview);
+
+  const stepTime = 60000 / bpm / stepsPerBeat;
+  let step = 0;
+  let frame = null;
+  let startedAt;
+
+  function showStep(index) {
+    tiles[step].classList.remove('is-current');
+    step = index;
+    tiles[step].classList.add('is-current');
+    slider.value = step + 1;
+    slider.setAttribute('aria-valuetext', 'Step ' + (step + 1) + ', ' + ([...notes[step]].join(', ') || 'rest'));
+    count.textContent = (step + 1) + ' / ' + length;
+  }
+
+  function tick(now) {
+    const elapsed = Math.max(0, now - startedAt);
+    const index = Math.floor(elapsed / stepTime) % length;
+    if (index !== step) showStep(index);
+    frame = requestAnimationFrame(tick);
+  }
+
+  function pause() {
+    cancelAnimationFrame(frame);
+    frame = null;
+    button.textContent = 'Preview timing';
+  }
+
+  button.addEventListener('click', () => {
+    if (frame !== null) {
+      pause();
+      return;
+    }
+    startedAt = performance.now() - step * stepTime;
+    frame = requestAnimationFrame(tick);
+    button.textContent = 'Pause preview';
+  });
+  slider.addEventListener('input', () => {
+    pause();
+    showStep(Number(slider.value) - 1);
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && frame !== null) pause();
+  });
+  showStep(0);
+}
