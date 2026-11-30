@@ -35,6 +35,8 @@ Play **C6** again. Hear how much sooner the ring stops.
 
 Complete [137, Glass strike and glass haze](iii-experimental-pilot.md#137--glass-strike-and-glass-haze). Andy Farnell’s *Designing Sound* uses analysis of the sound-producing event to guide what must be synthesized.
 
+To play a hollow ring as a melody, try the [key-tracked comb tube](../reference/fm-building-blocks.md#tracked-comb-tube).
+
 Here the impact, audible resonances and damping are separately adjustable. [MIT Press](https://mitpress.mit.edu/9780262014410/designing-sound/)
 
 ## 138 — Dampen the glass after the strike

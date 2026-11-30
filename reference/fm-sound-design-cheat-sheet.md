@@ -2,7 +2,7 @@
 
 Give the sound three jobs. **Strike** gets your attention. **Body** carries the note or weight. **Tail and movement** give it a ring, a bloom, or a sense of space. Start with the job that makes the sound recognizable. Add the others one at a time.
 
-[Plucked](#plucked) · [Metallic](#metallic) · [Impact](#impact) · [Electric piano](#electric-piano) · [More building blocks](#more-building-blocks) · [Layer a pluck, body, and bloom](#layer-a-pluck-body-and-bloom)
+[Plucked](#plucked) · [Metallic](#metallic) · [Impact](#impact) · [Electric piano](#electric-piano) · [Building blocks](fm-building-blocks.md) · [Layer a pluck, body, and bloom](#layer-a-pluck-body-and-bloom)
 
 ## Pick a route
 
@@ -61,22 +61,9 @@ Give the sound three jobs. **Strike** gets your attention. **Body** carries the 
 
 <span aria-hidden="true">🎛️</span> **Interact.** Raise **A DEC** for a longer tine sound. For a more expressive patch, map velocity to **A LEV** so stronger hits brighten the strike. [Electric piano lesson](../lessons/09-electric-keys.md#make-an-electric-piano-answer) · [Velocity setup](../lessons/09-electric-keys.md#067--give-velocity-two-different-jobs)
 
-## More building blocks
+<h2 id="more-building-blocks">Building blocks</h2>
 
-| Add this | Start here | Use it for |
-| --- | --- | --- |
-| **Click or mallet tap** | Use **FM Drum · TRAN/TLEV** for a click. For a pitched mallet tap, try **FM Tone · RATIO A 3.00**, short **A DEC**, and **END 0**. [Wooden mallet](../lessons/ii-instruments-pilot.md#073--wooden-mallet) | A shorter, clearer attack on a kick, key, or bass. |
-| **Pitch snap** | On **FM Drum · SYN 1**, keep **STIM** short and bring up **SDEP**. Hum the tail before and after so you can tune the body. [Tuned kick](../lessons/25-percussion-foundations.md#193--tune-a-sine-kick-by-its-tail) | A kick with punch, an electronic tom, or a longer falling zap. |
-| **Breath, scrape, or dust** | Bring up **FM Drum · NLEV** with a short **NDEC** for dust. Lengthen **NDEC** for a rush, then narrow **BASE/WDTH** by ear. [Noise burst](../lessons/25-percussion-foundations.md#195--shape-a-noise-burst) | Air before a reed sound or grit above an impact. |
-| **Sine sub** | On a separate FM Tone track at **MIX −64**, use **C 1.00 · A LEV 0**. Play the same note or go down an octave. [Sine carrier](../lessons/01-fm-fundamentals.md#001--hear-the-carrier) | Extra low weight under a sound whose main character sits higher. |
-| **Hollow reed or bass** | Use **FM Tone · C 1.00 · A 2.00** and bring up **A LEV** gradually. Use a low **A END** with **ATRG ON** if you want the buzz mainly at the start. [Ratio comparison](../lessons/01-fm-fundamentals.md#003--hear-what-the-ratio-changes) | A round bass with bite, or a hollow held reed tone. |
-| **Octave layer** | In **FM Tone ALGO 2**, set **RATIO B 2.00 / 3.00** and bring Y in from **MIX −64** toward **−32**. [Layered keys](../lessons/14-classic-fm-architecture.md#make-an-octave-layered-key-sound) | A brighter layer over the same melody, especially on a phrase ending. |
-| **Feedback grit** | In **FM Tone ALGO 2**, listen at Y with **MIX +63** and use **B LEV 70**. Compare **FDBK 0** and **24** at similar loudness. [Feedback stab](../lessons/02-feedback.md#make-a-gritty-synth-stab) | An extra edge on a stab, bass accent, or noisy hit. |
-| **Second ring** | Blend a pitched, higher Y branch under X, or duplicate a dry strike on another track and add **COMB−** with low filter feedback. [Metal bar](../lessons/10-mallets-and-bells.md#077--make-a-pitched-metal-bar-from-two-decay-lengths) · [Hollow resonance](../lessons/18-material-sounds.md#140--give-wood-a-short-hollow-resonance) | Bell overtones, a hollow shell, or the sound of a struck object ringing. |
-| **Late bloom** | Let the main note start, then increase **ADEL** or slow **A ATK** on FM Tone. Hold the note long enough to hear the change. [Envelope lesson](../lessons/04-envelopes.md#025--separate-the-onset-of-sound-from-the-onset-of-brightness) | A reed that opens after the note starts, or a pad that brightens behind a pluck. |
-| **Slow motion** | In **MOD**, try a slow sine LFO with a small depth on **A LEV**. Keep the carrier ratio steady. [Moving drone](../lessons/17-drones.md#make-a-drone-that-breathes-at-one-pitch) | Brightness that rises and falls while the pitch stays put. |
-| **Beating and shimmer** | Play the same clean note on two tracks. Move **SYN 4 · C RATIO OFFSET** slightly on one until their combined level pulses slowly. [Close-tone beating](../lessons/17-drones.md#131--let-two-close-tones-beat) | A held pad or metal ring with motion you can hear even in mono. |
-| **A tail in space** | Start dry and raise the delay or reverb send a little. Cut the send back until the next attack stays clear. [Delay lesson](../lessons/20-moving-atmospheres.md#158--let-a-delay-repeat-a-change-in-tone) | A quiet echo after a pluck or a room around an isolated impact. |
+Pick a [strike](fm-building-blocks.md#strike), a [body](fm-building-blocks.md#body), and a [ring or tail](fm-building-blocks.md#resonance). Add [movement](fm-building-blocks.md#movement-and-space) when the sound needs to change over time. You can also blend in [Digitone II layers beyond FM](fm-building-blocks.md#digitone-ii-layers-beyond-fm). [Browse all 18 building blocks](fm-building-blocks.md)
 
 ## Layer a pluck, body, and bloom
 

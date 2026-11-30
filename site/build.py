@@ -90,7 +90,9 @@ def shell(title, body, *, base="", extra_script=""):
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap nav">
 <a class="brand" href="{base}index.html"><span class="brand-icon" aria-hidden="true">∿</span> FM BIBLE</a>
-<nav aria-label="Main"><a href="{base}index.html#lessons">Lessons</a><a href="{base}labs.html">Labs</a><a href="{base}reference/classic-songs.html">Songs</a><a href="{base}library.html">Library</a><a href="{base}CURRICULUM.html">Roadmap</a></nav>
+<nav aria-label="Main">
+<a href="{base}index.html#lessons">Lessons</a><a href="{base}reference/fm-building-blocks.html">Building blocks</a><a href="{base}labs.html">Labs</a><a href="{base}reference/classic-songs.html">Songs</a><a href="{base}library.html">Library</a><a href="{base}CURRICULUM.html">Roadmap</a>
+</nav>
 </div></header>
 <main id="main">{body}</main>
 <footer class="wrap footer"><span>The FM Bible · Digitone II study guide</span><a href="https://github.com/cemergin/digitone-fm-bible">Source on GitHub</a></footer>
