@@ -8,6 +8,19 @@ Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) on t
 
 **Where it fits.** The long low strike anchors the rhythm, and the short noisy reply makes the grouping easier to hear. For a 9/8 example, use the patterns in the chapter rather than speeding up one hit.
 
+### Loop while you tweak
+
+**104 BPM · LENGTH 9 · SPEED 1/2X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Sound | Trig | NOTE | LEN |
+| --- | --- | --- | --- |
+| Low strike | 1, 7 | D3 | 1/16 |
+| Bright answer | 3, 5, 9 | G4 | 1/16 |
+
+**While it loops.** Count 1–2, 1–2, 1–2, 1–2–3. Set trig 9 to VEL 60 so the last bright hit feels like a light pickup into the next downbeat.
+
+This is an original aksak study. For context on western Anatolian dance music, the Turkish Ministry of Culture describes the use of 9/8 in some yürük zeybek tunes. [Zeybek Türküleri](https://www.kulturportali.gov.tr/turkiye/izmir/kulturatlasi/zeybek-turkuler)
+
 [Try the full comparison in 218](#218--contrast-a-davul-like-low-strike-and-light-answer) · [Go to the final build](#make-two-sketches-from-low-and-bright-articulations)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch), and use [217, the darbuka pilot](iv-fm-drum-pilot.md#217--darbuka-inspired-dum-and-tek) for contrasting center and rim articulation.

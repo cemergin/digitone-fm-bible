@@ -8,6 +8,19 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). 
 
 **Where it fits.** The color fades faster than the note’s level. Use that short strike to punctuate a chord without competing with the chord’s tail.
 
+### Loop while you tweak
+
+**104 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | F5 | 1/4 |
+| 7 | C6 | 1/4 |
+| 13 | F5 | 1/4 |
+| 21 | E5 | 1/4 |
+
+**While it loops.** Move A DEC between 12 and 28. In the gaps, listen for the bright click to disappear before the darker pitched body.
+
 [Try the full comparison in 074](#074--strike-bright-and-decay-dark) · [Go to the final build](#arrange-a-round-from-a-strike-a-body-and-a-ring)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [073, Wooden mallet](ii-instruments-pilot.md#073--wooden-mallet).

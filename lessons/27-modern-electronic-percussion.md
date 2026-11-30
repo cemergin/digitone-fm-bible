@@ -8,6 +8,17 @@ Copy the [short kick from 202](26-iconic-drum-machines.md#202--give-a-short-kick
 
 **Where it fits.** FOLD roughens the pitched body. Use the rough copy on the last hit of a phrase and the dry one for the main beat, so the change reads as an accent.
 
+### Loop while you tweak
+
+**136 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Sound | Trig | NOTE | LEN |
+| --- | --- | --- | --- |
+| Dry | 1, 5, 9 | C3 | 1/16 |
+| Folded | 15 | C3 | 1/16 |
+
+**While it loops.** Copy the kick to a second track for step 15. Keep the first copy at FOLD 0. Raise FOLD on the second until the last hit feels like an accent at a similar volume.
+
 [Try the full comparison in 209](#209--add-a-rough-edge-to-an-industrial-kick) · [Go to the final build](#make-an-eight-bar-groove-with-a-rough-edge-at-the-end)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and [effects comparisons](06-filters-gain-effects.md).

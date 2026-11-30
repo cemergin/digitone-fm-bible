@@ -8,6 +8,16 @@ Start from the [FM Drum patch](iv-fm-drum-pilot.md#shared-starting-patch). Set *
 
 **Where it fits.** The low body supplies the weight. The short transient makes the kick easier to place in the beat. Use it under a busy hat rhythm when a longer kick blurs the subdivisions.
 
+### Loop while you tweak
+
+**124 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 5, 9, 13 | C3 | 1/16 |
+
+**While it loops.** Switch TLEV between 0 and 24. The front should become easier to place against the beat while the kick still has weight.
+
 [Try the full comparison in 202](#202--give-a-short-kick-a-hard-leading-edge) · [Go to the final build](#build-a-full-electronic-kit-around-one-short-groove)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin each sound with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) unless an exercise names another starting point.

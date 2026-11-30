@@ -8,6 +8,19 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Se
 
 **Where it fits.** The short modulation burst sounds like a strike, but the body keeps a stable pitch. Use it as a melody over a kit with shorter tails.
 
+### Loop while you tweak
+
+**108 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | C5 | 1/8 |
+| 5 | G5 | 1/8 |
+| 9 | E5 | 1/8 |
+| 13 | D5 | 1/8 |
+
+**While it loops.** Raise A MOD until the strike gets brighter. Check whether you can still hum all four notes and back it down if the last two begin to blur together.
+
 [Try the full comparison in 241](#241--give-a-struck-electric-key-sound-a-stable-tail) · [Go to the final build](#write-a-melodic-section-entirely-with-drum-voices)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Check tuning after the sweep has settled.

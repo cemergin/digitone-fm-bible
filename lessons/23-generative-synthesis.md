@@ -8,6 +8,18 @@ Load the [clean-tail bass](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tai
 
 **Where it fits.** The first note gives the listener a reliable downbeat while the replies come and go. Use the same trick on a mallet or hat part when you want variation without losing the pulse.
 
+### Loop while you tweak
+
+**102 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | A3 | 1/8 |
+| 7 | C4 | 1/8 |
+| 12 | E4 | 1/8 |
+
+**While it loops.** Use the three PROB settings in the opening recipe. Leave the loop running for eight passes. Hear which parts change and whether you can still tap the downbeat.
+
 [Try the full comparison in 177](#177--give-chance-a-fixed-anchor) · [Go to the final build](#make-two-takes-of-a-groove-that-can-vary-on-its-own)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [browser rhythm lab](../labs.html) to sketch event spacing, then program the hardware.

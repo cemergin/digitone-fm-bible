@@ -8,6 +8,19 @@ Start with the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set
 
 **Where it fits.** The octave change moves the whole patch up, so it can serve as a lead. Changing A alone gives you a different bass color without moving the carrier’s pitch.
 
+### Loop while you tweak
+
+**104 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | A3 | 1/8 |
+| 5 | C4 | 1/8 |
+| 9 | A4 | 1/8 |
+| 13 | C5 | 1/8 |
+
+**While it loops.** Move RATIO A from 2.00 to 4.00. The bass and lead should each change color while the second pair still answers an octave higher.
+
 [Try the full comparison in 033](#033--transpose-the-note-or-change-the-ratio) · [Go to the final build](#build-a-bass-patch-that-can-take-a-lead-break)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Reset to the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) before each exercise.

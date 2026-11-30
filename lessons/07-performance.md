@@ -8,6 +8,16 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). 
 
 **Where it fits.** A parameter lock gives beat three extra edge without changing the other notes. Move the accent to an offbeat when you want the bass to answer the drum pulse.
 
+### Loop while you tweak
+
+**114 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 5, 9, 13 | A3 | 1/8 |
+
+**While it loops.** Keep the A LEV 49 lock on trig 9. Move the unlocked A LEV a little at track level. Hear whether beat three still has enough bite to stand out.
+
 [Try the full comparison in 049](#049--give-one-step-its-own-brightness) · [Go to the final build](#perform-a-pattern-with-programmed-and-live-accents)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start from the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) on a spare pattern.

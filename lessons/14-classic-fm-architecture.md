@@ -8,6 +8,18 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). O
 
 **Where it fits.** X gives the lower body and Y adds an upper layer. That division is a useful way to translate a more complex Yamaha voice into two audible jobs on the Digitone II.
 
+### Loop while you tweak
+
+**98 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | A4 | 1/4 |
+| 9 | C5 | 1/4 |
+| 13 | E5 | 1/8 |
+
+**While it loops.** Move MIX from −64 toward −32. Stop when the octave layer is easy to hear and you can still hum the lower melody.
+
 [Try the full comparison in 105](#105--read-a-six-operator-algorithm-as-musical-roles) · [Go to the final build](#translate-a-key-sound-into-two-digitone-roles)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. A Yamaha instrument or compatible software editor is useful for comparisons. Use a legitimate copy of a voice when examining published presets.

@@ -8,6 +8,17 @@ Load the [glass strike from 137](iii-experimental-pilot.md#137--glass-strike-and
 
 **Where it fits.** The bright strike stays similar, while the shorter AMP tail suggests something touching the glass to stop its ring. Alternate the two versions for an open and damped percussion part.
 
+### Loop while you tweak
+
+**92 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 17 | C6 | 1/4 |
+| 11, 27 | G5 | 1/4 |
+
+**While it loops.** Compare AMP DEC 50 and 20. The second pass should sound damped, with a similar strike and a shorter ring.
+
 [Try the full comparison in 138](#138--dampen-the-glass-after-the-strike) · [Go to the final build](#make-a-short-scene-from-three-different-materials)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with [the starting patch](01-fm-fundamentals.md#shared-starting-patch). Keep the dry comparisons level matched.

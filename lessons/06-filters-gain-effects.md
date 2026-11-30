@@ -8,6 +8,17 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) wi
 
 **Where it fits.** The low-pass filter removes upper partials from an already bright source. Use the darker take as a reply under a lead instead of lowering the whole track.
 
+### Loop while you tweak
+
+**108 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 9 | A4 | 1/8 |
+| 5, 13 | C5 | 1/8 |
+
+**While it loops.** Close FLTR FREQ from 127 toward 80. Stop where the phrase still reads clearly but its edge sits behind an imagined lead.
+
 [Try the full comparison in 041](#041--remove-partials-or-change-how-they-are-made) · [Go to the final build](#build-a-dry-riff-filtered-reply-and-spatial-ending)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch).

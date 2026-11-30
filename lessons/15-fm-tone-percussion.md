@@ -8,6 +8,17 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). S
 
 **Where it fits.** The modulation makes the first part of the hit rougher. The cleaner tail lets you tune the tom and play a two-note fill.
 
+### Loop while you tweak
+
+**110 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 11 | A3 | 1/8 |
+| 7, 14 | E4 | 1/8 |
+
+**While it loops.** Shorten A DEC to reveal the pitch earlier in each hit. The last two notes should still read as a two-tone tom fill.
+
 [Try the full comparison in 114](#114--make-a-pitched-tom-from-an-envelope) · [Go to the final build](#build-a-three-voice-fm-tone-kit)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [113, FM Tone kick](ii-instruments-pilot.md#113--fm-tone-kick) and keep the [FM Drum kick](iv-fm-drum-pilot.md#201--deep-sub-kick) for comparison.

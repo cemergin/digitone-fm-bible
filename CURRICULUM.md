@@ -5,7 +5,7 @@ The course contains 256 exercises and 32 chapter assignments. Each chapter has e
 ## How to practice
 
 1. **Play the opening sound.** Each chapter starts with a short Digitone II recipe and an idea for where the sound fits. Play the notes as soon as the patch is ready. If a starting preset is unfamiliar, use the link in the recipe to build it.
-2. **Give it a job.** Try the sound in a phrase or groove. An accent can answer a kick, a short pluck can fill a gap, and a swell can sit behind a lead.
+2. **Give it a job.** Start the chapter’s **Loop while you tweak** pattern. An accent can answer a kick, a short pluck can fill a gap, and a swell can sit behind a lead.
 3. **Find out what made it work.** Open the linked exercise for the controlled comparison. Change one setting while keeping the notes, gate and velocity steady. At the bottom of each chapter, use the final build to combine the techniques in one sound, pattern or scene. Use **Check your result** to hear whether the parts work together.
 
 When you return after a break, rebuild one small change from memory. Predict what it will do, then check the recipe and replay your comparison. At the end of a volume, reuse one earlier patch in a new role so you can tell which skill carries over.
@@ -18,6 +18,18 @@ When you return after a break, rebuild one small change from memory. Predict wha
 | **IV · Rhythm laboratory** | Move one FM Drum patch between percussion and melody. Check its settled pitch and make the pattern leave space for the tail. |
 
 The practice sequence adapts guidance on worked examples and active recall, and uses musical criteria to guide a second take. The checks are part of the guide and are designed to work on the instrument. [IES practice guide](https://ies.ed.gov/ncee/wwc/PracticeGuide/1) · [Music composition and theory standards](https://www.nationalartsstandards.org/sites/default/files/2021-11/Music%20Composition%20and%20Theory%20at%20a%20Glance%203-4-15.pdf)
+
+## Run a practice loop
+
+Use a spare Digitone II pattern and load the chapter’s opening sound on a track. If the loop lists two or more sounds, give each its own track unless the chapter calls for preset locks.
+
+1. Press **[TEMPO]** and set the BPM. Press **[FUNC] + [PAGE]** to open PAGE SETUP. In **PER PATTERN** mode, set **LENGTH** and **SPEED** from the chapter. At **1X**, each step is a sixteenth note. At **1/2X**, each step is an eighth note.
+2. Press **[RECORD]** to enter grid recording. Select **TRIG PARAMETERS** page 1 and press the listed trig keys. Hold each lit trig and set **NOTE**, **LEN** and **VEL**. Use **VEL 80** unless the chapter gives an accent. Leave the unlisted steps empty. For steps 17–32, press **[PAGE]** to reach page two, where keys 1–16 correspond to steps 17–32.
+3. Press **[RECORD]** again to leave grid recording, then press **[PLAY]**. Let the pattern repeat. Turn the chapter’s knobs with no trig held so your tweaks apply to the whole track while playback continues.
+
+**LEN** controls how long the note is held. Start with **1/16** for a short gate, **1/8** for an eighth note, or **1/4** for a quarter note. The patch’s decay and release shape the audible tail.
+
+For the button map, see sections 10.3, 10.11 and 11.2. [Elektron Digitone II manual](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
 ## Pilot v0.1
 

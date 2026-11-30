@@ -8,6 +8,16 @@ Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Pla
 
 **Where it fits.** Rate reduction breaks up the tail while the hit still has a recognizable start. Use it as an industrial reply, and leave one step empty afterward so the fragments are exposed.
 
+### Loop while you tweak
+
+**126 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 3, 11, 15 | A♯4 | 1/16 |
+
+**While it loops.** Raise SRR from zero. Listen in the empty steps for the point where the tail breaks into audible pieces and the next attack still lands clearly.
+
 [Try the full comparison in 233](#233--break-a-stable-strike-into-digital-fragments) · [Go to the final build](#make-an-impact-that-turns-into-a-texture)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Leave room around a strike to hear its tail.

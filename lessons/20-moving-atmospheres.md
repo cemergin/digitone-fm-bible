@@ -8,6 +8,19 @@ Load the [moving atmosphere from 153](iii-experimental-pilot.md#153--an-atmosphe
 
 **Where it fits.** Use the centered sine to keep the pitch grounded as the haze moves. Lower the moving track until you can hum the low note throughout. This makes a backing bed that leaves a stable center for a lead.
 
+### Loop while you tweak
+
+**76 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Sound | Trig | NOTE | LEN |
+| --- | --- | --- | --- |
+| Center | 1 | C4 | 1/1 |
+| Haze | 5 | C5 | 1/2 |
+| Center | 17 | G3 | 1/1 |
+| Haze | 21 | G4 | 1/2 |
+
+**While it loops.** Bring down the haze track until you can hum the center through both phrases. Listen to how the same octave spacing works on two roots.
+
 [Try the full comparison in 154](#154--keep-a-fixed-point-in-a-moving-bed) · [Go to the final build](#make-a-moving-background-that-gives-up-the-foreground)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Build the [atmosphere pilot, 153](iii-experimental-pilot.md#153--an-atmosphere-with-independent-motion) before starting.

@@ -8,6 +8,16 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) wi
 
 **Where it fits.** The same sound moves left to right without a new melody. Use the dry version for an object passing by and add the distance cues in the full exercise when you want it to approach and recede.
 
+### Loop while you tweak
+
+**88 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 5, 9, 13 | A3 | 1/8 |
+
+**While it loops.** Keep the four PAN locks from the opening recipe. On headphones or stereo speakers, raise the reverb send a little, then hear whether you can still follow the sound from left to right.
+
 [Try the full comparison in 169](#169--a-sound-passes-through-the-scene) · [Go to the final build](#score-a-recurring-object-through-three-positions)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start dry using [the Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch). Use stereo monitors or headphones for the position comparison.

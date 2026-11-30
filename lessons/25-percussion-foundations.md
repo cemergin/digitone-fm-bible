@@ -8,6 +8,16 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Se
 
 **Where it fits.** The sweep gives the front of the kick its shape. The tail settles near the note you selected, so you can check it against a bass. Use **SDEP 0** as a quick control when tuning.
 
+### Loop while you tweak
+
+**112 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 9 | C3 | 1/16 |
+
+**While it loops.** Move SDEP from 18 to 0. Hum the pitch left behind by the sweep, then bring back just enough sweep to make the attack speak.
+
 [Try the full comparison in 193](#193--tune-a-sine-kick-by-its-tail) · [Go to the final build](#make-a-three-sound-kit-from-fm-drums-building-blocks)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin each exercise with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and use G3, a fixed velocity and a gate long enough for the full hit to sound, unless specified.

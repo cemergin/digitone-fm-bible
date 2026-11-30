@@ -8,6 +8,16 @@ On three tracks, load the [clean FM Tone patch](01-fm-fundamentals.md#shared-sta
 
 **Where it fits.** The spacing of the upper tones can suggest a fundamental that the patch does not play directly. Try it quietly under a clean bass or use the upper cluster where you want a low-pitch impression with less actual low end.
 
+### Loop while you tweak
+
+**90 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Sound | Trig | NOTE | LEN |
+| --- | --- | --- | --- |
+| All three tracks | 1, 9 | A3 | 1/4 |
+
+**While it loops.** Relax your ears and try to hum the implied low note. Mute one upper tone at a time and notice which combination makes that low pitch easiest to hear.
+
 [Try the full comparison in 161](#161--hear-a-pitch-whose-fundamental-is-absent) · [Go to the final build](#use-an-ear-test-to-fix-a-phrase)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use [the Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), the [listening lab](../demos/fm-listening-lab.html) and a recorder.

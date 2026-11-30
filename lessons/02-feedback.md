@@ -8,6 +8,17 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). 
 
 **Where it fits.** In ALGO 2, B2 feeds back into itself and modulates B1 at Y. The higher setting gives the stab a rougher front. Use it for the last hit in a synth hook.
 
+### Loop while you tweak
+
+**116 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 5, 9 | A4 | 1/16 |
+| 13 | C5 | 1/16 |
+
+**While it loops.** Move FDBK from 0 to 24 over two passes. Listen for a rougher front on each hit. Lower the track level if the rougher pass gets louder.
+
 [Try the full comparison in 009](#009--feedback-as-a-waveform-control) · [Go to the final build](#build-an-eight-bar-hook-from-three-attacks)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start from the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch).

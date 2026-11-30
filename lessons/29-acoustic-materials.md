@@ -8,6 +8,16 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Pl
 
 **Where it fits.** The short body keeps the hit distinct even next to another attack. Use the wood sound as a timekeeper where a long metal ring would fill too much space.
 
+### Loop while you tweak
+
+**112 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 4, 7, 11, 13 | C♯6 | 1/16 |
+
+**While it loops.** Raise body DEC just enough for a pitched knock to follow the click. Compare the three closely spaced hits at 1, 4 and 7 with the two shorter-spaced hits at 11 and 13.
+
 [Try the full comparison in 225](#225--make-a-dry-pair-of-wooden-claves) · [Go to the final build](#arrange-a-trio-of-materials-around-one-melody)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) for each recipe.

@@ -8,6 +8,16 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) a
 
 **Where it fits.** The LFO moves brightness while the note stays put. Slow it further if the movement feels like a beat. Use it as a backing tone behind a shorter melody.
 
+### Loop while you tweak
+
+**80 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | A3 | 1/1 |
+
+**While it loops.** Sweep the free-running LFO depth down to 0 and back to +12. The held note should regain its movement while the pitch stays steady. Leave the second bar empty to hear it release.
+
 [Try the full comparison in 130](#130--hold-pitch-while-the-spectrum-changes) · [Go to the final build](#make-a-one-minute-drone-with-a-pitch-you-can-follow)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch). Start with fixed velocity and no sends.

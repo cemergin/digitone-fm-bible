@@ -8,6 +8,24 @@ Use the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Keep **RAT
 
 **Where it fits.** The fast AMP opening makes the note speak quickly, while the A envelope gives it a brassy front. Use the hit as a reply or a short chord accent.
 
+### Loop while you tweak
+
+**92 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | G4 | 1/8 |
+| 3, 5 | A4 | 1/8 |
+| 9 | A4 | 1/4 |
+| 15 | G5 | 1/8 |
+| 17 | F♯5 | 1/8 |
+| 19 | E5 | 1/8 |
+| 23 | D5 | 1/4 |
+
+**While it loops.** Raise A ATK from 6 to 16. Listen for the repeated A4s to stay distinct, then hear how the longer D5 lets more of the brass color come through.
+
+The pitches follow the opening of the Kastamonu version of “Çanakkale İçinde,” with a new rhythm for this loop. The TRT score credits İhsan Ozanoğlu as the source and Muzaffer Sarısözen as the collector and transcriber. [TRT repertoire score 461](https://notaarsivleri.com/NotaMuzik/canakkale_icinde_aynali_carsi.pdf)
+
 [Try the full comparison in 090](#090--make-a-short-brass-stab) · [Go to the final build](#arrange-a-wind-duet-with-two-different-entrances)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Build [089, Brass-like swell](ii-instruments-pilot.md#089--brass-like-swell) first.

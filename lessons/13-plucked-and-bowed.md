@@ -8,6 +8,25 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). 
 
 **Where it fits.** The A envelope makes the pick edge disappear faster than the pitched body. Keep that separation for a plucked arpeggio that stays out of the way of a vocal or pad.
 
+### Loop while you tweak
+
+**104 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | A4 | 1/8 |
+| 3 | A♯4 | 1/8 |
+| 5 | A4 | 1/8 |
+| 7 | G4 | 1/8 |
+| 9 | F4 | 1/8 |
+| 11 | E4 | 1/8 |
+| 13 | F4 | 1/8 |
+| 15 | G4 | 1/8 |
+
+**While it loops.** Compare A DEC 17 and 30. Keep the pick clear on the two neighboring notes at the start. For a bowed pass, follow the final build and lengthen the gates to 1/4 at 1/2X.
+
+The notes come from the opening of the traditional “Kâtibim” (“Üsküdar’a Gideriken”), with even timing for this exercise. The written B♭ appears as A♯ on the Digitone. [School score](https://atasehirpirireisoo.meb.k12.tr/meb_iys_dosyalar/34/34/727392/dosyalar/2016_01/15055532_katibim.pdf)
+
 [Try the full comparison in 097](#097--make-a-pluck-with-a-fading-attack) · [Go to the final build](#arrange-the-same-phrase-for-pick-and-bow)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X with C 1.00 and B LEV zero unless specified.

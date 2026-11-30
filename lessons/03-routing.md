@@ -8,6 +8,18 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). O
 
 **Where it fits.** X and Y carry independent pairs in ALGO 2. Keep the notes the same and switch paths to make a reply that sounds like a different instrument.
 
+### Loop while you tweak
+
+**100 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 17 | A4 | 1/8 |
+| 5, 21 | C5 | 1/8 |
+| 9, 25 | E5 | 1/8 |
+
+**While it loops.** Start at MIX −64. After step 9, turn to +63 for the second phrase. Use the gap after step 25 to return to −64. Hear the same notes as a call and an answer.
+
 [Try the full comparison in 017](#017--follow-two-independent-paths) · [Go to the final build](#build-a-two-part-lead-with-a-routing-change)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch).

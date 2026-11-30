@@ -8,6 +8,17 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). 
 
 **Where it fits.** The short A envelope gives you a dry strike, and the AMP decay gives it a little pitched wood-like body. Put one hit in a gap in the bassline and listen for a clear strike followed by a quick fade.
 
+### Loop while you tweak
+
+**100 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 11 | C5 | 1/8 |
+| 15 | G5 | 1/16 |
+
+**While it loops.** Shorten AMP DEC a little. Hear how clearly the wood strike reads on step 11 and whether the quick pickup on step 15 still has a pitch.
+
 [Try the full comparison in 057](#057--describe-the-attack-before-touching-the-patch) · [Go to the final build](#make-a-patch-from-a-sound-you-can-describe)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch) unless specified. Use original notes or gestures in your exports.

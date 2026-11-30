@@ -8,6 +8,16 @@ Start with the [mechanical gesture from 145](iii-experimental-pilot.md#145--a-me
 
 **Where it fits.** The pulse speeds up but the note stays in place. Put the faster version just before a transition to suggest a machine getting up to speed.
 
+### Loop while you tweak
+
+**94 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 17 | C4 | 1/2 |
+
+**While it loops.** Switch the LFO between SPD 12 and 36 in the gap. Count the pulses during the next held note and check that the underlying pitch stays in place.
+
 [Try the full comparison in 146](#146--accelerate-a-pulse-while-holding-pitch) · [Go to the final build](#make-a-machine-start-move-misfire-and-stop)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [the Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch), then complete [145, A mechanical gesture](iii-experimental-pilot.md#145--a-mechanical-gesture).

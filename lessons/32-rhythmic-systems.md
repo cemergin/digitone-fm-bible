@@ -8,6 +8,18 @@ Use the **kick 202**, **snare 204** and **hat 205** from [Chapter 26](26-iconic-
 
 **Where it fits.** A preset lock lets one track change instruments step by step. Use it for a stripped-down groove or to leave separate tracks free for bass and melody.
 
+### Loop while you tweak
+
+**118 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Sound | Trig | NOTE | LEN |
+| --- | --- | --- | --- |
+| Kick preset | 1, 9 | C3 | 1/16 |
+| Snare preset | 5 | G4 | 1/16 |
+| Hat preset | 7 | C7 | 1/16 |
+
+**While it loops.** Enter the four hits as preset locks on one track. Once you can hear all three sounds, add a second track with the [Chapter 31 drum melody](31-percussion-as-melody.md#loop-while-you-tweak) and compare the groove with that track muted and unmuted.
+
 [Try the full comparison in 249](#249--put-three-drum-roles-on-one-track) · [Go to the final build](#make-a-drum-orchestra-with-a-recognizable-return)
 
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [rhythm lab](../rhythm.html) to audition related step positions, then follow the [Elektron manual’s sequencer section](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf) for per-track timing, preset locks and trig conditions.

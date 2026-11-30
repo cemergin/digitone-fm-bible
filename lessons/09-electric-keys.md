@@ -8,6 +8,18 @@ Start with the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set
 
 **Where it fits.** The bright tine strike falls away while AMP leaves a softer body. Use the held note or chord as backing and the shorter pair as a reply. Save the patch before experimenting with velocity.
 
+### Loop while you tweak
+
+**96 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | C5 | 1/2 |
+| 11 | E5 | 1/8 |
+| 14 | G5 | 1/8 |
+
+**While it loops.** Adjust A DEC first. Listen for a crisp tine attack at the start of C5 and a softer body before the two short reply notes.
+
 [Try the full comparison in 066](#066--separate-a-tine-attack-from-the-held-body) · [Go to the final build](#build-electric-keys-that-respond-to-how-you-play)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. For [065, Electric piano](ii-instruments-pilot.md#065--electric-piano), build the pilot patch and save a dry copy.

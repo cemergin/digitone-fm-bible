@@ -8,6 +8,16 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). S
 
 **Where it fits.** AMP lets the low body in first. ADEL waits before the bright part begins. Try the same note with **ADEL 0** and use the delayed version as a pad entry behind a drum hit.
 
+### Loop while you tweak
+
+**96 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 17 | A4 | 1/2 |
+
+**While it loops.** Compare ADEL 0 and 28 on successive passes. Aim to hear the body first and the bright edge arrive during the held note.
+
 [Try the full comparison in 025](#025--separate-the-onset-of-sound-from-the-onset-of-brightness) · [Go to the final build](#build-a-groove-whose-accents-arrive-inside-notes)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Restore the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch) before each lesson.

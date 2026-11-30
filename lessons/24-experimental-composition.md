@@ -8,6 +8,17 @@ Load the [stone knock from 139](18-material-sounds.md#139--put-weight-into-a-sto
 
 **Where it fits.** A shared attack makes the two hits feel like one family. Use the dry version to mark an entrance and the ringing version to carry a transition.
 
+### Loop while you tweak
+
+**84 BPM · LENGTH 32 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Sound | Trig | NOTE | LEN |
+| --- | --- | --- | --- |
+| Dry | 1 | A3 | 1/8 |
+| Comb | 13 | A3 | 1/8 |
+
+**While it loops.** Raise the comb feedback a little at a time. Aim for a ringing reply that still sounds like the same strike, with space for it to fade before the pattern returns.
+
 [Try the full comparison in 186](#186--compose-a-related-family-of-three-sounds) · [Go to the final build](#make-a-scene-whose-ending-survives-chance)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the patches referenced below and preserve their original presets for comparison.

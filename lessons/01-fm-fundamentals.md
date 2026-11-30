@@ -8,6 +8,17 @@ Start with the [shared FM Tone patch](#shared-starting-patch). On **SYN 1**, set
 
 **Where it fits.** The 1:2 carrier-to-modulator ratio gives the bass a hollow edge. The A envelope lets that edge drop away, so the low note is still clear. Use the last note as a short reply after a kick.
 
+### Loop while you tweak
+
+**108 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 7 | A3 | 1/8 |
+| 11 | C4 | 1/8 |
+
+**While it loops.** Raise A LEV from 25 to 40. Listen for more bite on each entrance and a rounder sound left behind after it.
+
 [Try the full comparison in 003](#003--hear-what-the-ratio-changes) · [Go to the final build](#build-a-bassline-with-three-kinds-of-movement)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Set up a [practice track](../reference/digitone-ii.md#practice-track) and open the [listening lab](../demos/fm-listening-lab.html) for the software comparisons.

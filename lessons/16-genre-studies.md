@@ -8,6 +8,18 @@ Load the [clean bass](11-bass.md#082--preserve-a-fundamental-in-a-busy-pattern) 
 
 **Where it fits.** Two familiar patches become a new musical idea through timing. Leave space before the brass so it reads as an answer to the bass rather than another layer on the same beat.
 
+### Loop while you tweak
+
+**104 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Sound | Trig | NOTE | LEN |
+| --- | --- | --- | --- |
+| Bass | 1 | C3 | 1/8 |
+| Bass | 5 | G3 | 1/8 |
+| Brass | 11 | D5 | 1/8 |
+
+**While it loops.** Shorten the bass AMP release and listen to the gap before step 11. Let the brass arrive as a clear reply.
+
 [Try the full comparison in 121](#121--trade-a-bass-anchor-for-a-brass-response) · [Go to the final build](#make-an-eight-bar-groove-with-a-clear-handoff)
 
 **Machine and firmware** Digitone II FM Tone and FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the linked original course patches and compare recordings at fixed gain.

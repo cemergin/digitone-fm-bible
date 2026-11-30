@@ -8,6 +8,19 @@ Use the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 
 
 **Where it fits.** The A envelope makes the attack bright, then leaves the low pitch clear. Try the same pattern with **A DEC 28** and keep the shorter version if the kick needs more space.
 
+### Loop while you tweak
+
+**124 BPM · LENGTH 16 · SPEED 1X.** [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1, 9 | C3 | 1/8 |
+| 5, 13 | G3 | 1/8 |
+
+**While it loops.** Switch A DEC between 16 and 28. Choose the shorter edge if the low part takes too long to settle between hits.
+
+Optional listening. DJ Pierre and Phuture’s “Acid Tracks” shows how much motion a knob performance can bring to a repeating bass line. Listen for the shifting edge over the steady pulse. The exercise above uses an original FM phrase. [Afro Acid release](https://afroacid.bandcamp.com/track/phuture-acid-tracks)
+
 [Try the full comparison in 082](#082--preserve-a-fundamental-in-a-busy-pattern) · [Go to the final build](#build-three-bass-attacks-around-one-kick)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Work through [081, FM bass with a clean tail](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) first.
