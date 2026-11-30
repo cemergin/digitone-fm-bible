@@ -21,6 +21,23 @@ Use the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 
 
 Optional listening. DJ Pierre and Phuture’s “Acid Tracks” shows how much motion a knob performance can bring to a repeating bass line. Listen for the shifting edge over the steady pulse. The exercise above uses an original FM phrase. [Afro Acid release](https://afroacid.bandcamp.com/track/phuture-acid-tracks)
 
+### Çay Elinden Öteye in 7/8
+
+Use the same FM patch to play a bar from Onno Tunç’s bass part on Okay Temiz’s recording. The low G opens the bar, then three D hits give the melody a steady point of reference. The notes below use Digitone II octave names. [Recording on Zikir](https://www.youtube.com/watch?v=9klsQp8OoJA) · [Mehmet Baturay Yarkın’s transcription, p. 50, example 29](https://bizimcaz.com/thesis_content/765324.pdf#page=67)
+
+**104 BPM · LENGTH 7 · SPEED 1/2X.** Use a spare pattern and leave the unlisted trigs empty. [Set up the loop](../CURRICULUM.md#run-a-practice-loop).
+
+| Trig | NOTE | LEN |
+| --- | --- | --- |
+| 1 | G3 | 1/4 |
+| 3 | D4 | 1/8 |
+| 4 | D4 | 1/4 |
+| 6 | D4 | 1/4 |
+
+**While it loops.** Count **1–2, 1–2–3, 1–2**. Compare **A DEC 16** and **28**. Aim for three distinct D attacks, especially the close pair on trigs 3 and 4.
+
+**Try a Kürdî variation.** Save a copy. Keep the notes on trigs 1 and 3, and set trig 4 to **D♯4** (E♭) and trig 6 to **F4**. Hear the half-step from D to E♭, then change **F4** to **F♯4** to compare the two colors. This exercise uses equal-tempered notes, with F for a Kürdî-flavored turn and F♯ for a Hicaz-flavored turn. Yarkın identifies the recorded arrangement as Hicaz Hümayun. [Kürdî teaching score](https://video.eba.gov.tr/214/24e/df6/691/b96/5b4/7ab/970/0d8/beb/a99/276/fba/53a/003/21424edf6691b965b47ab9700d8beba99276fba53a003.pdf) · [Recording analysis](https://bizimcaz.com/thesis_content/765324.pdf#page=67)
+
 [Try the full comparison in 082](#082--preserve-a-fundamental-in-a-busy-pattern) · [Go to the final build](#build-three-bass-attacks-around-one-kick)
 
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Work through [081, FM bass with a clean tail](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) first.
