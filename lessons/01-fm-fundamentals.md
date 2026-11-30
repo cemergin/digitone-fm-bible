@@ -34,6 +34,8 @@ Play **A3, A3, C4** as short notes. Leave space after the last one.
 
 [Try the full comparison in 003](#003--hear-what-the-ratio-changes) · [Go to the final build](#build-a-bassline-with-three-kinds-of-movement)
 
+For more patches you can build from a strike, body, and tail, use the [FM sound design cheat sheet](../reference/fm-sound-design-cheat-sheet.md).
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Set up a [practice track](../reference/digitone-ii.md#practice-track) and open the [listening lab](../demos/fm-listening-lab.html) for the software comparisons.
 
 ## Shared starting patch

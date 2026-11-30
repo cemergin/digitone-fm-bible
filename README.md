@@ -4,6 +4,8 @@ A hands-on FM synthesis course for the Elektron Digitone II. Start with a sine w
 
 ## Start here
 
+[FM sound design cheat sheet](reference/fm-sound-design-cheat-sheet.md) · Quick recipes and layers to combine.
+
 1. Set up a [practice track](reference/digitone-ii.md#practice-track) and make the [hollow bass pluck in Chapter 1](lessons/01-fm-fundamentals.md#make-a-hollow-bass-pluck).
 2. Use the linked exercise to hear what gives the sound its shape. The [two-operator listening lab](demos/fm-listening-lab.html) is available whenever you want to compare the result in a browser.
 3. Continue with [Chapter 2 on feedback and waveform](lessons/02-feedback.md), [instrument studies](CURRICULUM.md#volume-ii--instruments-and-musical-vocabulary), and [experimental sound design](CURRICULUM.md#volume-iii--experimental-sound-design).

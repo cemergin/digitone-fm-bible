@@ -2,6 +2,8 @@
 
 The course contains 256 exercises and 32 chapter assignments. Each chapter has eight exercise slots and one assignment. The four-volume structure, the pilot release size and Volume IV's named topics come from the Digitone FM Study Guide discussion. The ordering below gives the recovered plan a working chapter map.
 
+[FM sound design cheat sheet](reference/fm-sound-design-cheat-sheet.md)
+
 ## How to practice
 
 1. **Make a sound.** Build the opening Digitone II patch and play it. If a preset is unfamiliar, use the linked recipe.
