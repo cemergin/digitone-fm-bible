@@ -2,6 +2,14 @@
 
 Build mallets, bells and pitched metal by shaping the strike and the ring separately. Listen for the point where a bright or irregular ring starts to hide the intended note. Combine three different decay shapes in a short round.
 
+## Make a dark wooden mallet
+
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). At **F5**, use **SYN 1 · A RATIO 3.00**, **SYN 2 · A ATK 0 / DEC 12 / END 0 / LEV 32**, and **SYN 3 · ATRG ON**. On **AMP**, set **ATK 1 / DEC 45 / SUS 0** and let the hit decay.
+
+**Where it fits.** The color fades faster than the note’s level. Use that short strike to punctuate a chord without competing with the chord’s tail.
+
+[Try the full comparison in 074](#074--strike-bright-and-decay-dark) · [Go to the final build](#arrange-a-round-from-a-strike-a-body-and-a-ring)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [073, Wooden mallet](ii-instruments-pilot.md#073--wooden-mallet).
 
 For the rest of the chapter use the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) at ALGO 2, MIX X, C 1.00 and B LEV 0 unless stated. Keep dry recordings at fixed velocity and comparable gain.
@@ -99,6 +107,12 @@ Use three different durations so the strike, body and ring each have a role. Arr
 **Experiment.** Use the same notes but move the longest ring to step 1. Compare if the arrangement reads more clearly with space at its start or its end. Adjust one decay to reduce masking.
 
 **Apply.** Turn your preferred pass into a four-bar round with a distinct final ring and a full bar of captured tail.
+
+## Arrange a round from a strike, a body and a ring
+
+On three tracks, choose a dry wood hit, a lower pitched bell body and a longer metal ring. Trigger the same two- or three-note figure one beat later on each track. Use shorter **A DEC** for the wood and compare an integer and an offset ratio on the longer ring.
+
+Pan the parts gently and check them again in mono. If the ring obscures the next pitch, shorten one decay before lowering the whole track. Save one exposed hit of each voice to check that their jobs remain distinct.
 
 ### Check your result
 

@@ -2,6 +2,14 @@
 
 Suggest glass, stone, wood or metal with the way a sound strikes, scrapes and rings. Change the onset and the resonance separately to hear which cue identifies the material. Build three contrasting gestures and place them in a short scene.
 
+## Make a glass hit you can damp
+
+Load the [glass strike from 137](iii-experimental-pilot.md#137--glass-strike-and-glass-haze). Play its note with **AMP SUS 0 / DEC 50**, then shorten **DEC** to **20** and play again. Leave SYN unchanged.
+
+**Where it fits.** The bright strike stays similar, while the shorter AMP tail suggests something touching the glass to stop its ring. Alternate the two versions for an open and damped percussion part.
+
+[Try the full comparison in 138](#138--dampen-the-glass-after-the-strike) · [Go to the final build](#make-a-short-scene-from-three-different-materials)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with [the starting patch](01-fm-fundamentals.md#shared-starting-patch). Keep the dry comparisons level matched.
 
 Complete [137, Glass strike and glass haze](iii-experimental-pilot.md#137--glass-strike-and-glass-haze). Andy Farnell’s *Designing Sound* uses analysis of the sound-producing event to guide what must be synthesized.
@@ -91,6 +99,12 @@ Use three distinct material cues in one short scene. Give each one enough space 
 **Experiment.** Match the first hit of each material to the same register by ear and repeat the blind comparison. Annotate which cues still survive.
 
 **Apply.** Arrange a four-bar scene in which a performer strikes, drags and releases a surface. Make two recognizably different materials audible with effects bypassed.
+
+## Make a short scene from three different materials
+
+Use the glass strike and damped copy from **137–138**, a wood or stone hit from **139–140**, and a metal ring or scrape from **141–142**. In four bars, leave each material alone before layering two of them. Match the dry hit levels before adjusting tails.
+
+Repeat one strike with a different tail, as in **143**, and decide whether it still suggests the same object. Listen once without reading the labels and mark where the apparent material changes.
 
 ### Check your result
 

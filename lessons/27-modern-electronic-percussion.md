@@ -2,6 +2,14 @@
 
 Use waveshaping, delay and sample-rate reduction to push percussion into rougher territory. Compare each processed hit with its dry version and listen for what still marks its position in the beat. Build an eight-bar groove around one treated sound.
 
+## Make a rough kick for a phrase ending
+
+Copy the [short kick from 202](26-iconic-drum-machines.md#202--give-a-short-kick-a-hard-leading-edge). Set **TLEV 0**. Play **C3** at **SYN 1 · FOLD 0**, then bring **FOLD** up slowly until its edge is distinct. Match the playback levels before comparing.
+
+**Where it fits.** FOLD roughens the pitched body. Use the rough copy on the last hit of a phrase and the dry one for the main beat, so the change reads as an accent.
+
+[Try the full comparison in 209](#209--add-a-rough-edge-to-an-industrial-kick) · [Go to the final build](#make-an-eight-bar-groove-with-a-rough-edge-at-the-end)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and [effects comparisons](06-filters-gain-effects.md).
 
 Start dry and match playback loudness when comparing altered hits. Adjust track headroom before trying more drive.
@@ -105,6 +113,12 @@ Use rate reduction to break the surface of a cymbal sound. Compare the original 
 **Apply.** Use the broken cymbal as the final beat of a groove with mostly clean hits.
 
 **Optional references.** [Gordon Reid’s cymbal synthesis](https://www.soundonsound.com/techniques/synthesizing-realistic-cymbals)
+
+## Make an eight-bar groove with a rough edge at the end
+
+Use **210** for a tuned bass and choose either the short fast kick or the rough kick to sit above it. Add the smallest click that marks the pulse, then leave one gap for an echoed rimshot or pitch-swept zap.
+
+Bring in the metallic snare or digital cymbal toward the end. Compare the full take with the same notes and trigs using a dry copy of your most processed hit. Shorten a tail if the original groove becomes hard to follow.
 
 ### Check your result
 

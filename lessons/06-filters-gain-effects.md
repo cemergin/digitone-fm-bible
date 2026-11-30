@@ -2,6 +2,14 @@
 
 Shape an FM Tone patch after synthesis with the Digitone II’s filters, drive and sends. Listen for the difference between reducing modulation and filtering away partials the patch already made. Record the same phrase dry, filtered and with a sense of space.
 
+## Make a filtered answer for a bright lead
+
+Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) with **SYN 1 · A RATIO 2.00** and **SYN 2 · A LEV 40**. On **FLTR 1**, select **MULTI-MODE**, put **TYPE** at the low-pass end, and set **RESO 0 / ENV 0**. Play **A4–C5** at **FREQ 127**, then try **FREQ 80** and lower it further if the edge is still strong.
+
+**Where it fits.** The low-pass filter removes upper partials from an already bright source. Use the darker take as a reply under a lead instead of lowering the whole track.
+
+[Try the full comparison in 041](#041--remove-partials-or-change-how-they-are-made) · [Go to the final build](#build-a-dry-riff-filtered-reply-and-spatial-ending)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 On a spare pattern set ALGO 2 at X, RATIO C 1.00, RATIO A 2.00, A LEV 40 and ATRG OFF. Start at A4 with a fixed gate and velocity. Keep the pattern’s master compressor and other tracks from changing the comparison.
@@ -125,6 +133,12 @@ Mute the source at the end by leaving an empty segment or by ending the played n
 **Experiment.** Make two more recordings with only one of the sends active. Match their playback levels as closely as possible. Compare whether each effect pushes the sound backward, fills a gap or competes with the notes after it.
 
 **Apply.** Build an eight-bar form with a dry opening, a filtered middle and a brief spatial ending. Use one lock or performance move for the transition. Include a clearly audible return to dry or enough silence to let the final send decay.
+
+## Build a dry riff, filtered reply and spatial ending
+
+Play **A3–C4–E4** as a three-note riff and record a dry take. Copy it twice. Use **FLTR 1** cutoff and **FLTR 2 BASE/WDTH** to make room on the second pass. Give the last pass a short **COMB** ring or reverb tail on the final note.
+
+Try a positive or negative filter envelope on one note. Before choosing a rougher accent, compare **OVER** or **SRR** on either side of the filter. Match playback levels and keep the route that changes the edge without hiding the note.
 
 ### Check your result
 

@@ -2,6 +2,14 @@
 
 Put FM patches into musical roles. Try a bass anchor, a brass reply, a mallet accent and short chords, then listen for how their timing changes which sound gets your attention. Arrange an eight-bar sketch with a clear handoff between parts.
 
+## Make a bass-and-brass call and response
+
+Load the [clean bass](11-bass.md#082--preserve-a-fundamental-in-a-busy-pattern) and [brass stab](12-brass-and-reeds.md#090--make-a-short-brass-stab) on separate tracks. At **104 BPM**, place **C3** and **G3** on bass trigs **1** and **5**. Add a short brass **D5** on trig **11**.
+
+**Where it fits.** Two familiar patches become a new musical idea through timing. Leave space before the brass so it reads as an answer to the bass rather than another layer on the same beat.
+
+[Try the full comparison in 121](#121--trade-a-bass-anchor-for-a-brass-response) · [Go to the final build](#make-an-eight-bar-groove-with-a-clear-handoff)
+
 **Machine and firmware** Digitone II FM Tone and FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the linked original course patches and compare recordings at fixed gain.
 
 The listening references identify musical roles, and the historical guide records where gear attribution is documented. Write new notes and rhythms in each study.
@@ -117,6 +125,12 @@ Use one sound as a steady part and another as an answer. Make the handoff clear 
 **Apply.** Keep the more legible version. Include the machine and OS, patch IDs, the step or time of the handoff, and any optional source cue you used.
 
 **Optional references.** [listening guide](../reference/fm-history-and-patches.md#listening-guide)
+
+## Make an eight-bar groove with a clear handoff
+
+At **104 BPM**, use **C3–G3** as an anchor in the first two bars. Give the bass a brass reply or a high mallet accent in bars **3–4**. In **5–6**, trade one of those sounds for held electric keys or a short noise punctuation.
+
+Keep one part unchanged so the transition is easy to follow. Change one bass attack to fit the busier section, then leave a gap and return to the opening pulse in **7–8**. Mark which part carries the beat, which fills space and which takes the foreground.
 
 ### Check your result
 

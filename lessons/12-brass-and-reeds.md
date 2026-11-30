@@ -2,6 +2,14 @@
 
 Use the operator envelopes to give brass and reed patches a stab, a breath-like start or a slow bloom. Listen for when the note becomes audible and when its color finishes opening. Arrange two wind phrases with different attacks.
 
+## Make a short synth-brass hit
+
+Use the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Keep **RATIO A 1.00**, set **SYN 2 · A ATK 6 / DEC 20 / END 12 / LEV 48**, and turn **ATRG ON**. On **AMP** set **ATK 2 / SUS 62 / REL 16**. Play a short **E5** after a low note.
+
+**Where it fits.** The fast AMP opening makes the note speak quickly, while the A envelope gives it a brassy front. Use the hit as a reply or a short chord accent.
+
+[Try the full comparison in 090](#090--make-a-short-brass-stab) · [Go to the final build](#arrange-a-wind-duet-with-two-different-entrances)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Build [089, Brass-like swell](ii-instruments-pilot.md#089--brass-like-swell) first.
 
 For these original voice studies use the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X, C 1.00 and B LEV zero unless stated.
@@ -103,6 +111,12 @@ Give one wind phrase a fast attack and another a slower bloom. Arrange them so e
 **Experiment.** Exchange the gates without changing either preset. Then restore the original gates and make a take with each part shifted in register. Decide which cues survive the exchange.
 
 **Apply.** Write eight bars with a clear front-to-back handoff. Save one exposed note per voice at the same level and pitch.
+
+## Arrange a wind duet with two different entrances
+
+At **100 BPM**, play a short **E5–G5** brass answer and leave a full beat before a held **D5** reed. Give the held note the breath layer from **092**. Compare the swell from A’s envelope with one from the filter.
+
+Give just one brass hit the brighter velocity response from **093**. Try the wider same-note blend from **094** on the last note. Keep the version in which the short stop, breath and later bloom all remain clear against the bass.
 
 ### Check your result
 

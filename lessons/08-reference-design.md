@@ -2,6 +2,14 @@
 
 Learn to describe a sound before rebuilding it. Pick out the attack, pitch, tail or movement that makes it recognizable, then test your FM Tone patch in a mix. Finish with settings someone else can follow to reproduce the gesture.
 
+## Make a wooden hit for a gap in the groove
+
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 1 · A RATIO 3.00**, **SYN 2 · A ATK 0 / DEC 18 / END 0 / LEV 28** and **SYN 3 · ATRG ON**. Set **AMP ATK 1 / DEC 45 / SUS 0** and play **C5**.
+
+**Where it fits.** The short A envelope gives you a dry strike, and the AMP decay gives it a little pitched wood-like body. Put one hit in a gap in the bassline and listen for a clear strike followed by a quick fade.
+
+[Try the full comparison in 057](#057--describe-the-attack-before-touching-the-patch) · [Go to the final build](#make-a-patch-from-a-sound-you-can-describe)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch) unless specified. Use original notes or gestures in your exports.
 
 Compare an exposed note before putting it in a pattern. For historical attributions, use the linked sources and record what they actually identify.
@@ -119,6 +127,12 @@ Keep the two takes available for comparison.
 **Experiment.** Exchange the settings with a second listener or wait and reproduce the patch yourself without viewing the original preset. Record any mismatch. Separate measured values, listening observations and any model or preset attribution from sources.
 
 **Apply.** Use the patch in an original eight-bar performance. Keep a clear occurrence of the reproduced gesture and write where it begins.
+
+## Make a patch from a sound you can describe
+
+Pick a dry strike, hollow held note or spatial cue from this chapter. Name the attack, pitch, ending and musical role in a sentence. Build a pass that matches the attack first, then change one control to match the tail or movement.
+
+Record both in isolation and inside the same four bars. Choose the version that serves the role, then rebuild it on a spare track from your settings. If the original sounds closer only at a different level, match gain and compare again.
 
 ### Check your result
 

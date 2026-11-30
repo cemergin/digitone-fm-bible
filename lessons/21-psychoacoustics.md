@@ -2,6 +2,14 @@
 
 Test what you hear when tones beat, mask one another or suggest a pitch that is weak or absent. Change one thing at a time and match playback levels before deciding what caused the difference. Make an A/B comparison and use the result in an arrangement.
 
+## Make a low pitch seem to appear from high tones
+
+On three tracks, load the [clean FM Tone patch](01-fm-fundamentals.md#shared-starting-patch) and trig **A3** together. Set **SYN 1 · RATIO C** to **2.00**, **3.00** and **4.00** respectively. Keep **A LEV 0** and listen for the common low pitch.
+
+**Where it fits.** The spacing of the upper tones can suggest a fundamental that the patch does not play directly. Try it quietly under a clean bass or use the upper cluster where you want a low-pitch impression with less actual low end.
+
+[Try the full comparison in 161](#161--hear-a-pitch-whose-fundamental-is-absent) · [Go to the final build](#use-an-ear-test-to-fix-a-phrase)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use [the Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), the [listening lab](../demos/fm-listening-lab.html) and a recorder.
 
 Keep monitoring comfortable and randomize the order of comparisons. Match loudness by ear when the exercise calls for it and keep the unequalized recordings for comparison. [Curtis Roads, *The Computer Music Tutorial*](https://mitpress.mit.edu/9780262361545/the-computer-music-tutorial/)
@@ -105,6 +113,12 @@ Keep playback level and settings consistent while you vary one audible feature. 
 **Experiment.** Ask a listener to describe or identify the difference before seeing the settings. Collect several short trials and keep their words separate from your interpretation.
 
 **Apply.** Make one arrangement decision using the result. Record the before and after and give the listener the same question again.
+
+## Use an ear test to fix a phrase
+
+Choose beating, masking or missing fundamental as the main event. Make two versions of the same short phrase, change only one setting and match their playback levels. Compare them in different orders and mark the time you hear it.
+
+Put a soft backing part under both versions and see whether the change still reads. Use the timing idea from **166** or a gap from **167** if the main event gets lost. Keep the change that helps the listener follow the intended part.
 
 ### Check your result
 

@@ -2,6 +2,14 @@
 
 Follow the arrows in the FM Tone algorithm and listen to X and Y separately. You’ll hear when two operator pairs work independently and when a change travels through a chain. Use MIX to move two timbres between foreground and background.
 
+## Make a lead that changes color mid-phrase
+
+Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). On **SYN 1**, leave C and A at **1.00** and set **RATIO B 1.00 / 2.00**. On **SYN 2**, set **A LEV 26** and **B LEV 70**. Play **A4, C5, E5** at **MIX −64**, then answer with the same notes at **+63**.
+
+**Where it fits.** X and Y carry independent pairs in ALGO 2. Keep the notes the same and switch paths to make a reply that sounds like a different instrument.
+
+[Try the full comparison in 017](#017--follow-two-independent-paths) · [Go to the final build](#build-a-two-part-lead-with-a-routing-change)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Use A4 at a fixed velocity, a held gate, and a dry output unless a lesson changes them. The [routing table](../reference/digitone-ii.md#fm-tone-algorithms) follows the diagram on page 107.
@@ -121,6 +129,12 @@ Set up a patch that can put one timbre forward and another behind it. Use MIX du
 **Experiment.** Record a second pass using a sparse set of MIDI-trigger or sequencer locks to punctuate one bar, then compare it with changing MIX by hand on a held note. Document which behavior you used and where the second color became a new foreground.
 
 **Apply.** Use the pattern as an introduction, then bring in the bassline from Chapter 1. Choose a single point where the timbral handoff can be heard before the bass appears.
+
+## Build a two-part lead with a routing change
+
+Use the X pair for a low **A3–C4** question and the Y pair for a high **E5–G5** reply. Save an **ALGO 2** version with **MIX −64, 0, +63** available as locks. Try **B LEV 43, 70 and 85** on Y to choose how much B2 reaches the sound.
+
+Copy the phrase to **ALGO 4** and vary B2 at X to hear the chain take over. On one separate answer, try **ALGO 8** and its enveloped B1 tap. Make an eight-bar arrangement in which you can point to the moment a different path takes the foreground.
 
 ### Check your result
 

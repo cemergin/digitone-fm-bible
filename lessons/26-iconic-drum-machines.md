@@ -2,6 +2,14 @@
 
 Build your own electronic drum kit from FM Drum. Give the kick a clean low body, the snare a balance of pitch and noise, and the higher hits distinct lengths and attacks. Put all eight sounds into one pattern.
 
+## Make a short, hard kick for a drum kit
+
+Start from the [FM Drum patch](iv-fm-drum-pilot.md#shared-starting-patch). Set **SYN 1 · STIM 9 / SDEP 46** and **SYN 3 · DEC 34 / LEV 88**. Keep **NLEV 0**, choose a short **TRAN** and set **TLEV 24**. Try **C3** with and without the transient.
+
+**Where it fits.** The low body supplies the weight. The short transient makes the kick easier to place in the beat. Use it under a busy hat rhythm when a longer kick blurs the subdivisions.
+
+[Try the full comparison in 202](#202--give-a-short-kick-a-hard-leading-edge) · [Go to the final build](#build-a-full-electronic-kit-around-one-short-groove)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin each sound with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) unless an exercise names another starting point.
 
 Compare hits at fixed velocity. Roland’s originals provide listening targets for these FM patches. [TR-808 owner’s manual](https://cdn.roland.com/assets/media/pdf/TR-808_OM.pdf) · [TR-909 story](https://www.roland.com/uk/promos/roland-tr-909/) · [Kick pilot 201](iv-fm-drum-pilot.md#201--deep-sub-kick) · [Hat pilot 205](iv-fm-drum-pilot.md#205--metallic-hi-hat)
@@ -85,6 +93,12 @@ Add a repeated onset using the first track’s retrig function on that step. Sta
 **Apply.** Use the dry clap with a snare on one backbeat and expose it alone on the other.
 
 **Optional references.** [Roland TR-707 examples](https://www.roland.com/us/products/rc_tr-707/)
+
+## Build a full electronic kit around one short groove
+
+Use the low kick from **201** or hard kick from **202**, the pitched and noise-layered snare from **203–204**, and the metal hat from **205**. Start with a basic four-beat pattern so you can hear whether the kick and backbeat stay distinct.
+
+Add the cowbell as a reply, use the tom pitches in a fill and put the clap on one exposed backbeat. In a second pass trade the kick version and open one hat. Keep the changes that help the beat read at matched playback levels.
 
 ### Check your result
 

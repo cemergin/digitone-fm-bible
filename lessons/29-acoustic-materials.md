@@ -2,6 +2,14 @@
 
 Give pitched percussion the feel of wood, metal, ceramic or glass. Build the strike and resonance separately, then listen for how much ring can overlap before the next note loses its shape. Arrange three contrasting materials in a short piece.
 
+## Make a dry wooden timekeeper
+
+Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Play **C♯6** with **SYN 3 · DEC 13 / LEV 80** and **SYN 2 · A RATIO 3.00 / MOD 22 / DEC 10 / END 0**. Leave sweep and noise at zero. Tap it over an existing drum pulse.
+
+**Where it fits.** The short body keeps the hit distinct even next to another attack. Use the wood sound as a timekeeper where a long metal ring would fill too much space.
+
+[Try the full comparison in 225](#225--make-a-dry-pair-of-wooden-claves) · [Go to the final build](#arrange-a-trio-of-materials-around-one-melody)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) for each recipe.
 
 Compare on dry tracks and write down the displayed ratio whenever approximating a given value. The [material-sound chapter](18-material-sounds.md) offers an FM Tone comparison.
@@ -109,6 +117,12 @@ Let several chime notes ring into one another. Shorten or stagger them if the ne
 **Experiment.** Compare the overlap with a take using body DEC 22 and the same timing. Reduce MOD on the highest voice if its brightness obscures the first hit.
 
 **Apply.** Arrange a chime ending with one exposed decay and no new sound over the last beat.
+
+## Arrange a trio of materials around one melody
+
+Choose dry wood for the pulse, a pitched metal or plucked tine for a short tune, and glass or a gong for the longest ring. Give each part a distinct entrance and leave the first long decay exposed.
+
+Change one ratio or resonance to give the melody a clearer pitch. Add a ceramic or wood response to one gap and shorten one overlapping tail. If the next note becomes hard to place, thin the ring before raising the tune.
 
 ### Check your result
 

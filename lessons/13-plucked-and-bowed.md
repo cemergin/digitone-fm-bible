@@ -2,6 +2,14 @@
 
 Use attack, decay and resonance to make the same notes read as plucked or bowed. Listen for the pitched tail after a pick and the slow arrival of brightness on a sustained note. Play one four-note phrase both ways and arrange the two versions together.
 
+## Make a picked string sound
+
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). Set **A RATIO 3.00**, **SYN 2 · A ATK 0 / DEC 17 / END 0 / LEV 33** and **SYN 3 · ATRG ON**. Set **AMP ATK 2 / DEC 44 / SUS 0 / REL 18**. Play **E5–G5–B5** with space between notes.
+
+**Where it fits.** The A envelope makes the pick edge disappear faster than the pitched body. Keep that separation for a plucked arpeggio that stays out of the way of a vocal or pad.
+
+[Try the full comparison in 097](#097--make-a-pluck-with-a-fading-attack) · [Go to the final build](#arrange-the-same-phrase-for-pick-and-bow)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch), ALGO 2 at X with C 1.00 and B LEV zero unless specified.
 
 Build the contrasting attacks and tails on your Digitone II using the settings below.
@@ -111,6 +119,12 @@ Play the same four pitches as a pluck and a swell. Use their different timing to
 **Experiment.** Give the pluck short gates and the swell longer ones. Try one reversed role in the middle of the phrase and compare at matched level.
 
 **Apply.** Use the pluck in the foreground for two bars, then hand the same notes to the swell. Leave the last sustained note exposed.
+
+## Arrange the same phrase for pick and bow
+
+Play **G4, D5, C5 and E5** on two copies. On one, use a sharp pick edge and short A decay, then add a brief comb ring. On the other, let AMP open before A brings in brightness and use the slow movement from **101**.
+
+Play the bowed take with one overlap and one separated entry. Use the staggered layers from **102** on the last held note. Make a four-bar phrase where the pluck gives the pulse and the bow carries the sustained answer.
 
 ### Check your result
 

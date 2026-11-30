@@ -2,6 +2,14 @@
 
 Use FM Drum to suggest center and rim strikes, open tones, buzzes, scrapes and shakers. Hear how contrasting articulations divide up a rhythm, then use them in a 9/8 study and a cumbia-inspired sketch.
 
+## Make a low strike and a bright answer
+
+Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) on two tracks. On the low track play **D3** with **SDEP 12 / body DEC 47 / LEV 92**. On the answer track play **G4** with **SDEP 0 / body DEC 18 / LEV 46 / NLEV 42 / BASE 48**. Alternate the two.
+
+**Where it fits.** The long low strike anchors the rhythm, and the short noisy reply makes the grouping easier to hear. For a 9/8 example, use the patterns in the chapter rather than speeding up one hit.
+
+[Try the full comparison in 218](#218--contrast-a-davul-like-low-strike-and-light-answer) · [Go to the final build](#make-two-sketches-from-low-and-bright-articulations)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch), and use [217, the darbuka pilot](iv-fm-drum-pilot.md#217--darbuka-inspired-dum-and-tek) for contrasting center and rim articulation.
 
 The recordings and instruments come from specific performance traditions. The single patches and step patterns are synthetic listening studies.
@@ -103,6 +111,12 @@ At 96 BPM try low hits on steps 1 and 9 and the short answer on steps 7 and 15. 
 **Apply.** Develop an original cumbia-inspired eight-bar study. Describe how the bright reply and shaker sit around the low drum. Credit an outside recording if you used one.
 
 **Optional references.** [Folkways album and credits](https://folkways.si.edu/los-gaiteros-de-san-jacinto/un-fuego-de-sangre-pura-from-colombia/latin-world/music/album/smithsonian)
+
+## Make two sketches from low and bright articulations
+
+Build a short low-and-high pattern from **217–218**. Group nine eighth notes as **2+2+2+3**, with a low stroke at the start and a short bright reply. Try a buzz, slap or metal accent in a gap so the grouping stays clear.
+
+Make a separate cumbia-inspired pattern from **224**, with the scrape or shaker filling subdivisions around the low drum. Count and record each sketch dry. Make the two patterns distinct by placement and articulation before adjusting level.
 
 ### Check your result
 

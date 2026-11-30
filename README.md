@@ -4,8 +4,8 @@ A hands-on FM synthesis course for the Elektron Digitone II. Start with a sine w
 
 ## Start here
 
-1. Open the [two-operator listening lab](demos/fm-listening-lab.html) in a browser. It plays original synthesized examples and works offline.
-2. Set up a [practice track](reference/digitone-ii.md#practice-track), then work through [Chapter 1's eight FM Tone lessons](lessons/01-fm-fundamentals.md).
+1. Set up a [practice track](reference/digitone-ii.md#practice-track) and make the [hollow bass pluck in Chapter 1](lessons/01-fm-fundamentals.md#make-a-hollow-bass-pluck).
+2. Use the linked exercise to hear what gives the sound its shape. The [two-operator listening lab](demos/fm-listening-lab.html) is available whenever you want to compare the result in a browser.
 3. Continue with [Chapter 2 on feedback and waveform](lessons/02-feedback.md), [instrument studies](CURRICULUM.md#volume-ii--instruments-and-musical-vocabulary), and [experimental sound design](CURRICULUM.md#volume-iii--experimental-sound-design).
 4. Work through [FM Drum fundamentals](lessons/25-percussion-foundations.md), then work through the [Rhythm Laboratory](CURRICULUM.md#volume-iv--the-rhythm-laboratory) to the full FM Drum capstone.
 5. Consult the [OS 1.12 machine reference](reference/digitone-ii.md), [research bibliography](reference/bibliography.md), and [curriculum](CURRICULUM.md) as you go.

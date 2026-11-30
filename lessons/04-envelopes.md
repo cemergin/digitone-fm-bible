@@ -2,6 +2,14 @@
 
 Learn to time the onset of the whole note, its brightening and the arrival of a second pitched layer independently. Use AMP, the operator envelopes and retriggers to make accents while keeping the same sequencer steps.
 
+## Make a reed swell that opens after the note starts
+
+Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 1 · RATIO A 2.00** and **SYN 2 · A ATK 12 / DEC 32 / END 0 / LEV 48**. Set **SYN 3 · ATRG ON / ADEL 28**. Hold **A4** for about two seconds.
+
+**Where it fits.** AMP lets the low body in first. ADEL waits before the bright part begins. Try the same note with **ADEL 0** and use the delayed version as a pad entry behind a drum hit.
+
+[Try the full comparison in 025](#025--separate-the-onset-of-sound-from-the-onset-of-brightness) · [Go to the final build](#build-a-groove-whose-accents-arrive-inside-notes)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Restore the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch) before each lesson.
 
 Use A4, fixed velocity, and ALGO 2 at X unless specified. Keep a recording of the unmodified patch. Values are display settings. Time controls are compared on the instrument’s own scale. [Elektron OS 1.12 manual, pp. 60–62 and 90–93](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=90)
@@ -149,6 +157,12 @@ Give the fixed-length hit a repeating pulse, the connected pair a brief mid-bar 
 Duplicate a dry track and use the [electric-key octave recipe](09-electric-keys.md#070--add-a-quiet-octave-branch-to-the-strike). At **ALGO 8 / MIX +63**, hold the same note and compare **SYN 2 · B ATK / DEC / END / LEV** at **0 / 14 / 0 / 43** and **34 / 54 / 0 / 43**, with **SYN 3 · F · BTRG ON**. Keep AMP unchanged.
 
 The first pass gives a quick pitched accent. The second gives the octave time to arrive and fade. Blend back toward X until a low body is audible from the start. Use the quick version for impact and the slow version for a later harmonic layer.
+
+## Build a groove whose accents arrive inside notes
+
+Set **108 BPM**. On separate tracks put the fixed-length hit from **030** on beats **1 and 3**, the closely spaced pair from **028** around beat **2**, and a held note from **025** late in the bar. Make a second version with the same notes and trigs. Change **ADEL**, **ARST**, and **AMP HOLD** one at a time.
+
+Add a short second carrier layer using **029** or **070** for the final reply. Try a longer **END** on a held note and compare what happens when you switch **ATRG**. The groove should seem to shift even though its trigs stay put.
 
 ### Check your result
 

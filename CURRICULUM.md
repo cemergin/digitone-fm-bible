@@ -4,9 +4,9 @@ The course contains 256 exercises and 32 chapter assignments. Each chapter has e
 
 ## How to practice
 
-1. **Build one version.** Use the named Digitone II patch and play the written notes. Check the expected sound before moving farther into the exercise.
-2. **Compare one edit.** Keep the notes, gate and velocity the same where possible. Switch between A and B at a similar listening level. Name the audible difference before looking at the settings.
-3. **Use it in a pattern.** Give the sound a job, such as marking the beat, answering a lead or clearing room for a kick. The chapter’s **Check your result** prompts give you something to verify on the instrument and in the music.
+1. **Play the opening sound.** Each chapter starts with a short Digitone II recipe and an idea for where the sound fits. Play the notes as soon as the patch is ready. If a starting preset is unfamiliar, use the link in the recipe to build it.
+2. **Give it a job.** Try the sound in a phrase or groove. An accent can answer a kick, a short pluck can fill a gap, and a swell can sit behind a lead.
+3. **Find out what made it work.** Open the linked exercise for the controlled comparison. Change one setting while keeping the notes, gate and velocity steady. At the bottom of each chapter, use the final build to combine the techniques in one sound, pattern or scene. Use **Check your result** to hear whether the parts work together.
 
 When you return after a break, rebuild one small change from memory. Predict what it will do, then check the recipe and replay your comparison. At the end of a volume, reuse one earlier patch in a new role so you can tell which skill carries over.
 

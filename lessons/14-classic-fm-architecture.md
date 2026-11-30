@@ -2,6 +2,14 @@
 
 Read classic Yamaha patches as a set of jobs, such as a low body, a bright strike and a second pitched layer. Translate those jobs into Digitone II routes and envelopes. Document one translation and the audible choices you made.
 
+## Make an octave-layered key sound
+
+Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). On **SYN 1**, set **RATIO B 2.00 / 3.00**. On **SYN 2**, set **A LEV 20 / B LEV 70**. Hold **A4** at **MIX −64**, then set **MIX −32** and replay.
+
+**Where it fits.** X gives the lower body and Y adds an upper layer. That division is a useful way to translate a more complex Yamaha voice into two audible jobs on the Digitone II.
+
+[Try the full comparison in 105](#105--read-a-six-operator-algorithm-as-musical-roles) · [Go to the final build](#translate-a-key-sound-into-two-digitone-roles)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. A Yamaha instrument or compatible software editor is useful for comparisons. Use a legitimate copy of a voice when examining published presets.
 
 The Digitone recipes are original, and all begin dry from the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) unless specified.
@@ -129,6 +137,12 @@ Use the course patch you chose as your source. Record it and your new patch at t
 **Apply.** Use the translated patch in an original eight-bar cue. Save the instrument and firmware, source title and evidence scope, numeric settings and two dry examples.
 
 **Optional references.** [classic patch studies](../reference/fm-history-and-patches.md#six-patch-studies)
+
+## Translate a key sound into two Digitone roles
+
+Use the tine and body from **066** or a Yamaha voice you already know. Sketch which path should carry each job. Build the lower body at X and the brighter layer at Y using **105** and **108**, then compare the timing of each envelope.
+
+Play the same three notes at two velocities. Try the fixed-frequency approximation from **107** on a copy, and adjust key tracking if the high notes are too strong. Write down which parts of the original sound you can reproduce and which you deliberately simplified.
 
 ### Check your result
 

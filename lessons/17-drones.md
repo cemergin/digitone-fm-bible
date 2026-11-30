@@ -2,6 +2,14 @@
 
 Keep a note recognizable while its spectrum shifts. Use fine offsets and slow modulation to hear beating, changes in brightness and motion above a steady low tone. Record a one-minute drone that changes without losing its center.
 
+## Make a drone that breathes at one pitch
+
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) and hold **A3**. Set **RATIO A 2.00**, **A LEV 28** and **ATRG OFF**. In **MOD**, assign a sine LFO to **SYN 2 · A LEV** with **SPD 8 / MULT ×1 / MODE FREE / DEP +12**.
+
+**Where it fits.** The LFO moves brightness while the note stays put. Slow it further if the movement feels like a beat. Use it as a backing tone behind a shorter melody.
+
+[Try the full comparison in 130](#130--hold-pitch-while-the-spectrum-changes) · [Go to the final build](#make-a-one-minute-drone-with-a-pitch-you-can-follow)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [Chapter 1 starting patch](01-fm-fundamentals.md#shared-starting-patch). Start with fixed velocity and no sends.
 
 The [drone pilot, 129](iii-experimental-pilot.md#129--a-drone-with-an-audible-center) establishes a steady pitch under a changing layer.
@@ -99,6 +107,12 @@ Use a continuous held MIDI gate or record long parts separately for assembly.
 **Apply.** Submit the preferred continuous take with a short timeline of its changes in register, beating and brightness.
 
 **Optional references.** [*Stria*](https://medias.ircam.fr/en/xd712a5_stria-john-chowning)
+
+## Make a one-minute drone with a pitch you can follow
+
+Hold the low anchor from **129** and bring in a second note close enough to beat. Add a higher layer from **132** and use a slow A LEV LFO. Match or separate the LFO rates, then listen for the point where their cycles begin to drift.
+
+About halfway through, alter the upper ratio or widen its range while you keep the low note fixed. Fade the moving layers first and let the anchor finish. Mark two changes you can hear without looking at the pattern.
 
 ### Check your result
 

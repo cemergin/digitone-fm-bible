@@ -2,6 +2,14 @@
 
 Make individual sequencer steps change brightness, switch presets or reshape a note already sounding. Compare parameter locks with live knob moves, then perform a pattern with both programmed accents and one change you make by hand.
 
+## Put a bright accent on one bass step
+
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 1 · A RATIO 2.00** and **SYN 2 · A LEV 32**. Place **A3** trigs at **1, 5, 9 and 13** on a 16-step pattern. Hold trig **9** in grid recording and turn **SYN 2 · knob D** to **49**.
+
+**Where it fits.** A parameter lock gives beat three extra edge without changing the other notes. Move the accent to an offbeat when you want the bass to answer the drum pulse.
+
+[Try the full comparison in 049](#049--give-one-step-its-own-brightness) · [Go to the final build](#perform-a-pattern-with-programmed-and-live-accents)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start from the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) on a spare pattern.
 
 Unless stated otherwise, use ALGO 2 at X, A RATIO 2.00, A LEV 32, A ATK 0, A DEC 23, A END 4 and ATRG ON. Use A3 at fixed velocity and 100 BPM.
@@ -119,6 +127,12 @@ Combine a repeatable programmed accent with a change you make live. The listener
 **Experiment.** Record the pattern once with the knob untouched and once with the live move. Compare the section boundary with and without that added gesture. Reduce the number of competing locks if the difference is hard to hear.
 
 **Apply.** Give a second performer only the pattern and a short cue sheet. Ask them to repeat the piece, including where to start the live move and where to return to the saved sound.
+
+## Perform a pattern with programmed and live accents
+
+Build the four-hit loop from **049**. Give one note an **A LEV** lock and use a preset lock on a reply. On a long note, add a lock trig to move the filter without a new attack. Microtime one change and use a trig condition so a reply returns every second pass.
+
+Record an eight-bar take with one hand-performed knob move. Switch patterns while keeping one sound or accent recognizable. Replay the sequence without touching the controls and mark which changes are stored in the pattern.
 
 ### Check your result
 

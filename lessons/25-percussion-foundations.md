@@ -2,6 +2,14 @@
 
 Build the pitched body, noise and transient of an FM Drum sound one part at a time. Listen to what each part contributes, then use pitch sweep, reset and wavefolding to change the attack and tail. Make a kit with three sounds that stay distinct in a pattern.
 
+## Make a tunable sine kick
+
+Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Set **SYN 1 · STIM 13 / SDEP 18** and **SYN 3 · DEC 52 / LEV 90**. Leave **NLEV** and **TLEV** at **0**. Play **C3** on beats one and three.
+
+**Where it fits.** The sweep gives the front of the kick its shape. The tail settles near the note you selected, so you can check it against a bass. Use **SDEP 0** as a quick control when tuning.
+
+[Try the full comparison in 193](#193--tune-a-sine-kick-by-its-tail) · [Go to the final build](#make-a-three-sound-kit-from-fm-drums-building-blocks)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin each exercise with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) and use G3, a fixed velocity and a gate long enough for the full hit to sound, unless specified.
 
 On SYN 3, DEC and LEV control the body. On SYN 4, NDEC and NLEV control the noise branch and TLEV controls the chosen transient’s level.
@@ -124,6 +132,12 @@ Restore FOLD 0, set body LEV 0, and add noise at NLEV 55, NDEC 24. Repeat both F
 **Experiment.** Blend the branches and match level between the zero-fold and folded takes. Compare adding body tones with FOLD and raising the noise level instead. Keep all downstream effects off.
 
 **Apply.** Use one folded body as a contrasting hit in a three-sound drum pattern. Leave the two other voices dry and simple so the difference is audible.
+
+## Make a three-sound kit from FM Drum’s building blocks
+
+Tune a **C3** sine kick by its tail, then add a short click from **194**. Build a separate noise hit from **195** and a pitched metal or hollow hit from **196–197**. Use the same gain for each solo comparison.
+
+In four bars, keep phase and noise resets consistent in the first two. Change one reset or add wavefolding to a single accent in the last two. The click, noise and body should each have a place you can hear.
 
 ### Check your result
 

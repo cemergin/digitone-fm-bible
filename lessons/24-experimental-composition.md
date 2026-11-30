@@ -2,6 +2,14 @@
 
 Turn related FM sounds into a scene with a beginning, a change of direction and an ending. Use register, density and changes in processing to guide the listener through two takes of a changing motif. Give both takes an ending you can recognize by ear.
 
+## Make one impact change jobs across a scene
+
+Load the [stone knock from 139](18-material-sounds.md#139--put-weight-into-a-stone-knock) on two tracks. Leave the first dry. On the second choose **FLTR 1 · COMB−**, use a low feedback setting and keep the same **A3** note. Play the dry hit, then the ringing hit, leaving space after the second.
+
+**Where it fits.** A shared attack makes the two hits feel like one family. Use the dry version to mark an entrance and the ringing version to carry a transition.
+
+[Try the full comparison in 186](#186--compose-a-related-family-of-three-sounds) · [Go to the final build](#make-a-scene-whose-ending-survives-chance)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the patches referenced below and preserve their original presets for comparison.
 
 Complete the [changing motif pilot, 185](iii-experimental-pilot.md#185--a-motif-that-changes-on-each-repeat) and use [192](iii-experimental-pilot.md#192--score-an-entrance-a-scene-and-an-ending) as the final scene study. [IRCAM analysis of form in *Stria*](https://ressources.ircam.fr/en/analyses/stria)
@@ -87,6 +95,12 @@ Chain the closing pattern after four loops of your generative pattern, or switch
 **Experiment.** Compare by omitting the last dry hit while leaving the timing and any effect tail unchanged. Ask which version has a more definite finish.
 
 **Apply.** Choose a closing cue, then record two takes with different optional events in the opening. Verify that the ending still reads in both.
+
+## Make a scene whose ending survives chance
+
+Introduce three related sounds from **186**, one at a time. Use a register shift to move into the middle and a denser pattern to build tension. Let one sound trade foreground and backing roles before you bring in the motif from **185**.
+
+Put a processing change on one clearly identifiable event. End with the same dry gesture and a gap on both generative takes. Play them without looking and see whether you can recognize the same ending each time.
 
 ### Check your result
 

@@ -2,6 +2,14 @@
 
 Build rhythms from preset locks, changing accents, unequal groups and patterns that meet on different cycles. Listen for the pulse that holds the piece together when other layers shift. Finish with a full arrangement in which FM Drum supplies the drums, bass, melody and atmosphere.
 
+## Make one track play a kick, snare and hat
+
+Use the **kick 202**, **snare 204** and **hat 205** from [Chapter 26](26-iconic-drum-machines.md). Add their presets to the pool. On one FM Drum track in grid recording, place notes on **1, 5, 7 and 9**. Hold each trig and turn **LEVEL/DATA** to assign kick, snare, hat and kick respectively. Use the pitches from the three recipes.
+
+**Where it fits.** A preset lock lets one track change instruments step by step. Use it for a stripped-down groove or to leave separate tracks free for bass and melody.
+
+[Try the full comparison in 249](#249--put-three-drum-roles-on-one-track) · [Go to the final build](#make-a-drum-orchestra-with-a-recognizable-return)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [rhythm lab](../rhythm.html) to audition related step positions, then follow the [Elektron manual’s sequencer section](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf) for per-track timing, preset locks and trig conditions.
 
 Step numbers below start at 1.
@@ -125,6 +133,12 @@ Introduce the roles across the first section. Let two tracks vary using 250 or 2
 **Experiment.** Record a second take bypassing sends and disabling the optional trigs. Mark the transitions audible in both passes. Confirm the bass tuning and a clean last decay on exposed tracks.
 
 **Apply.** Deliver the full piece with four isolated role recordings, the exact pattern and patch settings, and a cue sheet for entrances, variation and ending.
+
+## Make a drum orchestra with a recognizable return
+
+Use preset locks to make a compact kick, snare and hat track. Set up a separate tuned bass, melody and atmosphere from Chapter 31. Introduce the drum pulse first, then one contrasting grouping or answer from **251–253**.
+
+Use different track lengths and probability in the middle while you keep a dependable downbeat. Let one rhythm turn into texture as in **255**, then bring back the opening pulse before a clear ending. Record a second pass with optional trigs inactive to check that the form still holds.
 
 ### Check your result
 

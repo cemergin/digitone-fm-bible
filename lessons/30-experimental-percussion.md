@@ -2,6 +2,14 @@
 
 Turn familiar drum ingredients into electrical bursts, machine impacts and falling fragments. Use grain, retrigs and tail timing to make some sounds ring and others break apart. Arrange an eight-bar texture that moves between those extremes.
 
+## Make a clean hit break into digital fragments
+
+Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Play **A♯4** with **body DEC 30 / LEV 78**, **A RATIO 2.00 / MOD 55 / DEC 18 / END 0** and **NLEV 24 / NDEC 15**. Set **FX · SR.RT POST** and raise **SRR** slowly from zero.
+
+**Where it fits.** Rate reduction breaks up the tail while the hit still has a recognizable start. Use it as an industrial reply, and leave one step empty afterward so the fragments are exposed.
+
+[Try the full comparison in 233](#233--break-a-stable-strike-into-digital-fragments) · [Go to the final build](#make-an-impact-that-turns-into-a-texture)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Begin with the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Leave room around a strike to hear its tail.
 
 Complete [239, Particle snare](iv-fm-drum-pilot.md#239--particle-snare) to hear the GRAN control before combining it with effects.
@@ -97,6 +105,12 @@ Begin with a recognizable cymbal strike, then let the tail come apart. Leave spa
 **Experiment.** Align the two trigs, then repeat the staggered take. Match initial strike levels and check whether a single continuous tail or an overt second event is heard.
 
 **Apply.** Use the most convincing version as the last strike of a phrase, leaving a full bar to hear the change in texture.
+
+## Make an impact that turns into a texture
+
+Build a short sequence that starts with a falling-machine hit or hydraulic impact. Use a glass-like strike or altered hand drum for the middle. Add an insect-like click or particle snare as the rhythm becomes denser.
+
+Give the last cymbal version a tail that breaks into grains. Save a dry pass and an altered pass. Listen for three things in order: a solid hit, a recognizable ringing body, and a tail that starts to come apart.
 
 ### Check your result
 

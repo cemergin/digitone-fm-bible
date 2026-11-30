@@ -2,6 +2,14 @@
 
 Tune FM Drum for bass, melody and chords. Listen past the attack to check the stable pitch, then control how long each note rings into the next. Write an eight-bar section with a melodic line, a bass and a pitched background.
 
+## Make a melody from a drum voice
+
+Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Set **SDEP 0**, **body DEC 62 / LEV 80**, and **A RATIO 2.00 / MOD 41 / DEC 16 / END 0**. Play **C5, G5, E5, D5** at one beat per note.
+
+**Where it fits.** The short modulation burst sounds like a strike, but the body keeps a stable pitch. Use it as a melody over a kit with shorter tails.
+
+[Try the full comparison in 241](#241--give-a-struck-electric-key-sound-a-stable-tail) · [Go to the final build](#write-a-melodic-section-entirely-with-drum-voices)
+
 **Machine and firmware** Digitone II FM Drum, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Check tuning after the sweep has settled.
 
 Compare against the same MIDI notes on an unmodulated sine. Extend both gate and body DEC when measuring a tail, then restore the intended settings.
@@ -103,6 +111,12 @@ Use repeated pitched hits to build a nearly continuous bed. Adjust the spacing a
 **Experiment.** Raise A MOD on one lane and repeat. If the bed starts to sound like foreground strikes, reduce A MOD or lengthen the repeat spacing and compare.
 
 **Apply.** Bring this pitched bed in under a short, clearly articulated melody. Fade one voice as the melody moves into its register.
+
+## Write a melodic section entirely with drum voices
+
+Use **242** for the bass and **243** or **245** for a four-note reply. In the first bar, let the bass and melody play with short gaps. In the second, lengthen one tail and compare its settled pitch to a clean sine.
+
+Add a chord from **247** and a quiet background from **248** in later bars. Try a filter accent on one lead note or let a single percussion tail sing. Keep the bass, lead and bed easy to follow when all three overlap.
 
 ### Check your result
 

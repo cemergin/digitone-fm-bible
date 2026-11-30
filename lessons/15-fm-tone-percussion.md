@@ -2,6 +2,14 @@
 
 Turn FM Tone into a percussion kit. Separate the pitched body, hard onset and metallic ring, then compare how FM Tone and FM Drum handle one rhythmic role. Finish with three sounds you can tell apart in a groove.
 
+## Make a pitched electronic tom
+
+Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). Set **RATIO A** near **1.41**, **SYN 2 · A ATK 0 / DEC 15 / END 0 / LEV 30**, and **ATRG ON**. Use **AMP ATK 2 / DEC 45 / SUS 0**. Tap **A3**, then **E4**.
+
+**Where it fits.** The modulation makes the first part of the hit rougher. The cleaner tail lets you tune the tom and play a two-note fill.
+
+[Try the full comparison in 114](#114--make-a-pitched-tom-from-an-envelope) · [Go to the final build](#build-a-three-voice-fm-tone-kit)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [113, FM Tone kick](ii-instruments-pilot.md#113--fm-tone-kick) and keep the [FM Drum kick](iv-fm-drum-pilot.md#201--deep-sub-kick) for comparison.
 
 Unless specified, restore the [dry starting patch](01-fm-fundamentals.md#shared-starting-patch) and use AMP ADSR with a fast attack, sustain 0 and a gate longer than the intended hit. Match playback levels when comparing attacks.
@@ -103,6 +111,12 @@ Give three FM Tone drum voices different jobs in one pattern. Check that you can
 **Experiment.** Record a dry loop, then shorten one tail that masks the next hit. Make a separate comparison with one FM Drum replacement at matched level.
 
 **Apply.** Write four bars with a fill and one exposed drum hit for each of the three voices. Capture a dry recording.
+
+## Build a three-voice FM Tone kit
+
+Make a low body from **113**, a metallic short hit from **115**, and a snare-like strike from **116** or **117**. Put them on separate tracks. On a 16-step pattern place the kick at **1 and 9**, the strike at **5 and 13**, and the short hit at **3, 7, 11 and 15**.
+
+Pitch the last hit as a fill or add the second ringing tone from **118**. Substitute one FM Drum version on the same steps and compare how each machine controls the attack and body. Save the kit whose three roles survive at similar levels.
 
 ### Check your result
 

@@ -2,6 +2,14 @@
 
 Use FDBK and HARM to give a plain FM Tone note a different edge. Compare roughness, loudness and the first instant of the note so you can choose a repeatable attack. Turn three versions of the patch into an eight-bar hook.
 
+## Make a gritty synth stab
+
+Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). On **SYN 1**, set **RATIO B 1.00 / 2.00** and **MIX +63**. On **SYN 2**, set **B LEV 70**. Play **A4** twice with **SYN 1 · FDBK 0** and twice at **24**. Keep the notes short.
+
+**Where it fits.** In ALGO 2, B2 feeds back into itself and modulates B1 at Y. The higher setting gives the stab a rougher front. Use it for the last hit in a synth hook.
+
+[Try the full comparison in 009](#009--feedback-as-a-waveform-control) · [Go to the final build](#build-an-eight-bar-hook-from-three-attacks)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start from the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch).
 
 ## 009 — Feedback as a waveform control
@@ -135,6 +143,12 @@ Keep pitch and AMP as consistent as possible. Use the negative side of HARM only
 **Experiment.** Hold the same note through all three versions. Repeat at the MIDI note an octave higher and pick the cleanest register for each. If two versions sound too similar, change the decay on one and leave the other controls fixed.
 
 **Apply.** Write an eight-bar hook with the same notes in bars 1–2 and 7–8. In the middle four bars, introduce the three colors one at a time. Return to the original clean version at the end.
+
+## Build an eight-bar hook from three attacks
+
+Save three takes of the same **A3–C4–E4** motif. Keep two takes at Y in ALGO 2 with the B pair set up. Use **FDBK 0** for one and **24** for the next. Use X for the third, turn **FDBK 0**, and start with **HARM −5**. Match playback level so each change is recognizable by tone.
+
+Use the clean take in bars **1–2**, the feedback take for replies in **3–4**, and the reshaped carrier in **5–6**. On a spare copy compare the feedback attack with overdrive, then shorten the modulation envelope or change **PHRT** on a repeated accent. Return to the clean patch in **7–8**.
 
 ### Check your result
 

@@ -2,6 +2,14 @@
 
 Use position, level, filtering and reverb to suggest a sound approaching, passing or leaving. Give a recurring sound an identity the listener can recognize as its distance changes. Score an entrance, a transition and an exit.
 
+## Make a sound pass across the scene
+
+Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) with **A RATIO 2.00 / A LEV 27**. Play four equal **A3** notes. On **AMP**, lock **PAN −35, −12, +12, +35** across the four trigs.
+
+**Where it fits.** The same sound moves left to right without a new melody. Use the dry version for an object passing by and add the distance cues in the full exercise when you want it to approach and recede.
+
+[Try the full comparison in 169](#169--a-sound-passes-through-the-scene) · [Go to the final build](#score-a-recurring-object-through-three-positions)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start dry using [the Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch). Use stereo monitors or headphones for the position comparison.
 
 ## 169 — A sound passes through the scene
@@ -121,6 +129,12 @@ Build a cue with an identifiable entrance, a shift in perspective and a clear ex
 **Experiment.** Render a second take with the middle atmosphere muted and the movement cue unchanged. Ask a listener to mark the nearest point and the end of the action in each pass.
 
 **Apply.** Export the 36-second cue and document the three dramatic events, source references and exact trigs or timing edits. Include mono playback in the comparison.
+
+## Score a recurring object through three positions
+
+Write three scenes for one sound. First announce it off screen with a recognizable rhythm. Then move it across the stereo field and change level or reverb for distance. Finally bring back the motif in a processed form and let it recede.
+
+Add one impact or a brief particle trail at the transition. Compare a pan-only pass with your full version and use timing to make the cue lead or follow the action. Make sure the sound is recognizable after processing.
 
 ### Check your result
 

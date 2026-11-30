@@ -2,6 +2,14 @@
 
 Keep a steady pulse while other events repeat on different cycles, happen by chance or arrive on a manual cue. Listen for the points where the layers meet again. Record two passes and identify what stays fixed and what changes.
 
+## Make a bass phrase that changes its answer
+
+Load the [clean-tail bass](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail). On a 16-step pattern, place **A3** on **1**, **C4** on **7**, and **E4** on **12**. In **TRIG 1**, hold each trig and set **PROB 100%, 35%, 65%** respectively. Loop it for eight passes.
+
+**Where it fits.** The first note gives the listener a reliable downbeat while the replies come and go. Use the same trick on a mallet or hat part when you want variation without losing the pulse.
+
+[Try the full comparison in 177](#177--give-chance-a-fixed-anchor) · [Go to the final build](#make-two-takes-of-a-groove-that-can-vary-on-its-own)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Use the [browser rhythm lab](../labs.html) to sketch event spacing, then program the hardware.
 
 Work at 96 BPM unless stated. A cycle in the following exercises starts when the sequencer begins at step 1. [Elektron manual, pattern timing and trig conditions](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
@@ -105,6 +113,12 @@ Record two runs of the same generative pattern. List the events that recur relia
 **Experiment.** Repeat from the same stopped state. Verify scheduled events against your table, then note the optional events you actually heard in both takes.
 
 **Apply.** Mark the moment when you would transition to a new section in each take. Arrange the performance so that the transition still works if every optional event is absent.
+
+## Make two takes of a groove that can vary on its own
+
+Start with a reliable **A3** downbeat and two alternating replies. Give a second track a different length and count when the two first steps meet. Add a probable hit, then use a condition or a manual fill for a different kind of variation.
+
+On one layer vary color while keeping its trigs fixed. Place one hit slightly off the grid only if the change has a musical job. Record two passes, mark the point you can find in both and identify what changed between them.
 
 ### Check your result
 

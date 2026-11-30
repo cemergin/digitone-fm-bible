@@ -2,6 +2,14 @@
 
 Build electric keys with a brief tine strike, a softer body and a velocity response you can play. Listen for when a harder hit gets louder, brighter or both. Use that contrast in a chord-and-answer sketch.
 
+## Make an electric-piano answer
+
+Start with the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 1 · A RATIO 2.00**, **SYN 2 · A ATK 0 / DEC 22 / END 4 / LEV 49** and **SYN 3 · ATRG ON**. Set **AMP ATK 2 / DEC 53 / SUS 44 / REL 25**. Hold **C5**, then play **E5–G5** briefly.
+
+**Where it fits.** The bright tine strike falls away while AMP leaves a softer body. Use the held note or chord as backing and the shorter pair as a reply. Save the patch before experimenting with velocity.
+
+[Try the full comparison in 066](#066--separate-a-tine-attack-from-the-held-body) · [Go to the final build](#build-electric-keys-that-respond-to-how-you-play)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. For [065, Electric piano](ii-instruments-pilot.md#065--electric-piano), build the pilot patch and save a dry copy.
 
 The remaining exercises start from that copy unless specified. Use ALGO 2 at X, middle-register input, and an open filter for the first pass. Enter numbers on the instrument display.
@@ -114,6 +122,12 @@ Use one patch for both a soft chord and a brighter reply. The two roles should b
 **Experiment.** Record one pass with velocity-to-volume and one with velocity-to-A-LEV on the answer. Keep the notes and gates fixed. Ask which performance makes the answer easier to follow without increasing level first.
 
 **Apply.** Arrange eight bars with one rest before the response, a single octave attack from 070, and a clear final release. Capture both a dry mix and an exposed pair of notes.
+
+## Build electric keys that respond to how you play
+
+At **90 BPM**, hold **C4–G4–E5** and answer with short **D5–F5** notes. Give the chords the soft body from **066** and use **067** to compare velocity-to-volume and velocity-to-brightness on two takes. Add the **070** octave layer to one short accent.
+
+Try shorter **A DEC** for the reply and check the top notes using the scaling from **071**. Leave a gap after the strongest strike so you can hear if the tine decays before the next chord comes in.
 
 ### Check your result
 

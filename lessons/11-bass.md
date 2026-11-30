@@ -2,6 +2,14 @@
 
 Keep a bass note clear while giving its attack enough edge to cut through a pattern. Compare a hollow accent, a harder upper layer and a longer tail against a kick. Record three basslines with different attacks and hear how each one sits in the groove.
 
+## Make a dance bass with a clean tail
+
+Use the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 2 · A ATK 0 / DEC 16 / END 0 / LEV 48** and **SYN 3 · ATRG ON**. With **RATIO C and A both 1.00**, play alternating **C3** and **G3** quarter notes.
+
+**Where it fits.** The A envelope makes the attack bright, then leaves the low pitch clear. Try the same pattern with **A DEC 28** and keep the shorter version if the kick needs more space.
+
+[Try the full comparison in 082](#082--preserve-a-fundamental-in-a-busy-pattern) · [Go to the final build](#build-three-bass-attacks-around-one-kick)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Work through [081, FM bass with a clean tail](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tail) first.
 
 Save a dry preset with ALGO 2 at X, C 1.00, B LEV 0 and an open filter. Unless stated, use C3, fixed velocity, and AMP ADSR with a fast attack, full sustain and short release. These studies reproduce audible roles using original patches.
@@ -97,6 +105,12 @@ Sequence three kinds of bass attack against the same pulse. Keep the musical phr
 **Experiment.** Level-match, then replay all three with the same kick and chord parts. Keep the low tail clear and decide whether a slower attack suits any of the step positions.
 
 **Apply.** Build an eight-bar arrangement with three distinct bass attacks and a return to the clean first sound. Document the preset or parameter lock used at every change.
+
+## Build three bass attacks around one kick
+
+Use the kick from **087** and one bass phrase on **C3, G3 and A♯3**. Save copies with the clean tail from **082**, the hollow accent from **083**, and the X/Y blend from **084**. Use the same notes and gate lengths for the first pass.
+
+Add one real slide and one brightness accent in separate spots. Shorten one bass gate near the kick and check the pattern at low volume. End with the attack that gives the clearest pulse on a small speaker.
 
 ### Check your result
 

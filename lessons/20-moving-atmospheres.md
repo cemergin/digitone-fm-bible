@@ -2,6 +2,14 @@
 
 Keep one sound in place while other layers change in brightness, loudness and stereo position. Listen for which cues suggest distance and which survive in mono. Arrange a foreground event against a slowly moving background.
 
+## Make a moving pad around a steady center
+
+Load the [moving atmosphere from 153](iii-experimental-pilot.md#153--an-atmosphere-with-independent-motion) and hold **C5**. On a second track, hold a clean **C4** from the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) with **AMP ATK 30** and the pan centered.
+
+**Where it fits.** Use the centered sine to keep the pitch grounded as the haze moves. Lower the moving track until you can hum the low note throughout. This makes a backing bed that leaves a stable center for a lead.
+
+[Try the full comparison in 154](#154--keep-a-fixed-point-in-a-moving-bed) · [Go to the final build](#make-a-moving-background-that-gives-up-the-foreground)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Build the [atmosphere pilot, 153](iii-experimental-pilot.md#153--an-atmosphere-with-independent-motion) before starting.
 
 Begin in stereo, then check the most important scene cues in mono. Chowning’s spatial research treats direction and distance as distinct variables. [AES paper](https://aes.org/publications/elibrary/elibrary-page/?id=2220)
@@ -95,6 +103,12 @@ Move the listener’s attention from a foreground sound to the background and ba
 **Experiment.** Make another pass with the order of the two foreground treatments reversed. Level match each initial strike where possible and ask which event felt farther away.
 
 **Apply.** Record the arrangement and a mono fold-down. Identify one transition carried by lateral position and one heard in both versions.
+
+## Make a moving background that gives up the foreground
+
+Start with a centered low note and a brighter moving pad. Put a cutoff LFO on one layer and pan or level movement on another. After four bars, interrupt the upper layer briefly, then send the next bright hit into delay.
+
+Bring one foreground sound near by changing level or reverb before widening it. Record stereo and mono passes. An entrance and a distance change should still be audible when folded to mono, even if the width is gone.
 
 ### Check your result
 

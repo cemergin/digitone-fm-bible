@@ -2,6 +2,14 @@
 
 Hear the difference between transposing the whole note and changing one operator’s ratio. Use fine offsets and key tracking to keep a patch clear at low and high pitches, then arrange a phrase that uses both registers.
 
+## Make a bass and lead from one patch
+
+Start with the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set **RATIO C 1.00 / A 2.00** on **SYN 1** and **A LEV 32** on **SYN 2**. Play **A3–C4** as a bass answer, then **A4–C5**. Repeat the lower answer with **RATIO A 4.00**.
+
+**Where it fits.** The octave change moves the whole patch up, so it can serve as a lead. Changing A alone gives you a different bass color without moving the carrier’s pitch.
+
+[Try the full comparison in 033](#033--transpose-the-note-or-change-the-ratio) · [Go to the final build](#build-a-bass-patch-that-can-take-a-lead-break)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Reset to the [Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch) before each exercise.
 
 Use A440 and follow the [Digitone II note names](../reference/digitone-ii.md#note-names-in-this-guide). Include MIDI numbers if you share notes with another instrument.
@@ -125,6 +133,12 @@ Make a map of the settings that keep your patch playable in two registers. Test 
 If the treble answer still needs a different role, use a documented parameter lock at the first phrase boundary rather than changing all its notes.
 
 **Apply.** Combine the bass and treble phrase in eight bars. Leave two unaccompanied beats where the listener can hear the exact transition between registers.
+
+## Build a bass patch that can take a lead break
+
+Use one FM Tone patch for **C3–G3–A♯3**, then play the same contour two octaves higher. Compare integer ratios and one small SYN 4 offset. Add **DTUN** only if motion helps and choose a key-tracking amount that leaves the high notes clear.
+
+Record the upper answer at matched velocity, then play one intentionally stronger note using a separate velocity assignment. Compare a copy that uses filter tracking to soften the high end. Keep the version whose pitch remains legible and whose bright accent is still intentional.
 
 ### Check your result
 

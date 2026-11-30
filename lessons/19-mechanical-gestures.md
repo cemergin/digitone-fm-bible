@@ -2,6 +2,14 @@
 
 Make a motor gather speed, a latch close and a servo settle into position. Use rhythm and pitch to suggest each action, then listen for when a timing change makes the same sound feel like a different movement. Combine three related timbres into a machine cycle.
 
+## Make a motor accelerate into a cue
+
+Start with the [mechanical gesture from 145](iii-experimental-pilot.md#145--a-mechanical-gesture). Play **C4** with **RATIO A 2.00 / A LEV 44**. Keep a shallow triangle LFO on **SYN 4 · A ratio offset** in **TRIG** mode at **MULT ×4**. Compare **SPD 12** and **36**.
+
+**Where it fits.** The pulse speeds up but the note stays in place. Put the faster version just before a transition to suggest a machine getting up to speed.
+
+[Try the full comparison in 146](#146--accelerate-a-pulse-while-holding-pitch) · [Go to the final build](#make-a-machine-start-move-misfire-and-stop)
+
 **Machine and firmware** Digitone II FM Tone, OS 1.12. **Recipe status** Awaiting hardware testing. Start with [the Chapter 1 patch](01-fm-fundamentals.md#shared-starting-patch), then complete [145, A mechanical gesture](iii-experimental-pilot.md#145--a-mechanical-gesture).
 
 Sketch what moves, what clicks into place and what keeps ringing. [Ben Burtt interview on designing sound for *WALL·E*](https://editorial.rottentomatoes.com/article/exclusive-ben-burtts-walle-sound-masterclass/)
@@ -95,6 +103,12 @@ Combine a start, a sustained action and a stop into one machine cycle. Leave gap
 **Experiment.** Keep the overall timing and swap the latch and servo. Ask whether the implied action still has a clear beginning and end. Preserve both versions and note which timing cues changed.
 
 **Apply.** Make a second cycle with one misfire from 149 and an altered reaction from 151. Use reverb only where it helps identify which actions share a space.
+
+## Make a machine start, move, misfire and stop
+
+Begin with the latch from **147**. Bring in the motor from **145–146** slowly and raise its LFO speed over three hits. Add the servo overshoot from **148** just after the motor is established, then place a single misfire between two regular actions.
+
+Give the motor one room treatment and the latch a drier attack. Use a short expressive rise or fall from **151** as a reply. End by cutting the motion and letting the tail settle. Change a timing gap if two supposed stages sound like one.
 
 ### Check your result
 
