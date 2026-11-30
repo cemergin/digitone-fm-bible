@@ -17,7 +17,12 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). S
 | 1, 11 | A3 | 1/8 |
 | 7, 14 | E4 | 1/8 |
 
-**While it loops.** Shorten A DEC to reveal the pitch earlier in each hit. The last two notes should still read as a two-tone tom fill.
+**Try it.** Will a shorter A DEC make the tom easier to tune by ear? Compare 15 and 8 with fixed AMP settings and hum the last two notes.
+
+<details>
+<summary>What to listen for</summary>
+<p>At 8, the rough edge should fade sooner so the two pitches are easier to follow. If both hits already sound clean, restore 15 and listen to the first instant of the higher hit.</p>
+</details>
 
 [Try the full comparison in 114](#114--make-a-pitched-tom-from-an-envelope) · [Go to the final build](#build-a-three-voice-fm-tone-kit)
 
@@ -134,5 +139,7 @@ Pitch the last hit as a fill or add the second ringing tone from **118**. Substi
 **At the instrument.** Mute the body or strike layer in turn and listen for the role that disappears. Recombine them at similar playback level to check that the difference was audible on its own.
 
 **In the music.** Play all three sounds in a groove. Leave one gap in which the shortest or quietest sound can be heard clearly.
+
+**Try it in a new part.** Put a two-note tom fill before a kick. Shorten the second tom’s tail if it covers the return of the kick.
 
 **Chapter assignment.** Deliver the FM Tone kit and a matched comparison with one FM Drum version. Record the machines, algorithm, note, body and attack settings, and name one behavior that was easier to control on each machine.

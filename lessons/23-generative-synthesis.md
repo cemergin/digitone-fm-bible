@@ -18,7 +18,12 @@ Load the [clean-tail bass](ii-instruments-pilot.md#081--fm-bass-with-a-clean-tai
 | 7 | C4 | 1/8 |
 | 12 | E4 | 1/8 |
 
-**While it loops.** Use the three PROB settings in the opening recipe. Leave the loop running for eight passes. Hear which parts change and whether you can still tap the downbeat.
+**Try it.** Which events can you count on in eight passes? Use the three PROB settings in the recipe, then tap step 1 and count passes where each reply occurs.
+
+<details>
+<summary>What to listen for</summary>
+<p>The A3 should return every pass. The two replies can appear or drop out. Eight passes can show variation, though the counts need more time to approximate the programmed percentages.</p>
+</details>
 
 [Try the full comparison in 177](#177--give-chance-a-fixed-anchor) · [Go to the final build](#make-two-takes-of-a-groove-that-can-vary-on-its-own)
 
@@ -137,5 +142,7 @@ On one layer vary color while keeping its trigs fixed. Place one hit slightly of
 **At the instrument.** Restart and count the cycles until your two anchors meet again. If the point changes from take to take, check which conditions are deterministic and which use chance.
 
 **In the music.** Compare two performances by ear. There should be one predictable point you can identify in both and one reply that differs.
+
+**Try it in a new part.** Use the same idea on a hat or mallet track. Give one entrance a dependable trig and check twice that you can find the beat when the replies change.
 
 **Chapter assignment.** Deliver two recordings and the settings table. Identify the fixed anchor, cycle realignment, optional event and manual cue.

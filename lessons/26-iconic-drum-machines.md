@@ -16,7 +16,12 @@ Start from the [FM Drum patch](iv-fm-drum-pilot.md#shared-starting-patch). Set *
 | --- | --- | --- |
 | 1, 5, 9, 13 | C3 | 1/16 |
 
-**While it loops.** Switch TLEV between 0 and 24. The front should become easier to place against the beat while the kick still has weight.
+**Try it.** Will turning up TLEV add a sharper leading edge or make the low body last longer? Compare TLEV 0 and 24 at similar playback levels.
+
+<details>
+<summary>What to listen for</summary>
+<p>At 24 the kick should speak sooner against the pulse while the body decay remains set to 34. Check TRAN and TLEV if the attacks sound the same.</p>
+</details>
 
 [Try the full comparison in 202](#202--give-a-short-kick-a-hard-leading-edge) · [Go to the final build](#build-a-full-electronic-kit-around-one-short-groove)
 
@@ -115,5 +120,7 @@ Add the cowbell as a reply, use the tom pitches in a fill and put the clap on on
 **At the instrument.** Solo the kick and snare to check their tails, then add the hats. If the backbeat gets lost, reduce the hat’s ring or noise before changing the snare.
 
 **In the music.** Play the eight sounds in one pattern. Leave at least one place where the listener can hear a supporting voice without the kick or snare on top.
+
+**Try it in a new part.** Add the short kick to a busy hat pattern. Lower TLEV if the kick’s click starts to compete with the hats.
 
 **Chapter assignment.** Build an eight-sound kit using 201–208 and play one eight-bar pattern. Export two bars of the kit with one voice at a time. Name the reference voices, note where you made an original adaptation, and record the selected carrier waveform or TRAN where used.

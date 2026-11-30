@@ -17,7 +17,12 @@ Load the [glass strike from 137](iii-experimental-pilot.md#137--glass-strike-and
 | 1, 17 | C6 | 1/4 |
 | 11, 27 | G5 | 1/4 |
 
-**While it loops.** Compare AMP DEC 50 and 20. The second pass should sound damped, with a similar strike and a shorter ring.
+**Try it.** Will damping change the beginning of the strike or the part after it? Compare AMP DEC 50 and 20, leaving SYN alone.
+
+<details>
+<summary>What to listen for</summary>
+<p>The initial glass strike should stay recognizable while the ring ends sooner. If both cuts sound alike, listen to the lowest note with more space after it.</p>
+</details>
 
 [Try the full comparison in 138](#138--dampen-the-glass-after-the-strike) · [Go to the final build](#make-a-short-scene-from-three-different-materials)
 
@@ -122,5 +127,7 @@ Repeat one strike with a different tail, as in **143**, and decide whether it st
 **At the instrument.** Record two versions of the same strike with different rings. Describe the suggested material from the sound alone. If both versions suggest the same thing, change the decay before adding another layer.
 
 **In the music.** Arrange the gestures with enough room for their contrasting tails. Check whether the change of material still reads without a label.
+
+**Try it in a new part.** Use the damped hit where a second sound enters soon after and the open hit where there is room to ring. Swap their positions to hear which placement reads better.
 
 **Chapter assignment.** Deliver three isolated material gestures and the scene. Log the controls for strike strength, decay and resonance, plus the most important cue from your listening comparison.

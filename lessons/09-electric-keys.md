@@ -18,7 +18,12 @@ Start with the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set
 | 11 | E5 | 1/8 |
 | 14 | G5 | 1/8 |
 
-**While it loops.** Adjust A DEC first. Listen for a crisp tine attack at the start of C5 and a softer body before the two short reply notes.
+**Try it.** Which part of the long C5 will change when you raise A DEC from 22 to 34? Keep AMP and velocity fixed. Compare the first part of C5 before listening to the reply.
+
+<details>
+<summary>What to listen for</summary>
+<p>The tine edge should linger longer at 34 while the body remains. If the longer edge masks the answer, move A DEC back toward 22.</p>
+</details>
 
 [Try the full comparison in 066](#066--separate-a-tine-attack-from-the-held-body) · [Go to the final build](#build-electric-keys-that-respond-to-how-you-play)
 
@@ -146,5 +151,7 @@ Try shorter **A DEC** for the reply and check the top notes using the scaling fr
 **At the instrument.** Play one pitch softly and firmly, then compare the tails. If you are judging velocity-to-color, match the playback levels before deciding whether the stronger hit also got brighter.
 
 **In the music.** Keep a chord low enough to support a short answer. The answer should come forward from its attack or register even when you leave the track levels alone.
+
+**Try it in a new part.** Play the same patch in a lower chord and a higher answer. Choose which one needs the longer tine edge and shorten the other if the two compete.
 
 **Chapter assignment.** Deliver the chord-and-answer sketch with two velocity passes. List the roles of SYN A DEC, AMP decay, velocity assignment and key scaling, and identify one register where a small change made the part easier to play.

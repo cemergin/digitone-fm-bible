@@ -17,7 +17,12 @@ Use the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set **SYN 
 | 1, 9 | C3 | 1/8 |
 | 5, 13 | G3 | 1/8 |
 
-**While it loops.** Switch A DEC between 16 and 28. Choose the shorter edge if the low part takes too long to settle between hits.
+**Try it.** Will the low pitch settle before the next hit? Compare A DEC 16 and 28 with identical note lengths. Hum the settled part after each attack.
+
+<details>
+<summary>What to listen for</summary>
+<p>The brighter front lasts longer at 28. Use the shorter setting if it makes the low notes easier to follow. Add a kick after you can hear the difference on the bass alone.</p>
+</details>
 
 Optional listening. DJ Pierre and Phuture’s “Acid Tracks” shows how much motion a knob performance can bring to a repeating bass line. Listen for the shifting edge over the steady pulse. The exercise above uses an original FM phrase. [Afro Acid release](https://afroacid.bandcamp.com/track/phuture-acid-tracks)
 
@@ -147,5 +152,7 @@ Add one real slide and one brightness accent in separate spots. Shorten one bass
 **At the instrument.** Listen to the kick and bass together and tap the kick pulse. If the two attacks merge, shorten a low tail before increasing the kick or bass level.
 
 **In the music.** Use the same bass notes with two attack shapes. Keep the shape that supports the groove while making any planned accents stand out.
+
+**Try it in a new part.** Use the shorter edge under a busy beat. Then give the last bass hit the longer edge and hear whether it still lands as an accent in that mix.
 
 **Chapter assignment.** Submit three short loops at the same tempo and one combined arrangement. Give each bass the same starting note, isolated reference take and patch settings. Explain where the modulation attack, Amp gate or slide made the biggest audible difference.

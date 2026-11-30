@@ -16,7 +16,12 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). 
 | --- | --- | --- |
 | 1, 5, 9, 13 | A3 | 1/8 |
 
-**While it loops.** Keep the A LEV 49 lock on trig 9. Move the unlocked A LEV a little at track level. Hear whether beat three still has enough bite to stand out.
+**Try it.** Which hit will keep its bite as you lower the track’s A LEV? Leave the A LEV 49 lock on trig 9 and turn A LEV down with no trig held.
+
+<details>
+<summary>What to listen for</summary>
+<p>Trig 9 should keep its programmed value. If all hits move together, enter grid recording and check the lock on trig 9.</p>
+</details>
 
 [Try the full comparison in 049](#049--give-one-step-its-own-brightness) · [Go to the final build](#perform-a-pattern-with-programmed-and-live-accents)
 
@@ -149,5 +154,7 @@ Record an eight-bar take with one hand-performed knob move. Switch patterns whil
 **At the instrument.** Stop and restart the pattern. The locked accent should repeat in the same place. A hand movement should only recur if you perform or record it again. If a lock is missing, hold that trig and check the stored value.
 
 **In the music.** Play a take with one planned live move. Keep the fixed pulse easy to follow while the live accent marks the phrase.
+
+**Try it in a new part.** Move the lock to a step between beats and make one hand-played change on a later pass. On replay, listen for the programmed accent to return in the same place.
 
 **Chapter assignment.** Submit the two takes and a marked step grid. Identify the parameters stored on the pattern, the preset assigned to a single step and the control that was changed by hand.

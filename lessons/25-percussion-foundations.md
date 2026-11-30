@@ -16,7 +16,12 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Se
 | --- | --- | --- |
 | 1, 9 | C3 | 1/16 |
 
-**While it loops.** Move SDEP from 18 to 0. Hum the pitch left behind by the sweep, then bring back just enough sweep to make the attack speak.
+**Try it.** Can you hear the same settled note with and without a sweep? Change SDEP 18 to 0 and back. Leave the note and body DEC fixed.
+
+<details>
+<summary>What to listen for</summary>
+<p>The attack should curve into the pitch with SDEP 18. At 0 the pitched body is easier to identify. If the pitch is still hard to hear, temporarily lengthen body DEC.</p>
+</details>
 
 [Try the full comparison in 193](#193--tune-a-sine-kick-by-its-tail) · [Go to the final build](#make-a-three-sound-kit-from-fm-drums-building-blocks)
 
@@ -154,5 +159,7 @@ In four bars, keep phase and noise resets consistent in the first two. Change on
 **At the instrument.** Solo the pitched body, noise and transient. Name what disappears when you turn off each part. If the click masks the body, lower TLEV and compare again.
 
 **In the music.** Play the three sounds in four bars. A dark body, a noise-led hit and a short transient-led hit should remain distinguishable at similar playback levels.
+
+**Try it in a new part.** Tune the kick against a bass note that it will share in a groove. Restore enough sweep to hear the kick’s onset and check that the two tails still agree.
 
 **Chapter assignment.** Build a short three-voice kit with a pitched body, a noise-dominant sound and a transient-led hit. Submit a four-bar pattern and exposed takes of each branch. Include the reset settings and one clear comparison at matched playback level.

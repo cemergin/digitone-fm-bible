@@ -17,7 +17,12 @@ Copy the [short kick from 202](26-iconic-drum-machines.md#202--give-a-short-kick
 | Dry | 1, 5, 9 | C3 | 1/16 |
 | Folded | 15 | C3 | 1/16 |
 
-**While it loops.** Copy the kick to a second track for step 15. Keep the first copy at FOLD 0. Raise FOLD on the second until the last hit feels like an accent at a similar volume.
+**Try it.** Can the last kick stand out at the same volume? On the copy at step 15, raise FOLD while the other kicks stay at FOLD 0. Bring the two versions to a similar listening level.
+
+<details>
+<summary>What to listen for</summary>
+<p>The last hit should develop a rougher body while remaining part of the same groove. Reduce FOLD if the low pitch becomes difficult to follow.</p>
+</details>
 
 [Try the full comparison in 209](#209--add-a-rough-edge-to-an-industrial-kick) · [Go to the final build](#make-an-eight-bar-groove-with-a-rough-edge-at-the-end)
 
@@ -136,5 +141,7 @@ Bring in the metallic snare or digital cymbal toward the end. Compare the full t
 **At the instrument.** Compare the processed hit and its dry version at similar loudness. Identify the part of its onset or tail that changed. Save a dry copy before adjusting a second effect.
 
 **In the music.** Keep the same groove in both passes. If the treated hit no longer marks its intended position, shorten the effect tail or make room on the next step.
+
+**Try it in a new part.** Move the folded kick to the start of the next phrase. Compare the two placements and choose where the rough hit best tells you a section changed.
 
 **Chapter assignment.** Record an eight-bar groove around one treated hit and a matched version with that treatment bypassed. Provide the dry patch settings, control values and routing that distinguish them.

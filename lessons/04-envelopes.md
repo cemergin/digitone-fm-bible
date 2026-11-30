@@ -16,7 +16,14 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). S
 | --- | --- | --- |
 | 1, 17 | A4 | 1/2 |
 
-**While it loops.** Compare ADEL 0 and 28 on successive passes. Aim to hear the body first and the bright edge arrive during the held note.
+**Try it.** Will ADEL move the start of the whole sound or the moment it brightens? Compare 0 and 28 on the same held notes. Keep the AMP settings fixed.
+
+<details>
+<summary>What to listen for</summary>
+<p>At 28 the quieter body should arrive first and brightness should follow. If they still seem simultaneous, lengthen the gate and listen to the middle of the note.</p>
+</details>
+
+**In the browser.** Choose **Bright attack**, keep the **Modulation index** fixed, and switch **Index envelope** between **Fast decay** and **Steady** with the tone playing. Listen for whether the brightness recedes after each attack or stays present. The spectrum shows the selected onset index, so use your ears and the live waveform to follow what happens after the attack. [FM exploration lab](../demos/fm-listening-lab.html)
 
 [Try the full comparison in 025](#025--separate-the-onset-of-sound-from-the-onset-of-brightness) · [Go to the final build](#build-a-groove-whose-accents-arrive-inside-notes)
 
@@ -179,5 +186,7 @@ Add a short second carrier layer using **029** or **070** for the final reply. T
 **At the instrument.** Hold one note for two seconds. Mark when it becomes audible, when it brightens and what continues after release. If you cannot hear a late event, lengthen the gate before changing its depth.
 
 **In the music.** Keep all trigs where they are and replay your pattern. A listener should be able to point to an accent that moved or became clearer solely because you changed its envelope.
+
+**Try it in a new part.** Keep an accompaniment pattern fixed and delay the brightness on just one accent. Listen for whether that accent lands later even though its trig stayed put.
 
 **Chapter assignment.** Submit a dry take and a short timeline showing note-on, note-off and the most audible envelope changes. Identify which shifts come from the operator envelopes and which come from AMP.

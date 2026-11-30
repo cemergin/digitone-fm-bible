@@ -17,7 +17,14 @@ Start with the [shared FM Tone patch](#shared-starting-patch). On **SYN 1**, set
 | 1, 7 | A3 | 1/8 |
 | 11 | C4 | 1/8 |
 
-**While it loops.** Raise A LEV from 25 to 40. Listen for more bite on each entrance and a rounder sound left behind after it.
+**Try it.** Will the bass change pitch or just get brighter? Keep the notes fixed and alternate A LEV 25 and 40 over two passes. Hum the low note before checking.
+
+<details>
+<summary>What to listen for</summary>
+<p>At 40 the attack should have more bite. The tail should settle on the same note. If the pitch really jumps, check that you turned A LEV rather than RATIO C.</p>
+</details>
+
+**In the browser.** Choose **Equal ratios** and press **Play tone**. Take **Modulation index** from 0 to 1.20 with playback running. Listen for the extra edge, then look for new lines beside the original 220 Hz line in **Predicted partial amplitudes**. [FM exploration lab](../demos/fm-listening-lab.html)
 
 [Try the full comparison in 003](#003--hear-what-the-ratio-changes) · [Go to the final build](#build-a-bassline-with-three-kinds-of-movement)
 
@@ -228,6 +235,8 @@ In bar 4, try a brief near-**1.41** A ratio or a Y reply after setting up the B 
 **At the instrument.** Replay the octave version and the brighter version at the same listening level. Hum the low pitch through both. If both changes sound like a pitch jump, return A LEV to 0 for your carrier comparison.
 
 **In the music.** Play the bass and answer together. The octave accent should be audible, and the later brightening should still have a place to emerge. Shorten a competing note before raising either track.
+
+**Try it in a new part.** Move the brighter attack to the last note of a different bassline. Listen for whether it still reads as an accent when that note has a different pitch.
 
 **Chapter assignment.** Render the bassline from 001 and the phrase from 004 together. Preserve enough space to hear the bass octave and the phrase's long attack.
 

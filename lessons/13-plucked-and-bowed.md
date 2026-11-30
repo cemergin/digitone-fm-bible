@@ -23,7 +23,12 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). 
 | 13 | F4 | 1/8 |
 | 15 | G4 | 1/8 |
 
-**While it loops.** Compare A DEC 17 and 30. Keep the pick clear on the two neighboring notes at the start. For a bowed pass, follow the final build and lengthen the gates to 1/4 at 1/2X.
+**Try it.** What lingers when you change A DEC from 17 to 30? Leave AMP DEC fixed. Replay the same folk phrase and listen just after the pick.
+
+<details>
+<summary>What to listen for</summary>
+<p>The pick color should fade faster at 17. At 30 it can linger into the pitched tail. For a bowed pass, follow the final build and use longer gates, such as 1/4 LEN at 1/2X.</p>
+</details>
 
 The notes come from the opening of the traditional “Kâtibim” (“Üsküdar’a Gideriken”), with even timing for this exercise. The written B♭ appears as A♯ on the Digitone. [School score](https://atasehirpirireisoo.meb.k12.tr/meb_iys_dosyalar/34/34/727392/dosyalar/2016_01/15055532_katibim.pdf)
 
@@ -150,5 +155,7 @@ Play the bowed take with one overlap and one separated entry. Use the staggered 
 **At the instrument.** Play the pluck and bow on the same pitch at the same level. You should hear a brief bright start in one and a growing tone in the other.
 
 **In the music.** Alternate the two articulations using the same four notes. If the phrase feels crowded, shorten the pluck’s tail or move its entrance away from the swelling note.
+
+**Try it in a new part.** Give the first half of a new phrase a pick and the last note a bow. Check whether the change in articulation is clear with both tracks at a similar level.
 
 **Chapter assignment.** Deliver the same four-note phrase as a pluck and a swell, plus an arrangement that uses both. Annotate the attack, decay, sustain and motion controls that distinguish them.

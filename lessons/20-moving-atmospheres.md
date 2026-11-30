@@ -19,7 +19,12 @@ Load the [moving atmosphere from 153](iii-experimental-pilot.md#153--an-atmosphe
 | Center | 17 | G3 | 1/1 |
 | Haze | 21 | G4 | 1/2 |
 
-**While it loops.** Bring down the haze track until you can hum the center through both phrases. Listen to how the same octave spacing works on two roots.
+**Try it.** Can you hum both low notes when the haze is audible? Start with the haze track quiet and raise its level while the center track stays fixed.
+
+<details>
+<summary>What to listen for</summary>
+<p>A balance that works lets you follow C4 and G3 through both passes while the haze still moves around them. Turn the haze down if it hides the change of root.</p>
+</details>
 
 [Try the full comparison in 154](#154--keep-a-fixed-point-in-a-moving-bed) · [Go to the final build](#make-a-moving-background-that-gives-up-the-foreground)
 
@@ -128,5 +133,7 @@ Bring one foreground sound near by changing level or reverb before widening it. 
 **At the instrument.** Compare the same foreground cue in stereo and mono. Name the movement that survives mono. If distance depends entirely on pan, rebuild one pass with level or reverb changes.
 
 **In the music.** Let the background move while one foreground sound stays easy to follow. Bring the background forward once without obscuring the entrance of the lead sound.
+
+**Try it in a new part.** Put a lead above the new balance. Bring the haze forward once and check whether the lead’s next entrance remains clear.
 
 **Chapter assignment.** Deliver the atmosphere in stereo and mono with a timeline of foreground and background cues. Include one matched comparison that separates a position cue from an apparent-distance cue.

@@ -16,7 +16,12 @@ Start with the [mechanical gesture from 145](iii-experimental-pilot.md#145--a-me
 | --- | --- | --- |
 | 1, 17 | C4 | 1/2 |
 
-**While it loops.** Switch the LFO between SPD 12 and 36 in the gap. Count the pulses during the next held note and check that the underlying pitch stays in place.
+**Try it.** Will the faster LFO make the cue sound higher or make the pulse repeat faster? Compare SPD 12 and 36 and hum the underlying note as you count pulses.
+
+<details>
+<summary>What to listen for</summary>
+<p>More pulses should fit into the second held note at 36. The underlying carrier pitch should remain recognizable. If each pulse seems like a large pitch sweep, lower the LFO depth.</p>
+</details>
 
 [Try the full comparison in 146](#146--accelerate-a-pulse-while-holding-pitch) · [Go to the final build](#make-a-machine-start-move-misfire-and-stop)
 
@@ -125,5 +130,7 @@ Give the motor one room treatment and the latch a drier attack. Use a short expr
 **At the instrument.** Play the machine cue twice. Change only the gaps between hits. If you cannot tell which sounds form one action, cluster their onsets before changing their pitches.
 
 **In the music.** Listen for a clear start, movement and stop. Remove a detail if you cannot follow all three stages.
+
+**Try it in a new part.** Use the faster version to cue a transition in a different pattern. Keep the pitch and place the change where the listener has room to hear the acceleration.
 
 **Chapter assignment.** Deliver the two machine cycles with a cue sheet identifying each layer and its onset. Explain which timing edit most changed the implied action.

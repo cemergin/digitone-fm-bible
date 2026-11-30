@@ -18,7 +18,12 @@ Load the [clean bass](11-bass.md#082--preserve-a-fundamental-in-a-busy-pattern) 
 | Bass | 5 | G3 | 1/8 |
 | Brass | 11 | D5 | 1/8 |
 
-**While it loops.** Shorten the bass AMP release and listen to the gap before step 11. Let the brass arrive as a clear reply.
+**Try it.** Does the bass need to finish before the brass reads as an answer? Shorten the bass AMP REL over a few passes while leaving all trigs in place.
+
+<details>
+<summary>What to listen for</summary>
+<p>A shorter release should expose more of the gap before trig 11. If you hear little difference, solo the bass to check how much sound remains after the second gate.</p>
+</details>
 
 [Try the full comparison in 121](#121--trade-a-bass-anchor-for-a-brass-response) · [Go to the final build](#make-an-eight-bar-groove-with-a-clear-handoff)
 
@@ -149,5 +154,7 @@ Keep one part unchanged so the transition is easy to follow. Change one bass att
 **At the instrument.** Mute one part and say what the loop loses, such as pulse, harmony or reply. If two parts do the same job at the same time, try separating their entrances.
 
 **In the music.** Mark the moment in your eight-bar sketch where attention moves between parts. The change should make sense when the screen is out of view.
+
+**Try it in a new part.** Try a mallet in place of the brass on the same step. Move only its entrance if it sounds like a stray hit instead of an answer.
 
 **Chapter assignment.** Deliver the eight-bar arrangement with a short cue sheet that names each sound’s role and explains your synthesis and arranging choices. Credit any optional sources you used.

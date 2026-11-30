@@ -18,7 +18,14 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). O
 | 5, 21 | C5 | 1/8 |
 | 9, 25 | E5 | 1/8 |
 
-**While it loops.** Start at MIX −64. After step 9, turn to +63 for the second phrase. Use the gap after step 25 to return to −64. Hear the same notes as a call and an answer.
+**Try it.** Before switching, decide whether the second phrase will sound like the same voice. At MIX −64 play the first phrase. Move to +63 in the gap after step 9, then go back to −64 after step 25.
+
+<details>
+<summary>What to listen for</summary>
+<p>The notes are the same in both halves. At −64 you hear X. At +63 you hear Y, whose different operator settings should make it sound like a reply from a second voice. If they sound alike, check both MIX endpoints and B LEV.</p>
+</details>
+
+**In the browser.** Select **Parallel pairs**, set **Output mix** to 0 (X), and start the tone. Predict what happens when you move **B2 Modulation depth** from 0 to 2. Return it to 0, switch to **Serial chain**, and repeat at X. Listen for a change in the serial pass and check whether the arrows show a path from B2 to X. [Operator Routing Lab](../routing.html)
 
 [Try the full comparison in 017](#017--follow-two-independent-paths) · [Go to the final build](#build-a-two-part-lead-with-a-routing-change)
 
@@ -153,6 +160,8 @@ Copy the phrase to **ALGO 4** and vary B2 at X to hear the chain take over. On o
 **At the instrument.** Before touching MIX, point to the path each modulator takes to X or Y. Test one control at both ends and check your prediction. If both ends change unexpectedly, verify the algorithm and listen at the limits of MIX.
 
 **In the music.** Pause halfway through your arrangement and name the foreground sound. At the exchange point, the other timbre should take over without needing new notes.
+
+**Try it in a new part.** Play a new phrase and use MIX to bring one held note forward. Check whether the timbre change marks that moment with the trigs untouched.
 
 **Chapter assignment.** Turn the introduction into an eight-bar motif. Hand in one dry take, an annotated routing sketch, and the settings for X, Y and the intermediate blend.
 

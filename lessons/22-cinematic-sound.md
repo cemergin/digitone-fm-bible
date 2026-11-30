@@ -16,7 +16,12 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) wi
 | --- | --- | --- |
 | 1, 5, 9, 13 | A3 | 1/8 |
 
-**While it loops.** Keep the four PAN locks from the opening recipe. On headphones or stereo speakers, raise the reverb send a little, then hear whether you can still follow the sound from left to right.
+**Try it.** Will a longer space around the sound help or blur its path? Keep the four PAN locks. Compare the loop dry and with a little reverb send, using headphones or stereo speakers.
+
+<details>
+<summary>What to listen for</summary>
+<p>The dry hits should give you the clearest left-to-right positions. Reverb can leave a tail between positions. Reduce the send if you can no longer follow the direction.</p>
+</details>
 
 [Try the full comparison in 169](#169--a-sound-passes-through-the-scene) · [Go to the final build](#score-a-recurring-object-through-three-positions)
 
@@ -151,5 +156,7 @@ Add one impact or a brief particle trail at the transition. Compare a pan-only p
 **At the instrument.** Compare a pan-only take with a second take that adds level and reverb changes. Mark the time at which the cue seems closest. If it only moves sideways, adjust one distance cue.
 
 **In the music.** Play the full scene and point to the entrance, transition and exit. Use a recurring sound to link them even when the space around it changes.
+
+**Try it in a new part.** Reverse the four PAN values for a return pass. Play the outbound and return cues consecutively and listen for the turn without looking at the pattern.
 
 **Chapter assignment.** Deliver the three-part cue and annotated timings. Include a dry or pan-only comparison and explain which change affected the intended viewpoint.

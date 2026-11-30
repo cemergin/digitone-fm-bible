@@ -16,7 +16,12 @@ On three tracks, load the [clean FM Tone patch](01-fm-fundamentals.md#shared-sta
 | --- | --- | --- | --- |
 | All three tracks | 1, 9 | A3 | 1/4 |
 
-**While it loops.** Relax your ears and try to hum the implied low note. Mute one upper tone at a time and notice which combination makes that low pitch easiest to hear.
+**Try it.** Which upper tone can you remove and still hum the low A? Predict first, then mute and restore one of the three tracks at a time. Keep the levels fixed.
+
+<details>
+<summary>What to listen for</summary>
+<p>The upper tones are multiples of the same low A, so the complete group can suggest a note that no track plays directly. Results can vary with your speakers and with the pair you leave. Check against the same A3 played on a clean fourth track.</p>
+</details>
 
 [Try the full comparison in 161](#161--hear-a-pitch-whose-fundamental-is-absent) · [Go to the final build](#use-an-ear-test-to-fix-a-phrase)
 
@@ -135,5 +140,7 @@ Put a soft backing part under both versions and see whether the change still rea
 **At the instrument.** Choose what you intend to hear before switching versions. Match their playback levels, repeat the comparison in a different order, and note any uncertainty.
 
 **In the music.** Use the clearer version in a phrase. State what changed in the listening test and what it solved in the music.
+
+**Try it in a new part.** Move the three tracks up or down together by a few semitones. Check the new implied note against a clean reference and note where it becomes hardest to hear.
 
 **Chapter assignment.** Deliver the pair, fixed playback conditions, trial order and observations. State which change made a practical difference in the arrangement.

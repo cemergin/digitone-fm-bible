@@ -17,7 +17,12 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) wi
 | 1, 9 | A4 | 1/8 |
 | 5, 13 | C5 | 1/8 |
 
-**While it loops.** Close FLTR FREQ from 127 toward 80. Stop where the phrase still reads clearly but its edge sits behind an imagined lead.
+**Try it.** Will the same phrase still be easy to follow with less top end? Move FLTR 1 FREQ from 127 toward 80. Leave A LEV and the notes fixed.
+
+<details>
+<summary>What to listen for</summary>
+<p>The high edge should soften while the timing stays clear. Go back toward 127 if the reply becomes hard to make out.</p>
+</details>
 
 [Try the full comparison in 041](#041--remove-partials-or-change-how-they-are-made) · [Go to the final build](#build-a-dry-riff-filtered-reply-and-spatial-ending)
 
@@ -156,5 +161,7 @@ Try a positive or negative filter envelope on one note. Before choosing a roughe
 **At the instrument.** Compare dry and processed versions at similar perceived loudness. Name one change you hear in the held tone and one you hear in the tail. Turn off one send or effect at a time if the cause is unclear.
 
 **In the music.** Play the phrase under a second part. Keep the version that creates space while preserving the original rhythm or tone you want the listener to follow.
+
+**Try it in a new part.** Use the darker reply behind a second part. Open the filter only far enough to make its entrance easy to hear.
 
 **Chapter assignment.** Deliver the phrase in dry, filtered and spatial versions at comparable playback level. Annotate the selected filter machine, BASE and WDTH, effect routing and sends. Explain one change that occurred at the source and one that occurred downstream.

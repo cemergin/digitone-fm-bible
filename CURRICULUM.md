@@ -4,11 +4,11 @@ The course contains 256 exercises and 32 chapter assignments. Each chapter has e
 
 ## How to practice
 
-1. **Play the opening sound.** Each chapter starts with a short Digitone II recipe and an idea for where the sound fits. Play the notes as soon as the patch is ready. If a starting preset is unfamiliar, use the link in the recipe to build it.
-2. **Give it a job.** Start the chapter’s **Loop while you tweak** pattern. An accent can answer a kick, a short pluck can fill a gap, and a swell can sit behind a lead.
-3. **Find out what made it work.** Open the linked exercise for the controlled comparison. Change one setting while keeping the notes, gate and velocity steady. At the bottom of each chapter, use the final build to combine the techniques in one sound, pattern or scene. Use **Check your result** to hear whether the parts work together.
+1. **Make a sound.** Build the opening Digitone II patch and play it. If a preset is unfamiliar, use the linked recipe.
+2. **Predict, then listen.** Start **Loop while you tweak**. Say what you expect to change, then turn the named control. Keep the other settings steady. Open **What to listen for** after you have tried both versions. If you are unsure, go back to the first setting and make the comparison again.
+3. **Use it in music.** Take the linked comparison if you want more practice, or jump to the final build. Use **Check your result** to make one revision, then **Try it in a new part** to see whether the same idea works in a different register, rhythm or musical role.
 
-When you return after a break, rebuild one small change from memory. Predict what it will do, then check the recipe and replay your comparison. At the end of a volume, reuse one earlier patch in a new role so you can tell which skill carries over.
+The numbered exercises give you extra practice with specific techniques. Start with the one that answers a question you heard in the loop. When you return after a break, rebuild one small change from memory, play it, then check the recipe.
 
 | After this volume | Try this with the material you already made |
 | --- | --- |
@@ -17,7 +17,7 @@ When you return after a break, rebuild one small change from memory. Predict wha
 | **III · Experiments** | Use the same cue in a new position in your scene. Compare which entrance or transition it makes easier to hear. |
 | **IV · Rhythm laboratory** | Move one FM Drum patch between percussion and melody. Check its settled pitch and make the pattern leave space for the tail. |
 
-The practice sequence adapts guidance on worked examples and active recall, and uses musical criteria to guide a second take. The checks are part of the guide and are designed to work on the instrument. [IES practice guide](https://ies.ed.gov/ncee/wwc/PracticeGuide/1) · [Music composition and theory standards](https://www.nationalartsstandards.org/sites/default/files/2021-11/Music%20Composition%20and%20Theory%20at%20a%20Glance%203-4-15.pdf)
+The lessons draw on research in computer-assisted composition, guided inquiry, and music practice. [Teaching design and research](reference/teaching-design.md)
 
 ## Run a practice loop
 

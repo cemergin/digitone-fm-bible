@@ -18,7 +18,12 @@ Use the **kick 202**, **snare 204** and **hat 205** from [Chapter 26](26-iconic-
 | Snare preset | 5 | G4 | 1/16 |
 | Hat preset | 7 | C7 | 1/16 |
 
-**While it loops.** Enter the four hits as preset locks on one track. Once you can hear all three sounds, add a second track with the [Chapter 31 drum melody](31-percussion-as-melody.md#loop-while-you-tweak) and compare the groove with that track muted and unmuted.
+**Try it.** Which of the three drum roles disappears if you remove trig 7? Program the preset locks, then compare a pass with and without that trig. Leave the other three hits in place.
+
+<details>
+<summary>What to listen for</summary>
+<p>Trig 7 should supply the bright hat between snare and kick. If deleting it changes the wrong voice, check the preset lock and undo the deletion before continuing.</p>
+</details>
 
 [Try the full comparison in 249](#249--put-three-drum-roles-on-one-track) · [Go to the final build](#make-a-drum-orchestra-with-a-recognizable-return)
 
@@ -157,5 +162,7 @@ Use different track lengths and probability in the middle while you keep a depen
 **At the instrument.** Mute and restore each layer to hear what it contributes. Watch the point where two cycles meet. If chance hides that moment, keep a dependable anchor there.
 
 **In the music.** Play the whole piece without stopping. The listener should be able to follow the pulse, notice a change of section and hear the ending without looking at the pattern.
+
+**Try it in a new part.** Add the Chapter 31 drum melody on a second track. Mute it for a bar and bring it back on the downbeat. Listen for a clear return without changing the kit.
 
 **Chapter assignment.** Finish the drum orchestra in 256 and deliver the mix, dry comparison and settings. Attach one timing study from 251, 252 or 253 and explain the rhythmic relationship you used. Credit any optional recordings you consulted.

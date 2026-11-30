@@ -17,7 +17,12 @@ Load the [stone knock from 139](18-material-sounds.md#139--put-weight-into-a-sto
 | Dry | 1 | A3 | 1/8 |
 | Comb | 13 | A3 | 1/8 |
 
-**While it loops.** Raise the comb feedback a little at a time. Aim for a ringing reply that still sounds like the same strike, with space for it to fade before the pattern returns.
+**Try it.** How far can you extend the ringing reply before it becomes a different gesture? Keep the dry hit fixed and raise the comb feedback a little each pass.
+
+<details>
+<summary>What to listen for</summary>
+<p>The dry and comb hits should share a recognizable attack. Back off when the ringing part overshadows that attack or spills across the next downbeat.</p>
+</details>
 
 [Try the full comparison in 186](#186--compose-a-related-family-of-three-sounds) · [Go to the final build](#make-a-scene-whose-ending-survives-chance)
 
@@ -118,6 +123,8 @@ Put a processing change on one clearly identifiable event. End with the same dry
 **At the instrument.** Mark the first moment you can recognize a new section in each take. If it is unclear, thin out one layer before adding another effect.
 
 **In the music.** Compare the two endings. Keep one final cue that still reads as an ending when the generative motif varies.
+
+**Try it in a new part.** Move the ringing hit to another transition. Compare it with the dry copy at that same position and choose which ending reads more clearly.
 
 **Chapter assignment.** Complete [192, the final scene study](iii-experimental-pilot.md#192--score-an-entrance-a-scene-and-an-ending). Submit the scene and two takes of a generative motif inside it.
 

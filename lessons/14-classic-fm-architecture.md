@@ -18,7 +18,14 @@ Use the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch). O
 | 9 | C5 | 1/4 |
 | 13 | E5 | 1/8 |
 
-**While it loops.** Move MIX from −64 toward −32. Stop when the octave layer is easy to hear and you can still hum the lower melody.
+**Try it.** At what point will the higher layer become audible? Compare MIX −64 and −32 on the same phrase. Keep the other settings fixed.
+
+<details>
+<summary>What to listen for</summary>
+<p>At −64 you hear the lower X body. At −32 the Y layer should begin to add an upper pitch. If it overwhelms the lower phrase, return partway toward −64.</p>
+</details>
+
+**In the browser.** Choose **Parallel pairs** under **Algorithm**, turn on **Hold notes**, and play a key. Follow the arrows from B and D to **OUT**. Predict which branch will remain when D goes quiet. Select D, lower its **Carrier level** to 0, then bring it back up to check by ear. [FM Synth Studio](../synth.html)
 
 [Try the full comparison in 105](#105--read-a-six-operator-algorithm-as-musical-roles) · [Go to the final build](#translate-a-key-sound-into-two-digitone-roles)
 
@@ -161,5 +168,7 @@ Play the same three notes at two velocities. Try the fixed-frequency approximati
 **At the instrument.** Solo each Digitone branch and name its job. If the attack and body cannot be heard separately, return to X and Y in isolation before blending.
 
 **In the music.** Use the translation in a short phrase. Write which musical cue survived the translation and which one you chose to simplify.
+
+**Try it in a new part.** Use the upper layer to mark a phrase ending. Solo the branches when you revise it and say which branch is responsible for the change you want.
 
 **Chapter assignment.** Submit the route sketch, recordings, target cues and audible trade-offs for your translation. Identify the course patch or six-operator source you used and the original changes you made.

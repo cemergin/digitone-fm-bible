@@ -19,7 +19,12 @@ Start with the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Set
 | 9 | A4 | 1/8 |
 | 13 | C5 | 1/8 |
 
-**While it loops.** Move RATIO A from 2.00 to 4.00. The bass and lead should each change color while the second pair still answers an octave higher.
+**Try it.** Will the high answer still be an octave above the low one after a ratio change? Compare RATIO A 2.00 and 4.00 on the same loop. Hum each phrase after the bright edge settles.
+
+<details>
+<summary>What to listen for</summary>
+<p>The upper pair still answers an octave higher. A changes color while the carrier ratio stays fixed. If a new overtone steals your attention, listen at a lower A LEV to find the underlying note.</p>
+</details>
 
 [Try the full comparison in 033](#033--transpose-the-note-or-change-the-ratio) · [Go to the final build](#build-a-bass-patch-that-can-take-a-lead-break)
 
@@ -158,5 +163,7 @@ Record the upper answer at matched velocity, then play one intentionally stronge
 **At the instrument.** Play the same pitch in both takes before comparing how the high notes behave. If you cannot separate brightness from loudness, lower the louder playback take and listen again.
 
 **In the music.** Move the patch from bass to treble in one phrase. Keep enough character to recognize it in both places. Adjust key tracking only if the upper notes are getting in the way.
+
+**Try it in a new part.** Move the high answer up another octave. Adjust key tracking if it gets harsh, then replay the original low notes to check that their attack survived.
 
 **Chapter assignment.** Save the patch, the two dry phrases and the arranged version. Include a table with the note ranges, carrier and modulator ratios, any fine offsets and both kinds of key tracking used. Describe one A/B observation about the measured or heard pitch focus.

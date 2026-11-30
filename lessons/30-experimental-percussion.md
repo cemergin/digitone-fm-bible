@@ -16,7 +16,12 @@ Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch). Pla
 | --- | --- | --- |
 | 3, 11, 15 | A♯4 | 1/16 |
 
-**While it loops.** Raise SRR from zero. Listen in the empty steps for the point where the tail breaks into audible pieces and the next attack still lands clearly.
+**Try it.** Where will rate reduction first become obvious, on the hit or in the space after it? Raise SRR from zero and leave the patch and trig placements alone.
+
+<details>
+<summary>What to listen for</summary>
+<p>Listen first for changes in the tail, especially after the isolated hits. Choose a setting where you hear the fragments and can still place the next attack.</p>
+</details>
 
 [Try the full comparison in 233](#233--break-a-stable-strike-into-digital-fragments) · [Go to the final build](#make-an-impact-that-turns-into-a-texture)
 
@@ -127,5 +132,7 @@ Give the last cymbal version a tail that breaks into grains. Save a dry pass and
 **At the instrument.** Make two matched passes and change only the grain or the timing of the ring. Mark where the texture breaks into particles. If they vanish, leave more space after the strike.
 
 **In the music.** Use a clear ring near one end of the arrangement and a fragmented version near the other. Leave one transition exposed so you can hear the space between them.
+
+**Try it in a new part.** Put the fragmented hit before an unprocessed hit in a new groove. If the second hit disappears, lower SRR or give the first hit more space.
 
 **Chapter assignment.** Arrange an eight-bar study that moves from clear ring to exposed grains. Deliver a dry pass and one altered pass, marking the time and settings of each transition.

@@ -16,7 +16,12 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) a
 | --- | --- | --- |
 | 1 | A3 | 1/1 |
 
-**While it loops.** Sweep the free-running LFO depth down to 0 and back to +12. The held note should regain its movement while the pitch stays steady. Leave the second bar empty to hear it release.
+**Try it.** What remains when the modulation stops? Start at LFO DEP 0, then try +12 while the same A3 is held. Leave the LFO destination and pitch fixed.
+
+<details>
+<summary>What to listen for</summary>
+<p>At +12 the brightness should move while the note stays steady. If it sounds static, check that the destination is A LEV and allow a full pass to hear the movement. Use the empty second bar to hear the release.</p>
+</details>
 
 [Try the full comparison in 130](#130--hold-pitch-while-the-spectrum-changes) · [Go to the final build](#make-a-one-minute-drone-with-a-pitch-you-can-follow)
 
@@ -129,5 +134,7 @@ About halfway through, alter the upper ratio or widen its range while you keep t
 **At the instrument.** Hum the steady pitch through the busiest part of the drone. If you lose it, turn down the moving layer or narrow its range before changing the anchor.
 
 **In the music.** Listen through the minute and mark two changes in attention. Keep the changes you can hear even at a quiet level.
+
+**Try it in a new part.** Place the drone under a melody. Reduce the modulation depth if you lose the melody’s first note when the drone brightens.
 
 **Chapter assignment.** Deliver the one-minute drone and an annotated timeline. Include one matched comparison showing how you preserved a steady pitch through a change in sound.

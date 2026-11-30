@@ -17,7 +17,14 @@ Use the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) on t
 | Low strike | 1, 7 | D3 | 1/16 |
 | Bright answer | 3, 5, 9 | G4 | 1/16 |
 
-**While it loops.** Count 1–2, 1–2, 1–2, 1–2–3. Set trig 9 to VEL 60 so the last bright hit feels like a light pickup into the next downbeat.
+**Try it.** Will softening the final bright hit make the longer group easier to count? Count 1–2, 1–2, 1–2, 1–2–3, then compare trig 9 at VEL 80 and 60.
+
+<details>
+<summary>What to listen for</summary>
+<p>At 60 the last bright hit can read as a lighter pickup if the patch responds to velocity. Check the two levels on that hit alone if the change is hard to hear.</p>
+</details>
+
+**In the browser.** Play **2 + 2 + 2 + 3** and tap the four group starts. Keep the same tempo and switch to **3 + 2 + 2 + 2**. Listen for the long space to move to the beginning. Turn away from the step lights and see if you can still tap all four group starts. [Rhythm lab](../rhythm.html)
 
 This is an original aksak study. For context on western Anatolian dance music, the Turkish Ministry of Culture describes the use of 9/8 in some yürük zeybek tunes. [Zeybek Türküleri](https://www.kulturportali.gov.tr/turkiye/izmir/kulturatlasi/zeybek-turkuler)
 
@@ -136,5 +143,7 @@ Make a separate cumbia-inspired pattern from **224**, with the scrape or shaker 
 **At the instrument.** Play the low and high strikes at similar levels and say which sounds like a center hit or a sharper answer. Count the experiment’s subdivisions aloud to check the grouping.
 
 **In the music.** Play the two sketches back to back. The grouping and articulations should make the two patterns identifiable even when you use a sparse mix.
+
+**Try it in a new part.** Move the three-eighth group to the beginning of a copy. Keep the tempo fixed and ask whether you can hear the new grouping away from the step lights.
 
 **Chapter assignment.** Record two distinct sketches, one over the 2+2+2+3 grouping of 217 using the strokes from 218, and one using 224. Include a cue sheet showing your steps and articulations. Credit any optional recordings you used.

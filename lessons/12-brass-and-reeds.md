@@ -22,7 +22,12 @@ Use the [FM Tone patch](01-fm-fundamentals.md#shared-starting-patch). Keep **RAT
 | 19 | E5 | 1/8 |
 | 23 | D5 | 1/4 |
 
-**While it loops.** Raise A ATK from 6 to 16. Listen for the repeated A4s to stay distinct, then hear how the longer D5 lets more of the brass color come through.
+**Try it.** Will the short repeated notes give brightness enough time to rise? Compare A ATK 6 and 16. Leave AMP untouched and listen to the A4s before the longer D5.
+
+<details>
+<summary>What to listen for</summary>
+<p>At 16, the brightness builds more slowly. It should be easier to hear that rise on the held D5 than on the closest A4s. Lengthen one gate to check if the change seems absent.</p>
+</details>
 
 The pitches follow the opening of the Kastamonu version of “Çanakkale İçinde,” with a new rhythm for this loop. The TRT score credits İhsan Ozanoğlu as the source and Muzaffer Sarısözen as the collector and transcriber. [TRT repertoire score 461](https://notaarsivleri.com/NotaMuzik/canakkale_icinde_aynali_carsi.pdf)
 
@@ -141,5 +146,7 @@ Give just one brass hit the brighter velocity response from **093**. Try the wid
 **At the instrument.** Hold a wind note long enough for both loudness and tone to settle. Describe which changed first. If the bloom disappears on short notes, lengthen one gate to find it.
 
 **In the music.** Put a fast stab next to a slower wind phrase. Leave a gap or lower the backing part where the slow rise needs room.
+
+**Try it in a new part.** Put one fast wind accent before a slower sustained reply. Change only the second note’s envelope if the two entrances feel alike.
 
 **Chapter assignment.** Submit the two phrases and note which events come from AMP, modulation depth, routing or filtering. Identify the reference cues that shaped each original patch.
