@@ -13,7 +13,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **C5**, then play **E5** and **G5** as short replies.
 
-**Where it fits.** The bright tine strike falls away while AMP leaves a softer body. Use the held note or chord as backing and the shorter pair as a reply. Save the patch before experimenting with velocity.
+<span aria-hidden="true">🎵</span> **Where it fits.** The bright tine strike falls away while AMP leaves a softer body. Use the held note or chord as backing and the shorter pair as a reply. Save the patch before experimenting with velocity.
 
 ### Loop while you tweak
 
@@ -25,10 +25,10 @@ Hold **C5**, then play **E5** and **G5** as short replies.
 | 11 | E5 | 1/8 |
 | 14 | G5 | 1/8 |
 
-**Try it.** Which part of the long C5 will change when you raise A DEC from 22 to 34? Keep AMP and velocity fixed. Compare the first part of C5 before listening to the reply.
+<span aria-hidden="true">🎛️</span> **Try it.** Which part of the long C5 will change when you raise A DEC from 22 to 34? Keep AMP and velocity fixed. Compare the first part of C5 before listening to the reply.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The tine edge should linger longer at 34 while the body remains. If the longer edge masks the answer, move A DEC back toward 22.</p>
 </details>
 
@@ -163,6 +163,6 @@ Try shorter **A DEC** for the reply and check the top notes using the scaling fr
 
 **In the music.** Keep a chord low enough to support a short answer. The answer should come forward from its attack or register even when you leave the track levels alone.
 
-**Try it in a new part.** Play the same patch in a lower chord and a higher answer. Choose which one needs the longer tine edge and shorten the other if the two compete.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Play the same patch in a lower chord and a higher answer. Choose which one needs the longer tine edge and shorten the other if the two compete.
 
 **Chapter assignment.** Deliver the chord-and-answer sketch with two velocity passes. List the roles of SYN A DEC, AMP decay, velocity assignment and key scaling, and identify one register where a small change made the part easier to play.

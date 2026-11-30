@@ -12,7 +12,7 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Play **C5, G5, E5, D5** at one beat per note. Listen for the pitch after each strike.
 
-**Where it fits.** The short modulation burst sounds like a strike, but the body keeps a stable pitch. Use it as a melody over a kit with shorter tails.
+<span aria-hidden="true">🎵</span> **Where it fits.** The short modulation burst sounds like a strike, but the body keeps a stable pitch. Use it as a melody over a kit with shorter tails.
 
 ### Loop while you tweak
 
@@ -25,10 +25,10 @@ Play **C5, G5, E5, D5** at one beat per note. Listen for the pitch after each st
 | 9 | E5 | 1/8 |
 | 13 | D5 | 1/8 |
 
-**Try it.** Can you make the strike brighter and still hum all four notes? Raise A MOD a little while the pitch sweep stays off. Return to 41 to compare.
+<span aria-hidden="true">🎛️</span> **Try it.** Can you make the strike brighter and still hum all four notes? Raise A MOD a little while the pitch sweep stays off. Return to 41 to compare.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>A little extra modulation should sharpen the strike. If the melody becomes harder to hum or its notes blur, return toward 41 and listen again.</p>
 </details>
 
@@ -148,6 +148,6 @@ Add a chord from **247** and a quiet background from **248** in later bars. Try 
 
 **In the music.** Play the melody, bass and background together. Shorten one layer if it hides another part’s pitch or clutters the next onset.
 
-**Try it in a new part.** Move the melody to a different register. Use a clean tone to check its settled pitches, then set the attack brightness that makes the new register easiest to hear.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the melody to a different register. Use a clean tone to check its settled pitches, then set the attack brightness that makes the new register easiest to hear.
 
 **Chapter assignment.** Deliver an eight-bar melody, bass and pitched background, all made in FM Drum. Include dry tuning checks, the notes and gate lengths, and a short explanation of what gives each voice its role.

@@ -13,7 +13,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play a low note, leave a gap, then tap a short **E5** as an answer.
 
-**Where it fits.** The fast AMP opening makes the note speak quickly, while the A envelope gives it a brassy front. Use the hit as a reply or a short chord accent.
+<span aria-hidden="true">🎵</span> **Where it fits.** The fast AMP opening makes the note speak quickly, while the A envelope gives it a brassy front. Use the hit as a reply or a short chord accent.
 
 ### Loop while you tweak
 
@@ -29,10 +29,10 @@ Play a low note, leave a gap, then tap a short **E5** as an answer.
 | 19 | E5 | 1/8 |
 | 23 | D5 | 1/4 |
 
-**Try it.** Will the short repeated notes give brightness enough time to rise? Compare A ATK 6 and 16. Leave AMP untouched and listen to the A4s before the longer D5.
+<span aria-hidden="true">🎛️</span> **Try it.** Will the short repeated notes give brightness enough time to rise? Compare A ATK 6 and 16. Leave AMP untouched and listen to the A4s before the longer D5.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At 16, the brightness builds more slowly. It should be easier to hear that rise on the held D5 than on the closest A4s. Lengthen one gate to check if the change seems absent.</p>
 </details>
 
@@ -158,6 +158,6 @@ Give just one brass hit the brighter velocity response from **093**. Try the wid
 
 **In the music.** Put a fast stab next to a slower wind phrase. Leave a gap or lower the backing part where the slow rise needs room.
 
-**Try it in a new part.** Put one fast wind accent before a slower sustained reply. Change only the second note’s envelope if the two entrances feel alike.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Put one fast wind accent before a slower sustained reply. Change only the second note’s envelope if the two entrances feel alike.
 
 **Chapter assignment.** Submit the two phrases and note which events come from AMP, modulation depth, routing or filtering. Identify the reference cues that shaped each original patch.

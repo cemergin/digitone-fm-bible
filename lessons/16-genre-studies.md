@@ -11,7 +11,7 @@ Load the [clean bass](11-bass.md#082--preserve-a-fundamental-in-a-busy-pattern) 
 
 Play the pattern and listen for the brass entry after the bass.
 
-**Where it fits.** Two familiar patches become a new musical idea through timing. Leave space before the brass so it reads as an answer to the bass rather than another layer on the same beat.
+<span aria-hidden="true">🎵</span> **Where it fits.** Two familiar patches become a new musical idea through timing. Leave space before the brass so it reads as an answer to the bass rather than another layer on the same beat.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Play the pattern and listen for the brass entry after the bass.
 | Bass | 5 | G3 | 1/8 |
 | Brass | 11 | D5 | 1/8 |
 
-**Try it.** Does the bass need to finish before the brass reads as an answer? Shorten the bass AMP REL over a few passes while leaving all trigs in place.
+<span aria-hidden="true">🎛️</span> **Try it.** Does the bass need to finish before the brass reads as an answer? Shorten the bass AMP REL over a few passes while leaving all trigs in place.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>A shorter release should expose more of the gap before trig 11. If you hear little difference, solo the bass to check how much sound remains after the second gate.</p>
 </details>
 
@@ -160,6 +160,6 @@ Keep one part unchanged so the transition is easy to follow. Change one bass att
 
 **In the music.** Mark the moment in your eight-bar sketch where attention moves between parts. The change should make sense when the screen is out of view.
 
-**Try it in a new part.** Try a mallet in place of the brass on the same step. Move only its entrance if it sounds like a stray hit instead of an answer.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Try a mallet in place of the brass on the same step. Move only its entrance if it sounds like a stray hit instead of an answer.
 
 **Chapter assignment.** Deliver the eight-bar arrangement with a short cue sheet that names each sound’s role and explains your synthesis and arranging choices. Credit any optional sources you used.

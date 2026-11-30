@@ -11,7 +11,7 @@ Set up two tracks so you can change their balance independently.
 
 Hold the two notes together. Start with the moving layer quiet and bring it up until you can hear it around the steady note.
 
-**Where it fits.** Use the centered sine to keep the pitch grounded as the haze moves. Lower the moving track until you can hum the low note throughout. This makes a backing bed that leaves a stable center for a lead.
+<span aria-hidden="true">🎵</span> **Where it fits.** Use the centered sine to keep the pitch grounded as the haze moves. Lower the moving track until you can hum the low note throughout. This makes a backing bed that leaves a stable center for a lead.
 
 ### Loop while you tweak
 
@@ -24,10 +24,10 @@ Hold the two notes together. Start with the moving layer quiet and bring it up u
 | Center | 17 | G3 | 1/1 |
 | Haze | 21 | G4 | 1/2 |
 
-**Try it.** Can you hum both low notes when the haze is audible? Start with the haze track quiet and raise its level while the center track stays fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** Can you hum both low notes when the haze is audible? Start with the haze track quiet and raise its level while the center track stays fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>A balance that works lets you follow C4 and G3 through both passes while the haze still moves around them. Turn the haze down if it hides the change of root.</p>
 </details>
 
@@ -139,6 +139,6 @@ Bring one foreground sound near by changing level or reverb before widening it. 
 
 **In the music.** Let the background move while one foreground sound stays easy to follow. Bring the background forward once without obscuring the entrance of the lead sound.
 
-**Try it in a new part.** Put a lead above the new balance. Bring the haze forward once and check whether the lead’s next entrance remains clear.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Put a lead above the new balance. Bring the haze forward once and check whether the lead’s next entrance remains clear.
 
 **Chapter assignment.** Deliver the atmosphere in stereo and mono with a timeline of foreground and background cues. Include one matched comparison that separates a position cue from an apparent-distance cue.

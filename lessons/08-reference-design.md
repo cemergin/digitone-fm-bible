@@ -13,7 +13,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Tap **C5**. Listen for a sharp knock and a short pitched tail.
 
-**Where it fits.** The short A envelope gives you a dry strike, and the AMP decay gives it a little pitched wood-like body. Put one hit in a gap in the bassline and listen for a clear strike followed by a quick fade.
+<span aria-hidden="true">🎵</span> **Where it fits.** The short A envelope gives you a dry strike, and the AMP decay gives it a little pitched wood-like body. Put one hit in a gap in the bassline and listen for a clear strike followed by a quick fade.
 
 ### Loop while you tweak
 
@@ -24,10 +24,10 @@ Tap **C5**. Listen for a sharp knock and a short pitched tail.
 | 1, 11 | C5 | 1/8 |
 | 15 | G5 | 1/16 |
 
-**Try it.** Will a shorter AMP DEC make the strike easier or harder to identify? Shorten it over one pass, then return to 45. Leave the operator settings fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** Will a shorter AMP DEC make the strike easier or harder to identify? Shorten it over one pass, then return to 45. Leave the operator settings fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>A shorter decay clears room after the strike. If the pickup loses its pitched body, lengthen AMP DEC until you can hear both the click and its brief tail.</p>
 </details>
 
@@ -167,6 +167,6 @@ Record both in isolation and inside the same four bars. Choose the version that 
 
 **In the music.** Drop both versions into the same musical space. Keep the one that serves the role you described, and write one change you made after hearing it with the other part.
 
-**Try it in a new part.** Place the hit behind a different bassline. Describe what you want the hit to add, then adjust either its decay or its timing and listen for that change in context.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Place the hit behind a different bassline. Describe what you want the hit to add, then adjust either its decay or its timing and listen for that change in context.
 
 **Chapter assignment.** Submit the original cue or credited listening URL, the patch sheet, a dry comparison and your arrangement. Mark which control or source claim would still need confirmation on another instrument or on a different firmware version.

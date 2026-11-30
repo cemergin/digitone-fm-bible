@@ -12,7 +12,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **A4** for two seconds. Listen for the low tone first and the bright edge after it.
 
-**Where it fits.** AMP lets the low body in first. ADEL waits before the bright part begins. Try the same note with **ADEL 0** and use the delayed version as a pad entry behind a drum hit.
+<span aria-hidden="true">🎵</span> **Where it fits.** AMP lets the low body in first. ADEL waits before the bright part begins. Try the same note with **ADEL 0** and use the delayed version as a pad entry behind a drum hit.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Hold **A4** for two seconds. Listen for the low tone first and the bright edge a
 | --- | --- | --- |
 | 1, 17 | A4 | 1/2 |
 
-**Try it.** Will ADEL move the start of the whole sound or the moment it brightens? Compare 0 and 28 on the same held notes. Keep the AMP settings fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** Will ADEL move the start of the whole sound or the moment it brightens? Compare 0 and 28 on the same held notes. Keep the AMP settings fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At 28 the quieter body should arrive first and brightness should follow. If they still seem simultaneous, lengthen the gate and listen to the middle of the note.</p>
 </details>
 
@@ -197,6 +197,6 @@ Add a short second carrier layer using **029** or **070** for the final reply. T
 
 **In the music.** Keep all trigs where they are and replay your pattern. A listener should be able to point to an accent that moved or became clearer solely because you changed its envelope.
 
-**Try it in a new part.** Keep an accompaniment pattern fixed and delay the brightness on just one accent. Listen for whether that accent lands later even though its trig stayed put.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Keep an accompaniment pattern fixed and delay the brightness on just one accent. Listen for whether that accent lands later even though its trig stayed put.
 
 **Chapter assignment.** Submit a dry take and a short timeline showing note-on, note-off and the most audible envelope changes. Identify which shifts come from the operator envelopes and which come from AMP.

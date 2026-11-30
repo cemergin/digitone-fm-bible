@@ -12,7 +12,7 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Play **C3** on beats one and three.
 
-**Where it fits.** The sweep gives the front of the kick its shape. The tail settles near the note you selected, so you can check it against a bass. Use **SDEP 0** as a quick control when tuning.
+<span aria-hidden="true">🎵</span> **Where it fits.** The sweep gives the front of the kick its shape. The tail settles near the note you selected, so you can check it against a bass. Use **SDEP 0** as a quick control when tuning.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Play **C3** on beats one and three.
 | --- | --- | --- |
 | 1, 9 | C3 | 1/16 |
 
-**Try it.** Can you hear the same settled note with and without a sweep? Change SDEP 18 to 0 and back. Leave the note and body DEC fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** Can you hear the same settled note with and without a sweep? Change SDEP 18 to 0 and back. Leave the note and body DEC fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The attack should curve into the pitch with SDEP 18. At 0 the pitched body is easier to identify. If the pitch is still hard to hear, temporarily lengthen body DEC.</p>
 </details>
 
@@ -174,6 +174,6 @@ In four bars, keep phase and noise resets consistent in the first two. Change on
 
 **In the music.** Play the three sounds in four bars. A dark body, a noise-led hit and a short transient-led hit should remain distinguishable at similar playback levels.
 
-**Try it in a new part.** Tune the kick against a bass note that it will share in a groove. Restore enough sweep to hear the kick’s onset and check that the two tails still agree.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Tune the kick against a bass note that it will share in a groove. Restore enough sweep to hear the kick’s onset and check that the two tails still agree.
 
 **Chapter assignment.** Build a short three-voice kit with a pitched body, a noise-dominant sound and a transient-led hit. Submit a four-bar pattern and exposed takes of each branch. Include the reset settings and one clear comparison at matched playback level.

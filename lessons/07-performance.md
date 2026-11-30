@@ -12,7 +12,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Press **[PLAY]** and listen for the brighter note on beat three.
 
-**Where it fits.** A parameter lock gives beat three extra edge without changing the other notes. Move the accent to an offbeat when you want the bass to answer the drum pulse.
+<span aria-hidden="true">🎵</span> **Where it fits.** A parameter lock gives beat three extra edge without changing the other notes. Move the accent to an offbeat when you want the bass to answer the drum pulse.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Press **[PLAY]** and listen for the brighter note on beat three.
 | --- | --- | --- |
 | 1, 5, 9, 13 | A3 | 1/8 |
 
-**Try it.** Which hit will keep its bite as you lower the track’s A LEV? Leave the A LEV 49 lock on trig 9 and turn A LEV down with no trig held.
+<span aria-hidden="true">🎛️</span> **Try it.** Which hit will keep its bite as you lower the track’s A LEV? Leave the A LEV 49 lock on trig 9 and turn A LEV down with no trig held.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>Trig 9 should keep its programmed value. If all hits move together, enter grid recording and check the lock on trig 9.</p>
 </details>
 
@@ -161,6 +161,6 @@ Record an eight-bar take with one hand-performed knob move. Switch patterns whil
 
 **In the music.** Play a take with one planned live move. Keep the fixed pulse easy to follow while the live accent marks the phrase.
 
-**Try it in a new part.** Move the lock to a step between beats and make one hand-played change on a later pass. On replay, listen for the programmed accent to return in the same place.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the lock to a step between beats and make one hand-played change on a later pass. On replay, listen for the programmed accent to return in the same place.
 
 **Chapter assignment.** Submit the two takes and a marked step grid. Identify the parameters stored on the pattern, the preset assigned to a single step and the control that was changed by hand.

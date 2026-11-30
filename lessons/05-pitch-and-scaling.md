@@ -11,7 +11,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **A3–C4**, then the same phrase an octave up at **A4–C5**. Replay the low pair with **RATIO A 4.00**.
 
-**Where it fits.** The octave change moves the whole patch up, so it can serve as a lead. Changing A alone gives you a different bass color without moving the carrier’s pitch.
+<span aria-hidden="true">🎵</span> **Where it fits.** The octave change moves the whole patch up, so it can serve as a lead. Changing A alone gives you a different bass color without moving the carrier’s pitch.
 
 ### Loop while you tweak
 
@@ -24,10 +24,10 @@ Play **A3–C4**, then the same phrase an octave up at **A4–C5**. Replay the l
 | 9 | A4 | 1/8 |
 | 13 | C5 | 1/8 |
 
-**Try it.** Will the high answer still be an octave above the low one after a ratio change? Compare RATIO A 2.00 and 4.00 on the same loop. Hum each phrase after the bright edge settles.
+<span aria-hidden="true">🎛️</span> **Try it.** Will the high answer still be an octave above the low one after a ratio change? Compare RATIO A 2.00 and 4.00 on the same loop. Hum each phrase after the bright edge settles.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The upper pair still answers an octave higher. A changes color while the carrier ratio stays fixed. If a new overtone steals your attention, listen at a lower A LEV to find the underlying note.</p>
 </details>
 
@@ -173,6 +173,6 @@ Record the upper answer at matched velocity, then play one intentionally stronge
 
 **In the music.** Move the patch from bass to treble in one phrase. Keep enough character to recognize it in both places. Adjust key tracking only if the upper notes are getting in the way.
 
-**Try it in a new part.** Move the high answer up another octave. Adjust key tracking if it gets harsh, then replay the original low notes to check that their attack survived.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the high answer up another octave. Adjust key tracking if it gets harsh, then replay the original low notes to check that their attack survived.
 
 **Chapter assignment.** Save the patch, the two dry phrases and the arranged version. Include a table with the note ranges, carrier and modulator ratios, any fine offsets and both kinds of key tracking used. Describe one A/B observation about the measured or heard pitch focus.

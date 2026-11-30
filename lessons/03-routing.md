@@ -11,7 +11,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **A4, C5, E5** at **SYN 1 · MIX −64**. Switch to **+63** and play the same notes as the reply.
 
-**Where it fits.** X and Y carry independent pairs in ALGO 2. Keep the notes the same and switch paths to make a reply that sounds like a different instrument.
+<span aria-hidden="true">🎵</span> **Where it fits.** X and Y carry independent pairs in ALGO 2. Keep the notes the same and switch paths to make a reply that sounds like a different instrument.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Play **A4, C5, E5** at **SYN 1 · MIX −64**. Switch to **+63** and play the sa
 | 5, 21 | C5 | 1/8 |
 | 9, 25 | E5 | 1/8 |
 
-**Try it.** Before switching, decide whether the second phrase will sound like the same voice. At MIX −64 play the first phrase. Move to +63 in the gap after step 9, then go back to −64 after step 25.
+<span aria-hidden="true">🎛️</span> **Try it.** Before switching, decide whether the second phrase will sound like the same voice. At MIX −64 play the first phrase. Move to +63 in the gap after step 9, then go back to −64 after step 25.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The notes are the same in both halves. At −64 you hear X. At +63 you hear Y, whose different operator settings should make it sound like a reply from a second voice. If they sound alike, check both MIX endpoints and B LEV.</p>
 </details>
 
@@ -170,7 +170,7 @@ Copy the phrase to **ALGO 4** and vary B2 at X to hear the chain take over. On o
 
 **In the music.** Pause halfway through your arrangement and name the foreground sound. At the exchange point, the other timbre should take over without needing new notes.
 
-**Try it in a new part.** Play a new phrase and use MIX to bring one held note forward. Check whether the timbre change marks that moment with the trigs untouched.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Play a new phrase and use MIX to bring one held note forward. Check whether the timbre change marks that moment with the trigs untouched.
 
 **Chapter assignment.** Turn the introduction into an eight-bar motif. Hand in one dry take, an annotated routing sketch, and the settings for X, Y and the intermediate blend.
 

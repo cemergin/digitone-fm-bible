@@ -11,7 +11,7 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) on 
 
 Alternate the low hit and the bright reply. Listen for the longer pitched body on the low hit.
 
-**Where it fits.** The long low strike anchors the rhythm, and the short noisy reply makes the grouping easier to hear. For a 9/8 example, use the patterns in the chapter rather than speeding up one hit.
+<span aria-hidden="true">🎵</span> **Where it fits.** The long low strike anchors the rhythm, and the short noisy reply makes the grouping easier to hear. For a 9/8 example, use the patterns in the chapter rather than speeding up one hit.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Alternate the low hit and the bright reply. Listen for the longer pitched body o
 | Low strike | 1, 7 | D3 | 1/16 |
 | Bright answer | 3, 5, 9 | G4 | 1/16 |
 
-**Try it.** Will softening the final bright hit make the longer group easier to count? Count 1–2, 1–2, 1–2, 1–2–3, then compare trig 9 at VEL 80 and 60.
+<span aria-hidden="true">🎛️</span> **Try it.** Will softening the final bright hit make the longer group easier to count? Count 1–2, 1–2, 1–2, 1–2–3, then compare trig 9 at VEL 80 and 60.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At 60 the last bright hit can read as a lighter pickup if the patch responds to velocity. Check the two levels on that hit alone if the change is hard to hear.</p>
 </details>
 
@@ -149,6 +149,6 @@ Make a separate cumbia-inspired pattern from **224**, with the scrape or shaker 
 
 **In the music.** Play the two sketches back to back. The grouping and articulations should make the two patterns identifiable even when you use a sparse mix.
 
-**Try it in a new part.** Move the three-eighth group to the beginning of a copy. Keep the tempo fixed and ask whether you can hear the new grouping away from the step lights.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the three-eighth group to the beginning of a copy. Keep the tempo fixed and ask whether you can hear the new grouping away from the step lights.
 
 **Chapter assignment.** Record two distinct sketches, one over the 2+2+2+3 grouping of 217 using the strokes from 218, and one using 224. Include a cue sheet showing your steps and articulations. Credit any optional recordings you used.

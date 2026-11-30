@@ -11,7 +11,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) o
 
 Trig **A3** on all three tracks at the same time. Try humming the low note that the tones suggest together.
 
-**Where it fits.** The spacing of the upper tones can suggest a fundamental that the patch does not play directly. Try it quietly under a clean bass or use the upper cluster where you want a low-pitch impression with less actual low end.
+<span aria-hidden="true">🎵</span> **Where it fits.** The spacing of the upper tones can suggest a fundamental that the patch does not play directly. Try it quietly under a clean bass or use the upper cluster where you want a low-pitch impression with less actual low end.
 
 ### Loop while you tweak
 
@@ -21,10 +21,10 @@ Trig **A3** on all three tracks at the same time. Try humming the low note that 
 | --- | --- | --- | --- |
 | All three tracks | 1, 9 | A3 | 1/4 |
 
-**Try it.** Which upper tone can you remove and still hum the low A? Predict first, then mute and restore one of the three tracks at a time. Keep the levels fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** Which upper tone can you remove and still hum the low A? Predict first, then mute and restore one of the three tracks at a time. Keep the levels fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The upper tones are multiples of the same low A, so the complete group can suggest a note that no track plays directly. Results can vary with your speakers and with the pair you leave. Check against the same A3 played on a clean fourth track.</p>
 </details>
 
@@ -146,6 +146,6 @@ Put a soft backing part under both versions and see whether the change still rea
 
 **In the music.** Use the clearer version in a phrase. State what changed in the listening test and what it solved in the music.
 
-**Try it in a new part.** Move the three tracks up or down together by a few semitones. Check the new implied note against a clean reference and note where it becomes hardest to hear.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the three tracks up or down together by a few semitones. Check the new implied note against a clean reference and note where it becomes hardest to hear.
 
 **Chapter assignment.** Deliver the pair, fixed playback conditions, trial order and observations. State which change made a practical difference in the arrangement.

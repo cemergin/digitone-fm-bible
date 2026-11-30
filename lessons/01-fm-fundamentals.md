@@ -12,7 +12,7 @@ Load the [shared FM Tone patch](#shared-starting-patch).
 
 Play **A3, A3, C4** as short notes. Leave space after the last one.
 
-**Where it fits.** The 1:2 carrier-to-modulator ratio gives the bass a hollow edge. The A envelope lets that edge drop away, so the low note is still clear. Use the last note as a short reply after a kick.
+<span aria-hidden="true">🎵</span> **Where it fits.** The 1:2 carrier-to-modulator ratio gives the bass a hollow edge. The A envelope lets that edge drop away, so the low note is still clear. Use the last note as a short reply after a kick.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Play **A3, A3, C4** as short notes. Leave space after the last one.
 | 1, 7 | A3 | 1/8 |
 | 11 | C4 | 1/8 |
 
-**Try it.** Will the bass change pitch or just get brighter? Keep the notes fixed and alternate A LEV 25 and 40 over two passes. Hum the low note before checking.
+<span aria-hidden="true">🎛️</span> **Try it.** Will the bass change pitch or just get brighter? Keep the notes fixed and alternate A LEV 25 and 40 over two passes. Hum the low note before checking.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At 40 the attack should have more bite. The tail should settle on the same note. If the pitch really jumps, check that you turned A LEV rather than RATIO C.</p>
 </details>
 
@@ -249,7 +249,7 @@ In bar 4, try a brief near-**1.41** A ratio or a Y reply after setting up the B 
 
 **In the music.** Play the bass and answer together. The octave accent should be audible, and the later brightening should still have a place to emerge. Shorten a competing note before raising either track.
 
-**Try it in a new part.** Move the brighter attack to the last note of a different bassline. Listen for whether it still reads as an accent when that note has a different pitch.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the brighter attack to the last note of a different bassline. Listen for whether it still reads as an accent when that note has a different pitch.
 
 **Chapter assignment.** Render the bassline from 001 and the phrase from 004 together. Preserve enough space to hear the bass octave and the phrase's long attack.
 

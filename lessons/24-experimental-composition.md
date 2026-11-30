@@ -11,7 +11,7 @@ Load the [stone knock from exercise 139](18-material-sounds.md#139--put-weight-i
 
 Play **A3** on the dry track and then on the ringing track. Leave room after the second hit to hear it fade.
 
-**Where it fits.** A shared attack makes the two hits feel like one family. Use the dry version to mark an entrance and the ringing version to carry a transition.
+<span aria-hidden="true">🎵</span> **Where it fits.** A shared attack makes the two hits feel like one family. Use the dry version to mark an entrance and the ringing version to carry a transition.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Play **A3** on the dry track and then on the ringing track. Leave room after the
 | Dry | 1 | A3 | 1/8 |
 | Comb | 13 | A3 | 1/8 |
 
-**Try it.** How far can you extend the ringing reply before it becomes a different gesture? Keep the dry hit fixed and raise the comb feedback a little each pass.
+<span aria-hidden="true">🎛️</span> **Try it.** How far can you extend the ringing reply before it becomes a different gesture? Keep the dry hit fixed and raise the comb feedback a little each pass.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The dry and comb hits should share a recognizable attack. Back off when the ringing part overshadows that attack or spills across the next downbeat.</p>
 </details>
 
@@ -129,7 +129,7 @@ Put a processing change on one clearly identifiable event. End with the same dry
 
 **In the music.** Compare the two endings. Keep one final cue that still reads as an ending when the generative motif varies.
 
-**Try it in a new part.** Move the ringing hit to another transition. Compare it with the dry copy at that same position and choose which ending reads more clearly.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the ringing hit to another transition. Compare it with the dry copy at that same position and choose which ending reads more clearly.
 
 **Chapter assignment.** Complete [192, the final scene study](iii-experimental-pilot.md#192--score-an-entrance-a-scene-and-an-ending). Submit the scene and two takes of a generative motif inside it.
 

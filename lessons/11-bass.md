@@ -12,7 +12,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Alternate **C3** and **G3**, one note per beat.
 
-**Where it fits.** The A envelope makes the attack bright, then leaves the low pitch clear. Try the same pattern with **A DEC 28** and keep the shorter version if the kick needs more space.
+<span aria-hidden="true">🎵</span> **Where it fits.** The A envelope makes the attack bright, then leaves the low pitch clear. Try the same pattern with **A DEC 28** and keep the shorter version if the kick needs more space.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Alternate **C3** and **G3**, one note per beat.
 | 1, 9 | C3 | 1/8 |
 | 5, 13 | G3 | 1/8 |
 
-**Try it.** Will the low pitch settle before the next hit? Compare A DEC 16 and 28 with identical note lengths. Hum the settled part after each attack.
+<span aria-hidden="true">🎛️</span> **Try it.** Will the low pitch settle before the next hit? Compare A DEC 16 and 28 with identical note lengths. Hum the settled part after each attack.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The brighter front lasts longer at 28. Use the shorter setting if it makes the low notes easier to follow. Add a kick after you can hear the difference on the bass alone.</p>
 </details>
 
@@ -167,6 +167,6 @@ Add one real slide and one brightness accent in separate spots. Shorten one bass
 
 **In the music.** Use the same bass notes with two attack shapes. Keep the shape that supports the groove while making any planned accents stand out.
 
-**Try it in a new part.** Use the shorter edge under a busy beat. Then give the last bass hit the longer edge and hear whether it still lands as an accent in that mix.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Use the shorter edge under a busy beat. Then give the last bass hit the longer edge and hear whether it still lands as an accent in that mix.
 
 **Chapter assignment.** Submit three short loops at the same tempo and one combined arrangement. Give each bass the same starting note, isolated reference take and patch settings. Explain where the modulation attack, Amp gate or slide made the biggest audible difference.

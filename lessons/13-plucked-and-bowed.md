@@ -13,7 +13,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **E5–G5–B5** with a gap between notes so you can hear each pick.
 
-**Where it fits.** The A envelope makes the pick edge disappear faster than the pitched body. Keep that separation for a plucked arpeggio that stays out of the way of a vocal or pad.
+<span aria-hidden="true">🎵</span> **Where it fits.** The A envelope makes the pick edge disappear faster than the pitched body. Keep that separation for a plucked arpeggio that stays out of the way of a vocal or pad.
 
 ### Loop while you tweak
 
@@ -30,10 +30,10 @@ Play **E5–G5–B5** with a gap between notes so you can hear each pick.
 | 13 | F4 | 1/8 |
 | 15 | G4 | 1/8 |
 
-**Try it.** What lingers when you change A DEC from 17 to 30? Leave AMP DEC fixed. Replay the same folk phrase and listen just after the pick.
+<span aria-hidden="true">🎛️</span> **Try it.** What lingers when you change A DEC from 17 to 30? Leave AMP DEC fixed. Replay the same folk phrase and listen just after the pick.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The pick color should fade faster at 17. At 30 it can linger into the pitched tail. For a bowed pass, follow the final build and use longer gates, such as 1/4 LEN at 1/2X.</p>
 </details>
 
@@ -163,6 +163,6 @@ Play the bowed take with one overlap and one separated entry. Use the staggered 
 
 **In the music.** Alternate the two articulations using the same four notes. If the phrase feels crowded, shorten the pluck’s tail or move its entrance away from the swelling note.
 
-**Try it in a new part.** Give the first half of a new phrase a pick and the last note a bow. Check whether the change in articulation is clear with both tracks at a similar level.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Give the first half of a new phrase a pick and the last note a bow. Check whether the change in articulation is clear with both tracks at a similar level.
 
 **Chapter assignment.** Deliver the same four-note phrase as a pluck and a swell, plus an arrangement that uses both. Annotate the attack, decay, sustain and motion controls that distinguish them.

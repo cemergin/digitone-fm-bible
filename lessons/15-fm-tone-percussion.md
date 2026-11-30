@@ -13,7 +13,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Tap **A3**, then **E4**. Hum the pitch left after the rough edge fades.
 
-**Where it fits.** The modulation makes the first part of the hit rougher. The cleaner tail lets you tune the tom and play a two-note fill.
+<span aria-hidden="true">🎵</span> **Where it fits.** The modulation makes the first part of the hit rougher. The cleaner tail lets you tune the tom and play a two-note fill.
 
 ### Loop while you tweak
 
@@ -24,10 +24,10 @@ Tap **A3**, then **E4**. Hum the pitch left after the rough edge fades.
 | 1, 11 | A3 | 1/8 |
 | 7, 14 | E4 | 1/8 |
 
-**Try it.** Will a shorter A DEC make the tom easier to tune by ear? Compare 15 and 8 with fixed AMP settings and hum the last two notes.
+<span aria-hidden="true">🎛️</span> **Try it.** Will a shorter A DEC make the tom easier to tune by ear? Compare 15 and 8 with fixed AMP settings and hum the last two notes.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At 8, the rough edge should fade sooner so the two pitches are easier to follow. If both hits already sound clean, restore 15 and listen to the first instant of the higher hit.</p>
 </details>
 
@@ -147,6 +147,6 @@ Pitch the last hit as a fill or add the second ringing tone from **118**. Substi
 
 **In the music.** Play all three sounds in a groove. Leave one gap in which the shortest or quietest sound can be heard clearly.
 
-**Try it in a new part.** Put a two-note tom fill before a kick. Shorten the second tom’s tail if it covers the return of the kick.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Put a two-note tom fill before a kick. Shorten the second tom’s tail if it covers the return of the kick.
 
 **Chapter assignment.** Deliver the FM Tone kit and a matched comparison with one FM Drum version. Record the machines, algorithm, note, body and attack settings, and name one behavior that was easier to control on each machine.

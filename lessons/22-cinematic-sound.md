@@ -11,7 +11,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play the pattern on headphones or stereo speakers. Follow the sound from left to right.
 
-**Where it fits.** The same sound moves left to right without a new melody. Use the dry version for an object passing by and add the distance cues in the full exercise when you want it to approach and recede.
+<span aria-hidden="true">🎵</span> **Where it fits.** The same sound moves left to right without a new melody. Use the dry version for an object passing by and add the distance cues in the full exercise when you want it to approach and recede.
 
 ### Loop while you tweak
 
@@ -21,10 +21,10 @@ Play the pattern on headphones or stereo speakers. Follow the sound from left to
 | --- | --- | --- |
 | 1, 5, 9, 13 | A3 | 1/8 |
 
-**Try it.** Will a longer space around the sound help or blur its path? Keep the four PAN locks. Compare the loop dry and with a little reverb send, using headphones or stereo speakers.
+<span aria-hidden="true">🎛️</span> **Try it.** Will a longer space around the sound help or blur its path? Keep the four PAN locks. Compare the loop dry and with a little reverb send, using headphones or stereo speakers.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The dry hits should give you the clearest left-to-right positions. Reverb can leave a tail between positions. Reduce the send if you can no longer follow the direction.</p>
 </details>
 
@@ -162,6 +162,6 @@ Add one impact or a brief particle trail at the transition. Compare a pan-only p
 
 **In the music.** Play the full scene and point to the entrance, transition and exit. Use a recurring sound to link them even when the space around it changes.
 
-**Try it in a new part.** Reverse the four PAN values for a return pass. Play the outbound and return cues consecutively and listen for the turn without looking at the pattern.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Reverse the four PAN values for a return pass. Play the outbound and return cues consecutively and listen for the turn without looking at the pattern.
 
 **Chapter assignment.** Deliver the three-part cue and annotated timings. Include a dry or pan-only comparison and explain which change affected the intended viewpoint.

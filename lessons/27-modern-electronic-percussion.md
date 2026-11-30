@@ -11,7 +11,7 @@ Copy the [short kick from exercise 202](26-iconic-drum-machines.md#202--give-a-s
 
 Tap **C3** before and after the change. Bring the two versions to a similar listening level, then use **FOLD 0** as the starting point for the dry track in the loop.
 
-**Where it fits.** FOLD roughens the pitched body. Use the rough copy on the last hit of a phrase and the dry one for the main beat, so the change reads as an accent.
+<span aria-hidden="true">🎵</span> **Where it fits.** FOLD roughens the pitched body. Use the rough copy on the last hit of a phrase and the dry one for the main beat, so the change reads as an accent.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Tap **C3** before and after the change. Bring the two versions to a similar list
 | Dry | 1, 5, 9 | C3 | 1/16 |
 | Folded | 15 | C3 | 1/16 |
 
-**Try it.** Can the last kick stand out at the same volume? On the copy at step 15, raise FOLD while the other kicks stay at FOLD 0. Bring the two versions to a similar listening level.
+<span aria-hidden="true">🎛️</span> **Try it.** Can the last kick stand out at the same volume? On the copy at step 15, raise FOLD while the other kicks stay at FOLD 0. Bring the two versions to a similar listening level.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The last hit should develop a rougher body while remaining part of the same groove. Reduce FOLD if the low pitch becomes difficult to follow.</p>
 </details>
 
@@ -147,6 +147,6 @@ Bring in the metallic snare or digital cymbal toward the end. Compare the full t
 
 **In the music.** Keep the same groove in both passes. If the treated hit no longer marks its intended position, shorten the effect tail or make room on the next step.
 
-**Try it in a new part.** Move the folded kick to the start of the next phrase. Compare the two placements and choose where the rough hit best tells you a section changed.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Move the folded kick to the start of the next phrase. Compare the two placements and choose where the rough hit best tells you a section changed.
 
 **Chapter assignment.** Record an eight-bar groove around one treated hit and a matched version with that treatment bypassed. Provide the dry patch settings, control values and routing that distinguish them.

@@ -11,7 +11,7 @@ Load the [glass strike from exercise 137](iii-experimental-pilot.md#137--glass-s
 
 Play **C6** again. Hear how much sooner the ring stops.
 
-**Where it fits.** The bright strike stays similar, while the shorter AMP tail suggests something touching the glass to stop its ring. Alternate the two versions for an open and damped percussion part.
+<span aria-hidden="true">🎵</span> **Where it fits.** The bright strike stays similar, while the shorter AMP tail suggests something touching the glass to stop its ring. Alternate the two versions for an open and damped percussion part.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Play **C6** again. Hear how much sooner the ring stops.
 | 1, 17 | C6 | 1/4 |
 | 11, 27 | G5 | 1/4 |
 
-**Try it.** Will damping change the beginning of the strike or the part after it? Compare AMP DEC 50 and 20, leaving SYN alone.
+<span aria-hidden="true">🎛️</span> **Try it.** Will damping change the beginning of the strike or the part after it? Compare AMP DEC 50 and 20, leaving SYN alone.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The initial glass strike should stay recognizable while the ring ends sooner. If both cuts sound alike, listen to the lowest note with more space after it.</p>
 </details>
 
@@ -141,6 +141,6 @@ Repeat one strike with a different tail, as in **143**, and decide whether it st
 
 **In the music.** Arrange the gestures with enough room for their contrasting tails. Check whether the change of material still reads without a label.
 
-**Try it in a new part.** Use the damped hit where a second sound enters soon after and the open hit where there is room to ring. Swap their positions to hear which placement reads better.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Use the damped hit where a second sound enters soon after and the open hit where there is room to ring. Swap their positions to hear which placement reads better.
 
 **Chapter assignment.** Deliver three isolated material gestures and the scene. Log the controls for strike strength, decay and resonance, plus the most important cue from your listening comparison.

@@ -13,7 +13,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **A3** until you hear the brightness rise and fall.
 
-**Where it fits.** The LFO moves brightness while the note stays put. Slow it further if the movement feels like a beat. Use it as a backing tone behind a shorter melody.
+<span aria-hidden="true">🎵</span> **Where it fits.** The LFO moves brightness while the note stays put. Slow it further if the movement feels like a beat. Use it as a backing tone behind a shorter melody.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Hold **A3** until you hear the brightness rise and fall.
 | --- | --- | --- |
 | 1 | A3 | 1/1 |
 
-**Try it.** What remains when the modulation stops? Start at LFO DEP 0, then try +12 while the same A3 is held. Leave the LFO destination and pitch fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** What remains when the modulation stops? Start at LFO DEP 0, then try +12 while the same A3 is held. Leave the LFO destination and pitch fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At +12 the brightness should move while the note stays steady. If it sounds static, check that the destination is A LEV and allow a full pass to hear the movement. Use the empty second bar to hear the release.</p>
 </details>
 
@@ -142,6 +142,6 @@ About halfway through, alter the upper ratio or widen its range while you keep t
 
 **In the music.** Listen through the minute and mark two changes in attention. Keep the changes you can hear even at a quiet level.
 
-**Try it in a new part.** Place the drone under a melody. Reduce the modulation depth if you lose the melody’s first note when the drone brightens.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Place the drone under a melody. Reduce the modulation depth if you lose the melody’s first note when the drone brightens.
 
 **Chapter assignment.** Deliver the one-minute drone and an annotated timeline. Include one matched comparison showing how you preserved a steady pitch through a change in sound.

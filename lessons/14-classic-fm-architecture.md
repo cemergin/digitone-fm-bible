@@ -11,7 +11,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **A4** at **SYN 1 · MIX −64**. Turn MIX to **−32** and replay to hear the upper layer join.
 
-**Where it fits.** X gives the lower body and Y adds an upper layer. That division is a useful way to translate a more complex Yamaha voice into two audible jobs on the Digitone II.
+<span aria-hidden="true">🎵</span> **Where it fits.** X gives the lower body and Y adds an upper layer. That division is a useful way to translate a more complex Yamaha voice into two audible jobs on the Digitone II.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Hold **A4** at **SYN 1 · MIX −64**. Turn MIX to **−32** and replay to hear 
 | 9 | C5 | 1/4 |
 | 13 | E5 | 1/8 |
 
-**Try it.** At what point will the higher layer become audible? Compare MIX −64 and −32 on the same phrase. Keep the other settings fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** At what point will the higher layer become audible? Compare MIX −64 and −32 on the same phrase. Keep the other settings fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At −64 you hear the lower X body. At −32 the Y layer should begin to add an upper pitch. If it overwhelms the lower phrase, return partway toward −64.</p>
 </details>
 
@@ -174,6 +174,6 @@ Play the same three notes at two velocities. Try the fixed-frequency approximati
 
 **In the music.** Use the translation in a short phrase. Write which musical cue survived the translation and which one you chose to simplify.
 
-**Try it in a new part.** Use the upper layer to mark a phrase ending. Solo the branches when you revise it and say which branch is responsible for the change you want.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Use the upper layer to mark a phrase ending. Solo the branches when you revise it and say which branch is responsible for the change you want.
 
 **Chapter assignment.** Submit the route sketch, recordings, target cues and audible trade-offs for your translation. Identify the course patch or six-operator source you used and the original changes you made.

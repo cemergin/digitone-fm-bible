@@ -11,7 +11,7 @@ Load the [mechanical gesture from exercise 145](iii-experimental-pilot.md#145--a
 
 Hold **C4** at **SPD 12**, then replay at **36**. Listen for a faster pulse on the same note.
 
-**Where it fits.** The pulse speeds up but the note stays in place. Put the faster version just before a transition to suggest a machine getting up to speed.
+<span aria-hidden="true">🎵</span> **Where it fits.** The pulse speeds up but the note stays in place. Put the faster version just before a transition to suggest a machine getting up to speed.
 
 ### Loop while you tweak
 
@@ -21,10 +21,10 @@ Hold **C4** at **SPD 12**, then replay at **36**. Listen for a faster pulse on t
 | --- | --- | --- |
 | 1, 17 | C4 | 1/2 |
 
-**Try it.** Will the faster LFO make the cue sound higher or make the pulse repeat faster? Compare SPD 12 and 36 and hum the underlying note as you count pulses.
+<span aria-hidden="true">🎛️</span> **Try it.** Will the faster LFO make the cue sound higher or make the pulse repeat faster? Compare SPD 12 and 36 and hum the underlying note as you count pulses.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>More pulses should fit into the second held note at 36. The underlying carrier pitch should remain recognizable. If each pulse seems like a large pitch sweep, lower the LFO depth.</p>
 </details>
 
@@ -136,6 +136,6 @@ Give the motor one room treatment and the latch a drier attack. Use a short expr
 
 **In the music.** Listen for a clear start, movement and stop. Remove a detail if you cannot follow all three stages.
 
-**Try it in a new part.** Use the faster version to cue a transition in a different pattern. Keep the pitch and place the change where the listener has room to hear the acceleration.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Use the faster version to cue a transition in a different pattern. Keep the pitch and place the change where the listener has room to hear the acceleration.
 
 **Chapter assignment.** Deliver the two machine cycles with a cue sheet identifying each layer and its onset. Explain which timing edit most changed the implied action.

@@ -12,7 +12,7 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Tap **C♯6** over a drum pulse. Listen for a short wooden knock.
 
-**Where it fits.** The short body keeps the hit distinct even next to another attack. Use the wood sound as a timekeeper where a long metal ring would fill too much space.
+<span aria-hidden="true">🎵</span> **Where it fits.** The short body keeps the hit distinct even next to another attack. Use the wood sound as a timekeeper where a long metal ring would fill too much space.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Tap **C♯6** over a drum pulse. Listen for a short wooden knock.
 | --- | --- | --- |
 | 1, 4, 7, 11, 13 | C♯6 | 1/16 |
 
-**Try it.** How long can the wooden hit ring before trigs 11 and 13 start to run together? Raise body DEC gradually while keeping the A envelope fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** How long can the wooden hit ring before trigs 11 and 13 start to run together? Raise body DEC gradually while keeping the A envelope fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>A little more body DEC should let you hear a pitched knock after the click. Back it off if the last pair starts to feel like one continuous sound.</p>
 </details>
 
@@ -151,6 +151,6 @@ Change one ratio or resonance to give the melody a clearer pitch. Add a ceramic 
 
 **In the music.** Layer two chosen materials, then bring in the third where its onset is exposed. Check that the melody or pulse remains legible.
 
-**Try it in a new part.** Give the wooden part a metallic partner. Decide which should carry time and shorten the other voice if you stop hearing the wooden pulse.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Give the wooden part a metallic partner. Decide which should carry time and shorten the other voice if you stop hearing the wooden pulse.
 
 **Chapter assignment.** Record three pitched materials and an eight-bar passage that uses distinct attack and resonance cues. Log the ratios, envelopes and any extra layers.

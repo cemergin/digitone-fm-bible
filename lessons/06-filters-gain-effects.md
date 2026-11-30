@@ -12,7 +12,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **A4–C5** at **FREQ 127**. Replay at **80** and lower the cutoff further if the notes still sound too bright.
 
-**Where it fits.** The low-pass filter removes upper partials from an already bright source. Use the darker take as a reply under a lead instead of lowering the whole track.
+<span aria-hidden="true">🎵</span> **Where it fits.** The low-pass filter removes upper partials from an already bright source. Use the darker take as a reply under a lead instead of lowering the whole track.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Play **A4–C5** at **FREQ 127**. Replay at **80** and lower the cutoff further 
 | 1, 9 | A4 | 1/8 |
 | 5, 13 | C5 | 1/8 |
 
-**Try it.** Will the same phrase still be easy to follow with less top end? Move FLTR 1 FREQ from 127 toward 80. Leave A LEV and the notes fixed.
+<span aria-hidden="true">🎛️</span> **Try it.** Will the same phrase still be easy to follow with less top end? Move FLTR 1 FREQ from 127 toward 80. Leave A LEV and the notes fixed.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The high edge should soften while the timing stays clear. Go back toward 127 if the reply becomes hard to make out.</p>
 </details>
 
@@ -168,6 +168,6 @@ Try a positive or negative filter envelope on one note. Before choosing a roughe
 
 **In the music.** Play the phrase under a second part. Keep the version that creates space while preserving the original rhythm or tone you want the listener to follow.
 
-**Try it in a new part.** Use the darker reply behind a second part. Open the filter only far enough to make its entrance easy to hear.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Use the darker reply behind a second part. Open the filter only far enough to make its entrance easy to hear.
 
 **Chapter assignment.** Deliver the phrase in dry, filtered and spatial versions at comparable playback level. Annotate the selected filter machine, BASE and WDTH, effect routing and sends. Explain one change that occurred at the source and one that occurred downstream.

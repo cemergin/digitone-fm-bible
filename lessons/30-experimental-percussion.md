@@ -13,7 +13,7 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Repeat **A♯4** as you raise **SRR**. Leave a gap between hits to hear the tail break up.
 
-**Where it fits.** Rate reduction breaks up the tail while the hit still has a recognizable start. Use it as an industrial reply, and leave one step empty afterward so the fragments are exposed.
+<span aria-hidden="true">🎵</span> **Where it fits.** Rate reduction breaks up the tail while the hit still has a recognizable start. Use it as an industrial reply, and leave one step empty afterward so the fragments are exposed.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Repeat **A♯4** as you raise **SRR**. Leave a gap between hits to hear the tail
 | --- | --- | --- |
 | 3, 11, 15 | A♯4 | 1/16 |
 
-**Try it.** Where will rate reduction first become obvious, on the hit or in the space after it? Raise SRR from zero and leave the patch and trig placements alone.
+<span aria-hidden="true">🎛️</span> **Try it.** Where will rate reduction first become obvious, on the hit or in the space after it? Raise SRR from zero and leave the patch and trig placements alone.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>Listen first for changes in the tail, especially after the isolated hits. Choose a setting where you hear the fragments and can still place the next attack.</p>
 </details>
 
@@ -140,6 +140,6 @@ Give the last cymbal version a tail that breaks into grains. Save a dry pass and
 
 **In the music.** Use a clear ring near one end of the arrangement and a fragmented version near the other. Leave one transition exposed so you can hear the space between them.
 
-**Try it in a new part.** Put the fragmented hit before an unprocessed hit in a new groove. If the second hit disappears, lower SRR or give the first hit more space.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Put the fragmented hit before an unprocessed hit in a new groove. If the second hit disappears, lower SRR or give the first hit more space.
 
 **Chapter assignment.** Arrange an eight-bar study that moves from clear ring to exposed grains. Deliver a dry pass and one altered pass, marking the time and settings of each transition.

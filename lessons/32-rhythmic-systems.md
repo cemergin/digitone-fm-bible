@@ -11,7 +11,7 @@ Add the kick 202, snare 204, and hat 205 from [Chapter 26](26-iconic-drum-machin
 
 Play the track by itself. You should hear all three drum sounds.
 
-**Where it fits.** A preset lock lets one track change instruments step by step. Use it for a stripped-down groove or to leave separate tracks free for bass and melody.
+<span aria-hidden="true">🎵</span> **Where it fits.** A preset lock lets one track change instruments step by step. Use it for a stripped-down groove or to leave separate tracks free for bass and melody.
 
 ### Loop while you tweak
 
@@ -23,10 +23,10 @@ Play the track by itself. You should hear all three drum sounds.
 | Snare preset | 5 | G4 | 1/16 |
 | Hat preset | 7 | C7 | 1/16 |
 
-**Try it.** Which of the three drum roles disappears if you remove trig 7? Program the preset locks, then compare a pass with and without that trig. Leave the other three hits in place.
+<span aria-hidden="true">🎛️</span> **Try it.** Which of the three drum roles disappears if you remove trig 7? Program the preset locks, then compare a pass with and without that trig. Leave the other three hits in place.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>Trig 7 should supply the bright hat between snare and kick. If deleting it changes the wrong voice, check the preset lock and undo the deletion before continuing.</p>
 </details>
 
@@ -168,6 +168,6 @@ Use different track lengths and probability in the middle while you keep a depen
 
 **In the music.** Play the whole piece without stopping. The listener should be able to follow the pulse, notice a change of section and hear the ending without looking at the pattern.
 
-**Try it in a new part.** Add the Chapter 31 drum melody on a second track. Mute it for a bar and bring it back on the downbeat. Listen for a clear return without changing the kit.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Add the Chapter 31 drum melody on a second track. Mute it for a bar and bring it back on the downbeat. Listen for a clear return without changing the kit.
 
 **Chapter assignment.** Finish the drum orchestra in 256 and deliver the mix, dry comparison and settings. Attach one timing study from 251, 252 or 253 and explain the rhythmic relationship you used. Credit any optional recordings you consulted.

@@ -13,7 +13,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **F5** and give it time to fade before you play it again.
 
-**Where it fits.** The color fades faster than the note’s level. Use that short strike to punctuate a chord without competing with the chord’s tail.
+<span aria-hidden="true">🎵</span> **Where it fits.** The color fades faster than the note’s level. Use that short strike to punctuate a chord without competing with the chord’s tail.
 
 ### Loop while you tweak
 
@@ -26,10 +26,10 @@ Play **F5** and give it time to fade before you play it again.
 | 13 | F5 | 1/4 |
 | 21 | E5 | 1/4 |
 
-**Try it.** When you move A DEC from 12 to 28, which will last longer first, the click or the whole note? Keep AMP DEC fixed and listen in the gaps.
+<span aria-hidden="true">🎛️</span> **Try it.** When you move A DEC from 12 to 28, which will last longer first, the click or the whole note? Keep AMP DEC fixed and listen in the gaps.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>The bright edge should linger longer at 28. The pitched body can still outlast it. If the next hit feels crowded, return toward 12 or compare on the sparsest part of the loop.</p>
 </details>
 
@@ -149,6 +149,6 @@ Pan the parts gently and check them again in mono. If the ring obscures the next
 
 **In the music.** Put one brief sound before a longer one in your round. The two should still be identifiable after the other voices enter.
 
-**Try it in a new part.** Give a short mallet the first note and a ringing sound the answer in a new phrase. Shorten the ring until the next entrance still reads clearly.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Give a short mallet the first note and a ringing sound the answer in a new phrase. Shorten the ring until the next entrance still reads clearly.
 
 **Chapter assignment.** Deliver the three-voice study and three exposed hits. Annotate which layer controls initial color, which preserves pitch and which controls the last sound in the room.

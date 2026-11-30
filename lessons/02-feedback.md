@@ -11,7 +11,7 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Tap **A4** twice at **SYN 1 · FDBK 0**, then twice at **24**.
 
-**Where it fits.** In ALGO 2, B2 feeds back into itself and modulates B1 at Y. The higher setting gives the stab a rougher front. Use it for the last hit in a synth hook.
+<span aria-hidden="true">🎵</span> **Where it fits.** In ALGO 2, B2 feeds back into itself and modulates B1 at Y. The higher setting gives the stab a rougher front. Use it for the last hit in a synth hook.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Tap **A4** twice at **SYN 1 · FDBK 0**, then twice at **24**.
 | 1, 5, 9 | A4 | 1/16 |
 | 13 | C5 | 1/16 |
 
-**Try it.** Will FDBK change the opening edge enough to identify the rougher hit by ear? Loop at FDBK 0, then 24. Keep HARM fixed and bring the louder pass down to a similar level before comparing.
+<span aria-hidden="true">🎛️</span> **Try it.** Will FDBK change the opening edge enough to identify the rougher hit by ear? Loop at FDBK 0, then 24. Keep HARM fixed and bring the louder pass down to a similar level before comparing.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At 24, listen for a grainier edge. If the two sound alike, check that you are listening at Y (MIX +63) and that B LEV is up.</p>
 </details>
 
@@ -181,6 +181,6 @@ Use the clean take in bars **1–2**, the feedback take for replies in **3–4**
 
 **In the music.** Listen to your hook from beginning to end. The three versions should share an identity, while the roughest version enters at a clear point in the phrase.
 
-**Try it in a new part.** Use the rough version as an occasional accent in a different phrase. If it draws attention all the time, reduce the feedback or use it on fewer hits.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Use the rough version as an occasional accent in a different phrase. If it draws attention all the time, reduce the feedback or use it on fewer hits.
 
 **Chapter assignment.** Submit the hook and three short dry comparisons at equal gain. Identify the oscillator receiving feedback, say which operator HARM changed in your routing, and mark where the envelope changed the attack without requiring a filter sweep.

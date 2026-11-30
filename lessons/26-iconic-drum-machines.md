@@ -12,7 +12,7 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Tap **C3**, then set **TLEV 0** and tap it again. Listen for the front of the hit.
 
-**Where it fits.** The low body supplies the weight. The short transient makes the kick easier to place in the beat. Use it under a busy hat rhythm when a longer kick blurs the subdivisions.
+<span aria-hidden="true">🎵</span> **Where it fits.** The low body supplies the weight. The short transient makes the kick easier to place in the beat. Use it under a busy hat rhythm when a longer kick blurs the subdivisions.
 
 ### Loop while you tweak
 
@@ -22,10 +22,10 @@ Tap **C3**, then set **TLEV 0** and tap it again. Listen for the front of the hi
 | --- | --- | --- |
 | 1, 5, 9, 13 | C3 | 1/16 |
 
-**Try it.** Will turning up TLEV add a sharper leading edge or make the low body last longer? Compare TLEV 0 and 24 at similar playback levels.
+<span aria-hidden="true">🎛️</span> **Try it.** Will turning up TLEV add a sharper leading edge or make the low body last longer? Compare TLEV 0 and 24 at similar playback levels.
 
 <details>
-<summary>What to listen for</summary>
+<summary><span aria-hidden="true">🎧</span> What to listen for</summary>
 <p>At 24 the kick should speak sooner against the pulse while the body decay remains set to 34. Check TRAN and TLEV if the attacks sound the same.</p>
 </details>
 
@@ -127,6 +127,6 @@ Add the cowbell as a reply, use the tom pitches in a fill and put the clap on on
 
 **In the music.** Play the eight sounds in one pattern. Leave at least one place where the listener can hear a supporting voice without the kick or snare on top.
 
-**Try it in a new part.** Add the short kick to a busy hat pattern. Lower TLEV if the kick’s click starts to compete with the hats.
+<span aria-hidden="true">✨</span> **Try it in a new part.** Add the short kick to a busy hat pattern. Lower TLEV if the kick’s click starts to compete with the hats.
 
 **Chapter assignment.** Build an eight-sound kit using 201–208 and play one eight-bar pattern. Export two bars of the kit with one voice at a time. Name the reference voices, note where you made an original adaptation, and record the selected carrier waveform or TRAN where used.
