@@ -19,6 +19,13 @@ The numbered exercises give you extra practice with specific techniques. Start w
 
 The lessons draw on research in computer-assisted composition, guided inquiry, and music practice. [Teaching design and research](reference/teaching-design.md)
 
+## What the icons mean
+
+- <span aria-hidden="true">👂</span> **Listen.** Focus on a particular sound, or open the listening hint after you try.
+- <span aria-hidden="true">🎛️</span> **Interact.** Turn a knob, change a step, or try a browser control.
+- <span aria-hidden="true">🧰</span> **Set up.** Get the patch, settings, or pattern ready.
+- <span aria-hidden="true">🎵</span> **Make music.** Use the sound in a phrase, groove, or arrangement.
+
 ## Run a practice loop
 
 Use a spare Digitone II pattern and load the chapter’s opening sound on a track. If the loop lists two or more sounds, give each its own track unless the chapter calls for preset locks.
