@@ -38,6 +38,16 @@ FM Tone gives you four operators, C, A, B1 and B2, and eight algorithms. Follow 
 
 Treat LEV as an instrument setting. Use the listening lab's modulation index to reason about the spectrum of a simple pair, then find a comparable sound by ear on hardware. Leave B muted in single-pair exercises and raise A gradually. [Elektron manual, Appendix A.2.1 and B.4–B.6](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
 
+## Key-tracking controls
+
+| Control | What happens as notes go higher |
+| --- | --- |
+| **FM Tone · SYN 4 · KEY TRACK A** | At **0**, the modulation level is the same for all keys. Raising the setting makes A’s modulation fall more as you go up the keyboard. The same rule applies to **KEY TRACK B1** and **B2**. |
+| **FLTR 2 · KEY.T** | Higher settings make the selected filter’s cutoff rise more as you go up the keyboard. With a low-pass filter, the higher cutoff lets more high frequencies through. |
+| **Preset · KEY TRACKING · DEP** | A positive depth raises the assigned parameter above **C5** and lowers it below **C5**. A negative depth reverses that direction. |
+
+The FM Tone tracking controls scale modulation **level**. The operator ratios still determine how the oscillator frequencies follow the notes you play. [Elektron OS 1.12 manual, pp. 38–39, 60 and 93](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+
 ## FM Tone algorithms
 
 Read these as signal paths. A dotted output tap sends the oscillator to MIX directly, while a solid tap applies its operator envelope. X and Y still share the track AMP envelope. The feedback column identifies the operator with the feedback loop on the diagram. [Elektron OS 1.12 manual, pp. 107 and 109](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=107)

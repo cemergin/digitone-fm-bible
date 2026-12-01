@@ -1,6 +1,6 @@
 # Chapter 5 — Pitch, ratios and key tracking
 
-Play the same phrase as bass and lead. First move all the notes up an octave. Then change only one operator’s ratio and hear what happens to the tone. Use fine offsets and key tracking, which adjusts modulation with note pitch, to keep the patch usable in both registers.
+Play the same phrase as bass and lead. First move all the notes up an octave. Then change one operator’s ratio and hear what happens to the tone. When the high notes become too sharp, turn up **KEY TRACK A** to give them less modulation.
 
 ## Make a bass and lead from one patch
 
@@ -103,13 +103,13 @@ Record the nearest available pair. Compare that result with the modulator-only c
 
 ## 037 — Adapt brightness to note range
 
-A patch can sound balanced down low and sharp up high. Use key tracking to soften the high notes while keeping more edge below.
+On **SYN 4**, turning **KEY TRACK A** up makes operator A’s modulation drop more as you play higher. At **0**, every key gets the same modulation level. Try the higher setting when the lead version of a patch sounds too sharp.
 
 <span aria-hidden="true">👂</span> **Listen.** Play the low and high notes with key tracking at zero. After raising tracking, compare the high note with its earlier take. Listen especially to its brightness.
 
 <span aria-hidden="true">🧰</span> **Set up.** Use ALGO 2 at X with C 1.00, A 2.00, A LEV 45, and ATRG OFF. Set all SYN 4 key tracking controls to zero. Record C3, C4, C5, C6 and C7 with equal gates and velocity.
 
-Set SYN 4 KEY TRACK A to a modest positive setting and repeat the same five notes. Increase the value if the upper-register change is difficult to hear.
+Set **SYN 4 · KEY TRACK A 24** and repeat the same five notes. Compare **C7 at 0** with **C7 at 24** before judging the whole phrase. Try **48** if you need a more obvious drop in the high note’s brightness.
 
 <span aria-hidden="true">🎛️</span> **Experiment.** Choose the lowest and highest notes that will actually appear in your music. Compare them at equal apparent level before choosing the final A tracking value. Check one additional octave to see where the patch stops behaving as you intend.
 
@@ -119,13 +119,15 @@ Set SYN 4 KEY TRACK A to a modest positive setting and repeat the same five note
 
 ## 038 — Compare two different uses of key tracking
 
-Operator key tracking changes how strongly an oscillator modulates across the keyboard. Filter tracking changes how much of the resulting tone passes through.
+**SYN 4 · KEY TRACK A** applies more modulation roll-off as you go up the keyboard. **FLTR 2 · KEY.T** raises the filter cutoff as you go up. With a low-pass filter, that can let more of the bright edge through.
+
+The preset’s **KEY TRACKING** menu is another control. Its **DEP** can go positive or negative, so you can choose the direction for an assigned parameter. [Digitone II key-tracking controls](../reference/digitone-ii.md#key-tracking-controls)
 
 <span aria-hidden="true">👂</span> **Listen.** Play a low note and a high note at the same velocity. In each register, compare a softer FM source with a brighter source heard through a partly closed filter. Listen for which one keeps more of its bite at the start.
 
 <span aria-hidden="true">🧰</span> **Set up.** On a copy of 037, set SYN 4 KEY TRACK A to 0. Select a low-pass mode and lower cutoff enough to soften the highest notes cleanly, with resonance and filter envelope depth zero.
 
-In the preset's KEY TRACKING menu assign filter frequency as one destination, with DEP initially +8. Compare C4, C5 and C6. Around the hardware’s middle C reference, a positive assignment moves cutoff in opposite directions below and above the center. [Elektron settings, pp. 38–39](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=38)
+Leave **FLTR 2 · KEY.T 0** for this comparison. In the preset’s **KEY TRACKING** menu, assign filter frequency with **DEP +8**. Compare **C4, C5, and C6**. Relative to the cutoff at middle C (**C5**), the assignment lowers cutoff below C5 and raises it above C5. [Elektron settings, pp. 38–39](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=38)
 
 <span aria-hidden="true">🎛️</span> **Experiment.** Repeat with negative depth. Compare either filter-controlled version with positive SYN 4 KEY TRACK A and open cutoff. Write down which operation changed the source modulation and which changed the filter. Keep velocity assignments off.
 

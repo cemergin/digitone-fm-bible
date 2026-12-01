@@ -219,15 +219,18 @@ Listen for changes in level as well as color when you combine them.
 
 ## 008 — Keep a timbre playable across registers
 
-A bright patch can sound sharper up high. Use KEY TRACK A to ease modulation as you play higher and retain more bite down low.
+**Higher KEY TRACK A means less A modulation on higher notes.** Think of the number as how strongly the Digitone backs off A as you play up the keyboard.
 
-<span aria-hidden="true">👂</span> **Listen.** Compare the high note with its earlier take at the same pitch. As key tracking rises, listen for less edge in the high notes while the low notes keep more of their character.
+- **KEY TRACK A 0** gives every key the same A modulation level when the other settings are fixed. The note and its operators still transpose as you play.
+- **KEY TRACK A 24 or 48** makes the modulation level fall as the notes go up. The higher setting makes that drop stronger.
+
+<span aria-hidden="true">👂</span> **Listen.** Compare **A6 at KEY TRACK A 0** with **A6 at 48**. Hum the same A in both passes and listen for the brighter edge to recede at 48. Then repeat the comparison on A3.
 
 <span aria-hidden="true">🧰</span> **Set up.** Restore the shared patch, raise A LEV to 38 and set RATIO A 2.00. Play A3, A4, A5 and A6 at the same velocity, two beats each. Save a dry take with the SYN 4 key-tracking amounts at zero.
 
 Set **SYN 4 · F · KEY TRACK A = 24** and repeat the take. Compare with **48** if the difference is subtle. Record the setting you keep.
 
-Keep track filter key tracking and preset velocity modulation at zero during this comparison. [Elektron OS 1.12 manual, Appendix A.2.1](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf)
+Keep filter **KEY.T** and preset velocity modulation at zero during this comparison. Filter **KEY.T** behaves differently. Raising it raises the filter cutoff as you play higher notes. [Digitone II key-tracking controls](../reference/digitone-ii.md#key-tracking-controls) · [Elektron OS 1.12 manual, p. 93](https://www.elektron.se/media/2026/11/Digitone-2-User-Manual_ENG_OS1.12_261125.pdf#page=93)
 
 <span aria-hidden="true">👂</span> **Listen for.** Compare the highest note against itself in the two takes. With key tracking enabled, the high notes should lose more edge than the low ones. A useful result is a high answer that stays clear without becoming piercing.
 
