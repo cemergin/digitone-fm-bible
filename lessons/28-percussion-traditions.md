@@ -11,6 +11,8 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch) on 
 
 Alternate the low hit and the bright reply. Listen for the longer pitched body on the low hit.
 
+**What the controls do.** **NLEV** turns up the noise in the bright hit. **BASE** sets the lower edge of the noise and transient filter, so raising it removes more low end. **VEL** sets how hard this trig hits. How much quieter it gets depends on the patch’s velocity settings.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The long low strike anchors the rhythm, and the short noisy reply makes the grouping easier to hear. For a 9/8 example, use the patterns in the chapter rather than speeding up one hit.
 
 ### Loop while you tweak

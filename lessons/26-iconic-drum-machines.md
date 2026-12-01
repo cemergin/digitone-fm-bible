@@ -12,6 +12,8 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Tap **C3**, then set **TLEV 0** and tap it again. Listen for the front of the hit.
 
+**What the controls do.** **TRAN** selects the shape of the transient, the brief sound at the front of the kick. **TLEV** sets its level, and **0** mutes that part. The click and noise share a filter and envelope. Leave the body settings fixed to hear what the click adds.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The low body supplies the weight. The short transient makes the kick easier to place in the beat. Use it under a busy hat rhythm when a longer kick blurs the subdivisions.
 
 ### Loop while you tweak

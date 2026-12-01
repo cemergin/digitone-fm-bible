@@ -11,6 +11,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch) o
 
 Trig **A3** on all three tracks at the same time. Try humming the low note that the tones suggest together.
 
+**What the controls do.** **RATIO C** multiplies the pitch of the carrier. At **A LEV 0** the three tracks play clean tones at **2×, 3× and 4×** the played frequency. They move together when you change notes. Your ear may infer the lower pitch even though none of those tracks plays **1×**.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The spacing of the upper tones can suggest a fundamental that the patch does not play directly. Try it quietly under a clean bass or use the upper cluster where you want a low-pitch impression with less actual low end.
 
 ### Loop while you tweak

@@ -12,6 +12,8 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Tap **C♯6** over a drum pulse. Listen for a short wooden knock.
 
+**What the controls do.** FM Drum has an operator **DEC** on **SYN 2** and a body **DEC** on **SYN 3**. The first sets how long A’s added color takes to fade toward **END**. The second sets how long the pitched body takes to fade. Use the body control to shorten the wooden knock.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The short body keeps the hit distinct even next to another attack. Use the wood sound as a timekeeper where a long metal ring would fill too much space.
 
 ### Loop while you tweak

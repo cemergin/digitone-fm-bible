@@ -11,6 +11,8 @@ Set up two tracks so you can change their balance independently.
 
 Hold the two notes together. Start with the moving layer quiet and bring it up until you can hear it around the steady note.
 
+**What the controls do.** **AMP ATK** changes how fast a sound fades in. Raising it on the center track makes that note enter more slowly. **PAN** sets left or right position and **0** keeps the track centered. Use track level to balance the two layers before changing their motion.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** Use the centered sine to keep the pitch grounded as the haze moves. Lower the moving track until you can hum the low note throughout. This makes a backing bed that leaves a stable center for a lead.
 
 ### Loop while you tweak

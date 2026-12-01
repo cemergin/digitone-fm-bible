@@ -13,6 +13,8 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Repeat **A♯4** as you raise **SRR**. Leave a gap between hits to hear the tail break up.
 
+**What the controls do.** Turning **SRR** up reduces the audio sample rate and can add a gritty or broken sound. **SR.RT POST** puts it after the selected filter machine. **PRE** puts it before that filter, so you can use the filter to tame some of the new edge.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** Rate reduction breaks up the tail while the hit still has a recognizable start. Use it as an industrial reply, and leave one step empty afterward so the fragments are exposed.
 
 ### Loop while you tweak

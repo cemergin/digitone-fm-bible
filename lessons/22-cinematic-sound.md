@@ -11,6 +11,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play the pattern on headphones or stereo speakers. Follow the sound from left to right.
 
+**What the controls do.** **AMP PAN 0** is center. Negative values move left and positive values move right. A lock puts a different position on each hit. **FX · REV** sends more of the sound to reverb, which can make successive positions harder to distinguish.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The same sound moves left to right without a new melody. Use the dry version for an object passing by and add the distance cues in the full exercise when you want it to approach and recede.
 
 ### Loop while you tweak

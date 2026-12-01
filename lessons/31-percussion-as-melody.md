@@ -12,6 +12,8 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Play **C5, G5, E5, D5** at one beat per note. Listen for the pitch after each strike.
 
+**What the controls do.** **A MOD** sets how much operator A reshapes the drum body. Turning it up can give the strike more bite. **SYN 3 · DEC** controls how long the pitched body lasts. With **SDEP 0**, you can judge the note without a sweep pulling it at the start.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The short modulation burst sounds like a strike, but the body keeps a stable pitch. Use it as a melody over a kit with shorter tails.
 
 ### Loop while you tweak

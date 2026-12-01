@@ -11,6 +11,8 @@ Add the kick 202, snare 204, and hat 205 from [Chapter 26](26-iconic-drum-machin
 
 Play the track by itself. You should hear all three drum sounds.
 
+**What the controls do.** A **preset lock** stores a different sound on a step. In grid recording, hold a trig and turn **LEVEL/DATA** to choose from the pool. **TRIG 1 · NOTE** still sets the pitch for that hit. Locking the snare preset and setting its note are two separate actions.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** A preset lock lets one track change instruments step by step. Use it for a stripped-down groove or to leave separate tracks free for bass and melody.
 
 ### Loop while you tweak

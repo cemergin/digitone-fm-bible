@@ -12,6 +12,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **A4–C5** at **FREQ 127**. Replay at **80** and lower the cutoff further if the notes still sound too bright.
 
+**What the controls do.** With **TYPE** set to low-pass, turning **FREQ** down blocks more high frequencies. **RESO** adds a peak near the cutoff. **ENV** sets how much the filter envelope moves the cutoff. **ENV 0** keeps the cutoff fixed while the note plays.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The low-pass filter removes upper partials from an already bright source. Use the darker take as a reply under a lead instead of lowering the whole track.
 
 ### Loop while you tweak

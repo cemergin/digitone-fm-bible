@@ -11,6 +11,8 @@ Load the [stone knock from exercise 139](18-material-sounds.md#139--put-weight-i
 
 Play **A3** on the dry track and then on the ringing track. Leave room after the second hit to hear it fade.
 
+**What the controls do.** On **FLTR 1 · COMB−**, **FREQ** shifts the resonant frequencies and **FDBK** raises the strength of the recirculating signal. Raise filter FDBK from low until you hear the ring. This FDBK is on the filter page. The one on **SYN** feeds an oscillator back into itself.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** A shared attack makes the two hits feel like one family. Use the dry version to mark an entrance and the ringing version to carry a transition.
 
 ### Loop while you tweak

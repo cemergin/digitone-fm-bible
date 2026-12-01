@@ -12,6 +12,8 @@ Load the [FM Drum starting patch](iv-fm-drum-pilot.md#shared-starting-patch).
 
 Play **C3** on beats one and three.
 
+**What the controls do.** **STIM** sets the duration of the pitch sweep. **SDEP** sets how far the pitch moves. Turn **SDEP** to **0** to hear the body without a sweep. Use **SYN 3 · DEC** to lengthen the thud while you tune it.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The sweep gives the front of the kick its shape. The tail settles near the note you selected, so you can check it against a bass. Use **SDEP 0** as a quick control when tuning.
 
 ### Loop while you tweak

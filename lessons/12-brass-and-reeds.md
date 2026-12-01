@@ -13,6 +13,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play a low note, leave a gap, then tap a short **E5** as an answer.
 
+**What the controls do.** **A ATK** shapes the rise of brightness. Increase it for a slower opening. **AMP ATK** shapes how quickly you hear the note at all. With AMP set fast, you can hear the brass body before the brighter edge reaches its peak.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The fast AMP opening makes the note speak quickly, while the A envelope gives it a brassy front. Use the hit as a reply or a short chord accent.
 
 ### Loop while you tweak

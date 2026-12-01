@@ -13,6 +13,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Tap **C5**. Listen for a sharp knock and a short pitched tail.
 
+**What the controls do.** The two **DEC** controls shape different parts of the sound. Raising **SYN 2 · A DEC** makes the bright edge linger. Raising **AMP DEC** lets the note’s volume fall more slowly. With **AMP SUS 0**, the sound can fade away even if you keep holding the key.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The short A envelope gives you a dry strike, and the AMP decay gives it a little pitched wood-like body. Put one hit in a gap in the bassline and listen for a clear strike followed by a quick fade.
 
 ### Loop while you tweak

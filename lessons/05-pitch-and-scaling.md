@@ -11,6 +11,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **A3–C4**, then the same phrase an octave up at **A4–C5**. Replay the low pair with **RATIO A 4.00**.
 
+**What the controls do.** **RATIO C** changes how fast the audible carrier runs. **RATIO A** changes how fast its modulator runs. Going from **A 2.00** to **4.00** changes the pattern of overtones while C stays put. Moving the notes up an octave moves both operators together.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The octave change moves the whole patch up, so it can serve as a lead. Changing A alone gives you a different bass color without moving the carrier’s pitch.
 
 ### Loop while you tweak

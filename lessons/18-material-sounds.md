@@ -11,6 +11,8 @@ Load the [glass strike from exercise 137](iii-experimental-pilot.md#137--glass-s
 
 Play **C6** again. Hear how much sooner the ring stops.
 
+**What the controls do.** **AMP DEC** sets how long the track takes to fall to its sustain level. With **SUS 0**, that level is silent. Shorten **AMP DEC** to cut off the ring sooner without changing the oscillator settings that give it a glassy edge.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The bright strike stays similar, while the shorter AMP tail suggests something touching the glass to stop its ring. Alternate the two versions for an open and damped percussion part.
 
 ### Loop while you tweak

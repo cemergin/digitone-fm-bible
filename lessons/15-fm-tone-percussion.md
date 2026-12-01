@@ -13,6 +13,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Tap **A3**, then **E4**. Hum the pitch left after the rough edge fades.
 
+**What the controls do.** The fractional **A ratio** gives the strike overtones that can sound rough or bell-like. **A DEC** sets how long that rough edge hangs on with **ATRG ON**. **AMP DEC** sets how long you can hear the follow-through after that edge fades.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The modulation makes the first part of the hit rougher. The cleaner tail lets you tune the tom and play a two-note fill.
 
 ### Loop while you tweak

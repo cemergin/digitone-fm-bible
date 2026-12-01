@@ -11,6 +11,8 @@ Load the [mechanical gesture from exercise 145](iii-experimental-pilot.md#145--a
 
 Hold **C4** at **SPD 12**, then replay at **36**. Listen for a faster pulse on the same note.
 
+**What the controls do.** **MODE TRIG** restarts the LFO when you play a note. At the same **MULT**, raising **SPD** from 12 to 36 runs that cycle faster. Here **DEST** moves A’s ratio, so small **DEP** gives moving overtones while the carrier’s ratio stays put.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The pulse speeds up but the note stays in place. Put the faster version just before a transition to suggest a machine getting up to speed.
 
 ### Loop while you tweak

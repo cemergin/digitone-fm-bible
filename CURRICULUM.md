@@ -44,6 +44,8 @@ For the button map, see sections 10.3, 10.11 and 11.2. [Elektron Digitone II man
 
 ## Read a recipe
 
+Each chapter’s **What the controls do** note explains the settings used in its opening sound. Check the screen name first. The same label can do a different job on an operator, a filter, or the amp.
+
 - **SYN 2** means page two of the SYN group. Press **[SYN]** repeatedly to reach it. The page matters because controls such as **DEC** appear in several places.
 - A **trig** is a sequencer step set to do something. In the loop tables, each listed trig plays a note or a drum hit.
 - An **envelope** changes something over the life of a note. **AMP** shapes the volume of the whole note. On the common FM Tone starting patch, the operator A envelope changes how much A colors the carrier.

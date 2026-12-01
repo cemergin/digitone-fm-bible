@@ -12,6 +12,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Press **[PLAY]** and listen for the brighter note on beat three.
 
+**What the controls do.** A **parameter lock** is a value stored on a single step. In grid recording, hold trig 9 while turning **A LEV** to give that hit its own setting. Turn the same knob with no trig held to change the track’s default. The locked step keeps its stored value.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** A parameter lock gives beat three extra edge without changing the other notes. Move the accent to an offbeat when you want the bass to answer the drum pulse.
 
 ### Loop while you tweak

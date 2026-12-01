@@ -12,6 +12,8 @@ Load the [shared FM Tone patch](#shared-starting-patch).
 
 Play **A3, A3, C4** as short notes. Leave space after the last one.
 
+**What the controls do.** **RATIO A 2.00** makes A run twice as fast as the played note. **A LEV** sets how strongly A reshapes the carrier. With **ATRG ON**, **A DEC** sets how long that color takes to fall to **A END**. At **END 0**, the added color falls away and the carrier can still be heard.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The 1:2 carrier-to-modulator ratio gives the bass a hollow edge. The A envelope lets that edge drop away, so the low note is still clear. Use the last note as a short reply after a kick.
 
 ### Loop while you tweak
@@ -181,13 +183,15 @@ Listen for beating or a change in how sharply the note seems to sit on pitch. Re
 
 A group of high tones can suggest a low note even when the low component is weak. Listen for the difference between the highest obvious tone and the note you would hum.
 
+**What the controls do.** **RATIO C 5.00** puts the audible carrier at five times the played note. **RATIO A 2.00** sets the spacing between the new frequencies that appear as you raise **A LEV**. The ratios follow the note, so playing in a different key moves this whole frequency pattern together.
+
 <span aria-hidden="true">👂</span> **Listen.** Play ratio 1.000 and then 0.400 in the lab at index 0.20. Try humming the lowest pitch you think you hear. Raise the index toward 1.0 and check whether that hummed pitch changes. At ratio 0.400, the carrier and modulator are 220 Hz and 88 Hz, both multiples of 44 Hz.
 
 That lowest frequency can be much weaker than the nearest sidebands at shallow modulation. Hum the pitch the tone suggests and check your answer against a sine. A low pitch can be implied by the pattern of upper partials.
 
 <span aria-hidden="true">🧰</span> **Set up.** Restore the shared patch. Set RATIO C 5.00 and RATIO A 2.00. Play A4 to scale the example up by five. With A LEV at zero you should hear the high carrier, approximately 1100 Hz. Raise A LEV gradually.
 
-The first predicted sideband pair is 660 and 1540 Hz, with a candidate at 220 Hz two orders below the carrier. If using a spectrum analyzer, compare the level of the lower peak with those of the first pair. [Chowning and Bristow reading path, Chapter 5](../reference/core-books.md#john-chowning-and-david-bristow--fm-theory-and-applications)
+The first predicted sideband pair is **660 Hz and 1540 Hz**. With the **1100 Hz** carrier between them, you get the **3rd, 5th, and 7th harmonics of 220 Hz**. That pattern can suggest **220 Hz**. As you turn **A LEV** up, FM can also produce an actual sideband there. Check the spectrum to see whether it is present or try the clean-carrier comparison to hear the two effects separately. [Clean-carrier comparison](21-psychoacoustics.md#loop-while-you-tweak) · [Chowning and Bristow reading path, Chapter 5](../reference/core-books.md#john-chowning-and-david-bristow--fm-theory-and-applications)
 
 <span aria-hidden="true">👂</span> **Listen for.** The sound starts high and plain at **A LEV 0**. New lower tones or a lower pitch you can hum are evidence that the added partials are influencing what you hear. A definite octave or new bass note is optional.
 

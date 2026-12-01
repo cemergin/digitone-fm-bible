@@ -11,6 +11,8 @@ Load the [clean-tail bass from exercise 081](ii-instruments-pilot.md#081--fm-bas
 
 Let the pattern play eight times. Tap along with the first note.
 
+**What the controls do.** **TRIG 1 · PROB** is the chance that a trig fires on each pass. **100%** fires every time when there’s no condition blocking it. **35%** can miss or play several times in a row. Use a **COND** such as **1:2** when the hit needs a scheduled cycle.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The first note gives the listener a reliable downbeat while the replies come and go. Use the same trick on a mallet or hat part when you want variation without losing the pulse.
 
 ### Loop while you tweak

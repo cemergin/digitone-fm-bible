@@ -13,6 +13,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **E5–G5–B5** with a gap between notes so you can hear each pick.
 
+**What the controls do.** **AMP SUS 0** lets the note die away after its decay, even with a key held. **AMP REL** only comes into play after the gate ends. To add a longer body to the pick, first compare **AMP DEC** with the same note length.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The A envelope makes the pick edge disappear faster than the pitched body. Keep that separation for a plucked arpeggio that stays out of the way of a vocal or pad.
 
 ### Loop while you tweak

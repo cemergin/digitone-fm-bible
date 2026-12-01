@@ -11,6 +11,8 @@ Load the [clean bass](11-bass.md#082--preserve-a-fundamental-in-a-busy-pattern) 
 
 Play the pattern and listen for the brass entry after the bass.
 
+**What the controls do.** **TRIG 1 · LEN** sets how long a sequenced note is held. **AMP REL** sets how long it fades after **LEN** ends. To make room before the brass, shorten **LEN** if the bass is still held, or **REL** if you are hearing its tail.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** Two familiar patches become a new musical idea through timing. Leave space before the brass so it reads as an answer to the bass rather than another layer on the same beat.
 
 ### Loop while you tweak

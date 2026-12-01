@@ -12,6 +12,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Alternate **C3** and **G3**, one note per beat.
 
+**What the controls do.** With **ATRG ON**, raising **A DEC** makes the bright part of the bass take longer to fade toward **A END**. **END 0** lets the modulation settle to zero. Use **AMP REL** when you want to change how long the whole sound lasts after the gate closes.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The A envelope makes the attack bright, then leaves the low pitch clear. Try the same pattern with **A DEC 28** and keep the shorter version if the kick needs more space.
 
 ### Loop while you tweak
@@ -102,6 +104,8 @@ Blend a clean low branch with a tougher upper one. Keep enough low body for the 
 ## 085 — Distinguish the accent from the slide
 
 A slide moves pitch between notes, while a modulation accent mostly reshapes their tone. Listen for each move on its own before combining them.
+
+**What the controls do.** **Portamento** makes the pitch travel between notes. **GLIDE** moves smoothly through the pitches in between. On **TRIG 2**, **PTIM** adjusts the glide time and **PORT** switches portamento on or off. Raising **A LEV** changes FM intensity on the accented hit.
 
 <span aria-hidden="true">👂</span> **Listen.** Listen for accents that change brightness at a fixed pitch. Compare them with accents made by changing the note.
 

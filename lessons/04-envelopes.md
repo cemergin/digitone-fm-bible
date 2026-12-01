@@ -12,6 +12,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **A4** for two seconds. Listen for the low tone first and the bright edge after it.
 
+**What the controls do.** **ADEL** is the wait before A’s envelope begins. **A ATK** controls how long the rise takes once it begins. **AMP ATK** controls how quickly the whole note gets louder. For a late bright edge over an already audible note, raise **ADEL** and keep **AMP ATK** short.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** AMP lets the low body in first. ADEL waits before the bright part begins. Try the same note with **ADEL 0** and use the delayed version as a pad entry behind a drum hit.
 
 ### Loop while you tweak
@@ -141,7 +143,7 @@ A fixed hold can give a drum the same length across different gates. Compare it 
 
 <span aria-hidden="true">🧰</span> **Set up.** Keep ALGO 2 at X. Set A RATIO 2.00, LEV 36, ATK 0, DEC 16, END 0 and ATRG ON. Set AMP MODE AHD, ATK 2, HOLD 23 and DEC 36. Play gates of one sixteenth and one half note. Repeat with HOLD set to NOTE.
 
-Fixed HOLD runs to its own endpoint, while NOTE lets note-off end the hold phase.
+**What the controls do.** In **AMP MODE AHD**, **HOLD 23** uses a fixed time even if the key is released early. **HOLD NOTE** uses the held note to determine when the hold ends. **DEC** sets the fade that follows the hold.
 
 <span aria-hidden="true">👂</span> **Listen for.** With **HOLD 23**, the short and long gates should sound much closer in duration. At **HOLD NOTE** their tails should begin at different times. This makes a fixed hold useful for a drum that should speak consistently at different programmed gate lengths.
 

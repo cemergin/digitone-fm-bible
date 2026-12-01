@@ -13,6 +13,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **F5** and give it time to fade before you play it again.
 
+**What the controls do.** **RATIO A 3.00** sets the spacing of the added overtones. **A DEC 12** gives that color a short life. **AMP DEC 45** controls the volume fade. If the mallet rings too long, shorten **AMP DEC**. If only the bright edge lasts too long, shorten **A DEC**.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The color fades faster than the note’s level. Use that short strike to punctuate a chord without competing with the chord’s tail.
 
 ### Loop while you tweak

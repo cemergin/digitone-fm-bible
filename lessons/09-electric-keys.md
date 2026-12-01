@@ -13,6 +13,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **C5**, then play **E5** and **G5** as short replies.
 
+**What the controls do.** **A END 4** keeps a little modulation after the bright strike has faded. **AMP SUS 44** keeps the note audible while the key is held. After you let go, **AMP REL** controls how long the remaining sound takes to die away.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The bright tine strike falls away while AMP leaves a softer body. Use the held note or chord as backing and the shorter pair as a reply. Save the patch before experimenting with velocity.
 
 ### Loop while you tweak

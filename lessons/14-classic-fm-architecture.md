@@ -11,6 +11,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **A4** at **SYN 1 · MIX −64**. Turn MIX to **−32** and replay to hear the upper layer join.
 
+**What the controls do.** The two numbers under **RATIO B** are **B1 / B2**. In **ALGO 2**, you hear **B1** at Y and **B2** reshapes it. **B1 2.00** sets that carrier an octave up. Moving **MIX** toward Y brings its layer into the sound.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** X gives the lower body and Y adds an upper layer. That division is a useful way to translate a more complex Yamaha voice into two audible jobs on the Digitone II.
 
 ### Loop while you tweak

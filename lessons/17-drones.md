@@ -13,6 +13,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Hold **A3** until you hear the brightness rise and fall.
 
+**What the controls do.** In **MOD**, **DEST** chooses what the LFO moves. **SPD** and **MULT** set its rate. **DEP** sets how far it moves the destination and **0** stops the movement. **FREE** keeps the cycle running through new notes. With **A LEV** as the destination, you are moving FM intensity.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** The LFO moves brightness while the note stays put. Slow it further if the movement feels like a beat. Use it as a backing tone behind a shorter melody.
 
 ### Loop while you tweak

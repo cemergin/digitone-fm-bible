@@ -11,6 +11,8 @@ Copy the [short kick from exercise 202](26-iconic-drum-machines.md#202--give-a-s
 
 Tap **C3** before and after the change. Bring the two versions to a similar listening level, then use **FOLD 0** as the starting point for the dry track in the loop.
 
+**What the controls do.** **FOLD** reshapes the pitched body to add overtones. It leaves FM Drum’s separate noise and transient branch alone. Turning **TLEV** off makes it easier to hear the roughness coming from the body.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** FOLD roughens the pitched body. Use the rough copy on the last hit of a phrase and the dry one for the main beat, so the change reads as an accent.
 
 ### Loop while you tweak

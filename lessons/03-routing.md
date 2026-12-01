@@ -11,6 +11,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Play **A4, C5, E5** at **SYN 1 · MIX −64**. Switch to **+63** and play the same notes as the reply.
 
+**What the controls do.** **MIX −64** is all **X** and **+63** is all **Y**. The knob blends the two signal paths through the middle. It leaves the notes and their ratios where you set them. In **ALGO 2**, the A and B modulation paths run independently.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** X and Y carry independent pairs in ALGO 2. Keep the notes the same and switch paths to make a reply that sounds like a different instrument.
 
 ### Loop while you tweak

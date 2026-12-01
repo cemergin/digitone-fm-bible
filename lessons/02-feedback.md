@@ -11,6 +11,8 @@ Load the [FM Tone starting patch](01-fm-fundamentals.md#shared-starting-patch).
 
 Tap **A4** twice at **SYN 1 · FDBK 0**, then twice at **24**.
 
+**What the controls do.** **FDBK** sends the marked operator’s output back into itself. In **ALGO 2** that operator is **B2**, so listen at **Y** to hear the change. Turning FDBK up usually adds edge. **B LEV** changes the B operators’ envelope levels together, with a different response for B1 and B2.
+
 <span aria-hidden="true">🎵</span> **Where it fits.** In ALGO 2, B2 feeds back into itself and modulates B1 at Y. The higher setting gives the stab a rougher front. Use it for the last hit in a synth hook.
 
 ### Loop while you tweak
@@ -140,6 +142,8 @@ An overall peak and a burst of high-frequency energy can occur together. Use the
 ## 015 — Oscillator phase and retriggered attacks
 
 Phase is where a note starts in the oscillator’s cycle. Resetting it can make the first few cycles of repeated hits more consistent.
+
+**What the controls do.** **SYN 3 · PHRT** chooses which oscillators restart at a known point in their wave cycle. **ALL** restarts all of them and **OFF** lets their phases continue. **ARST** controls whether A’s envelope resets on a retrigger. Try PHRT with hits spaced apart and use ARST to compare hits close enough for an envelope to still be moving.
 
 <span aria-hidden="true">👂</span> **Listen.** Play eight notes at the same pitch, gate and velocity. Listen to the first instant of each hit. A phase reset changes the oscillator’s starting angle at each trig.
 
